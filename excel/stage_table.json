@@ -3833,7 +3833,7 @@
       "zoneId": "main_1",
       "code": "1-5",
       "name": "麻痹",
-      "description": "这次的战场在切尔诺伯格的大道，请至少编入四名近战干员，确保对每条路的敌人进行阻击。",
+      "description": "这次的战场在切尔诺伯格的大道，请至少编入四名近战干员，确保对每条路的敌人进行阻击。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
       "hardStagedId": "main_01-05#f#",
       "dangerLevel": "LV.10",
       "dangerPoint": -1.0,
@@ -5483,7 +5483,7 @@
       "zoneId": "main_1",
       "code": "1-12",
       "name": "代价",
-      "description": "W率领她的部队从错综复杂的巷道间发动了进攻。请合理利用地形进行迎击。\\n<@lv.item><震撼装置></>消耗一定部署费用可以开启，伤害并晕眩周围的敌人",
+      "description": "W率领她的部队从错综复杂的巷道间发动了进攻。请合理利用地形进行迎击。\\n<@lv.item><震撼装置></>消耗一定部署费用可以开启，伤害并晕眩周围的敌人\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
       "hardStagedId": "main_01-12#f#",
       "dangerLevel": "LV.20",
       "dangerPoint": -1.0,
@@ -7744,7 +7744,7 @@
       "zoneId": "main_2",
       "code": "2-5",
       "name": "高空坠物",
-      "description": "确认到敌方大量的精英术师部队。\\n请考虑对其进行逐个击破。",
+      "description": "确认到敌方大量的精英术师部队。\\n请考虑对其进行逐个击破。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
       "hardStagedId": "main_02-05#f#",
       "dangerLevel": "LV.35",
       "dangerPoint": -1.0,
@@ -8258,7 +8258,7 @@
       "zoneId": "main_2",
       "code": "2-7",
       "name": "注意卫生",
-      "description": "已在一点和七点方向确认了敌方派遣的新型支援空军，请小心应对。",
+      "description": "已在一点和七点方向确认了敌方派遣的新型支援空军，请小心应对。\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
       "hardStagedId": "main_02-07#f#",
       "dangerLevel": "LV.35",
       "dangerPoint": -1.0,
@@ -8965,7 +8965,7 @@
       "zoneId": "main_2",
       "code": "2-9",
       "name": "操作暗箱",
-      "description": "本次的战场十分狭小，请确保有足够多的近战干员阻拦敌军。\\n<@lv.item><防空符文></>置于其中的干员会略微减慢攻速，但大幅度提升对空攻击力",
+      "description": "本次的战场十分狭小，请确保有足够多的近战干员阻拦敌军。\\n<@lv.item><防空符文></>置于其中的干员会略微减慢攻速，但大幅度提升对空攻击力\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
       "hardStagedId": "main_02-09#f#",
       "dangerLevel": "LV.40",
       "dangerPoint": -1.0,
@@ -10228,7 +10228,7 @@
       "zoneId": "main_3",
       "code": "3-3",
       "name": "回旋",
-      "description": "装备探测装置的敌方侦查单位可以使草丛的效果失效。\\n请注意提防擅长扰乱作战的敌方头目。\\n<@lv.item><草丛></>部署于其上的干员不会成为敌方远程攻击的目标",
+      "description": "装备探测装置的敌方侦查单位可以使草丛的效果失效。\\n请注意提防擅长扰乱作战的敌方头目。\\n<@lv.item><草丛></>部署于其上的干员不会成为敌方远程攻击的目标\\n<@lv.item><紧急部署信标></>开启技能可以在关卡特定位置部署有丰富作战经验的干员协助作战",
       "hardStagedId": "main_03-03#f#",
       "dangerLevel": "精英1 LV.10",
       "dangerPoint": -1.0,
@@ -20027,7 +20027,7 @@
       "stageId": "st_06-02",
       "zoneId": "main_6",
       "code": "6-13",
-      "name": "没有火,没有光",
+      "name": "没有火，没有光",
       "description": "有一片土地，她一直记着。",
       "dangerLevel": "-",
       "dangerPoint": -1.0,
@@ -20589,7 +20589,7 @@
       "levelId": "Obt/Main/level_main_06-14",
       "zoneId": "main_6",
       "code": "6-16",
-      "name": "黑兔子,白兔子",
+      "name": "黑兔子，白兔子",
       "description": "雪怪小队的指挥官，霜星，展现出了前所未有的可怕实力。我们面对的，正是整合运动最强的战士之一。小心应对她的种种力量，全力战胜她吧！\\n<@lv.item><源石冰晶></>周期性地释放对我方单位施加【寒冷】的范围性寒流",
       "hardStagedId": "main_06-14#f#",
       "dangerLevel": "精英2 LV.25",
@@ -20686,7 +20686,7 @@
       "levelId": "Obt/Main/level_main_06-14",
       "zoneId": "main_6",
       "code": "6-16",
-      "name": "黑兔子,白兔子",
+      "name": "黑兔子，白兔子",
       "description": "<@lv.fs>附加条件：</>\\n禁止使用医疗干员",
       "dangerLevel": "-",
       "dangerPoint": -1.0,
@@ -83412,6 +83412,1682 @@
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
       "useSpecialSizeMapPreview": false
+    },
+    "act55side_st01": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "main_01-10",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_st01",
+      "levelId": null,
+      "zoneId": "act55side_zone1",
+      "code": "TL-ST-1",
+      "name": "复生的奇迹",
+      "description": "“……科尔什诺夫侯爵设宴……庆祝纳斯塔霞殿下自受难的道途中平安归来……女大公出席了宴会……”",
+      "sixStarStageId": null,
+      "dangerLevel": "-",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": false,
+      "apCost": 0,
+      "apFailReturn": 0,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 0,
+      "dailyStageDifficulty": 0,
+      "expGain": 0,
+      "goldGain": 0,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 0,
+      "completeFavor": 0,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": true,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": false,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_tr01": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_st01",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_tr01",
+      "levelId": "Activities/act55side/level_act55side_tr01",
+      "zoneId": "act55side_zone1",
+      "code": "TL-TR-1",
+      "name": "战争的艺术",
+      "description": "“乌萨斯人的道德在沉默中愈发显得高尚……所谓‘文明’，大抵只是一种妄想，是维多利亚学者用以攻击我们的话语武器。”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+      "sixStarStageId": null,
+      "dangerLevel": "-",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": false,
+      "canBattleReplay": false,
+      "apCost": 0,
+      "apFailReturn": 0,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": -1,
+      "dailyStageDifficulty": 0,
+      "expGain": 0,
+      "goldGain": 0,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 0,
+      "completeFavor": 0,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": true,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "TRAINING",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": false,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_01": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_tr01",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_01",
+      "levelId": "Activities/act55side/level_act55side_01",
+      "zoneId": "act55side_zone1",
+      "code": "TL-1",
+      "name": "庸俗的实践",
+      "description": "“乌拉尔裂谷附近交通驿站频繁发生解款车劫案……作案手法与东部几起相似……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+      "sixStarStageId": null,
+      "dangerLevel": "LV.20",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 9,
+      "apFailReturn": 9,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 90,
+      "goldGain": 90,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 9,
+      "completeFavor": 9,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30031",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30061",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30041",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30051",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30021",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30011",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30031",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30061",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30041",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30051",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30021",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "USUAL",
+            "type": "MATERIAL",
+            "id": "30011",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_02": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_01",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_02",
+      "levelId": "Activities/act55side/level_act55side_02",
+      "zoneId": "act55side_zone1",
+      "code": "TL-2",
+      "name": "孑遗的道路",
+      "description": "“……反抗投机者！反抗与腐败军人勾结的一切压迫者……废弃支票回收，进行必要的物资筹集……如有社会捐赠，请联络：■■■■”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+      "sixStarStageId": null,
+      "dangerLevel": "LV.35",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 9,
+      "apFailReturn": 9,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 90,
+      "goldGain": 90,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 9,
+      "completeFavor": 9,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30031",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30061",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30041",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30051",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30021",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30011",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30031",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30061",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30041",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30051",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30021",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "USUAL",
+            "type": "MATERIAL",
+            "id": "30011",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_03": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_02",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_03",
+      "levelId": "Activities/act55side/level_act55side_03",
+      "zoneId": "act55side_zone1",
+      "code": "TL-3",
+      "name": "苦难的历程",
+      "description": "“人的一生……吃两千块冻肉饼，或少吃两千块冻肉饼，并无不同……”\\n<@lv.rem>本次行动中干员部署不受近远程限制</>\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+      "sixStarStageId": null,
+      "dangerLevel": "精英1 LV.1",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 9,
+      "apFailReturn": 9,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 90,
+      "goldGain": 90,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 9,
+      "completeFavor": 9,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30031",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30061",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30041",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30051",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30021",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30011",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30031",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30061",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30041",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30051",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30021",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "USUAL",
+            "type": "MATERIAL",
+            "id": "30011",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_04": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_03",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_04",
+      "levelId": "Activities/act55side/level_act55side_04",
+      "zoneId": "act55side_zone1",
+      "code": "TL-4",
+      "name": "刻板的争论",
+      "description": "“舒瓦瑟尔的玫瑰露酒，前所未有的高级品质，比塔曼的红酒更珍贵，比波瓦尔的香槟更纯粹……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+      "sixStarStageId": null,
+      "dangerLevel": "精英1 LV.20",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 12,
+      "apFailReturn": 12,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 120,
+      "goldGain": 120,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 12,
+      "completeFavor": 12,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30012",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30032",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "MATERIAL",
+            "id": "30012",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "USUAL",
+            "type": "MATERIAL",
+            "id": "30032",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_st02": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_04",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_st02",
+      "levelId": null,
+      "zoneId": "act55side_zone1",
+      "code": "TL-ST-2",
+      "name": "激越的灵魂",
+      "description": "“……朋友们，要相信……我们真正的力量在于……我们坦率，团结，有进攻的魄力。”",
+      "sixStarStageId": null,
+      "dangerLevel": "-",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": false,
+      "apCost": 0,
+      "apFailReturn": 0,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 0,
+      "dailyStageDifficulty": 0,
+      "expGain": 0,
+      "goldGain": 0,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 0,
+      "completeFavor": 0,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": true,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": false,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_05": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_st02",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_05",
+      "levelId": "Activities/act55side/level_act55side_05",
+      "zoneId": "act55side_zone1",
+      "code": "TL-5",
+      "name": "轰鸣的沉默",
+      "description": "“乌萨斯向来珍惜宝贵的人才，也擅长为他们举行盛大的葬礼……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+      "sixStarStageId": null,
+      "dangerLevel": "精英1 LV.30",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 12,
+      "apFailReturn": 12,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 120,
+      "goldGain": 120,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 12,
+      "completeFavor": 12,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30022",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30062",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "MATERIAL",
+            "id": "30022",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30062",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_06": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_05",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_06",
+      "levelId": "Activities/act55side/level_act55side_06",
+      "zoneId": "act55side_zone1",
+      "code": "TL-6",
+      "name": "元音的长度",
+      "description": "“从卡西米尔前来访问的客人……问题是这样的：我们需要为乌萨斯的动荡而早做准备吗？……远北事件……马卡洛夫少将回答：夸张的传闻，绝非如此。”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位\n",
+      "sixStarStageId": null,
+      "dangerLevel": "精英1 LV.50",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 12,
+      "apFailReturn": 12,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 120,
+      "goldGain": 120,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 12,
+      "completeFavor": 12,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30042",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "30052",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALMOST",
+            "type": "MATERIAL",
+            "id": "30042",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "OFTEN",
+            "type": "MATERIAL",
+            "id": "30052",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_07": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_06",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_07",
+      "levelId": "Activities/act55side/level_act55side_07",
+      "zoneId": "act55side_zone1",
+      "code": "TL-7",
+      "name": "滚烫的双眸",
+      "description": "“……谎言，全是谎言！”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+      "sixStarStageId": null,
+      "dangerLevel": "精英1 LV.60",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 21,
+      "apFailReturn": 21,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 210,
+      "goldGain": 210,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 21,
+      "completeFavor": 21,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "31043",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "USUAL",
+            "type": "MATERIAL",
+            "id": "31043",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_st03": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_07",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_st03",
+      "levelId": null,
+      "zoneId": "act55side_zone1",
+      "code": "TL-ST-3",
+      "name": "孱弱的团结",
+      "description": "“《乌萨斯军锋报》宣称，第一集团军相比第二集团军，在兵力、纪律与物资储备方面，占据相当的优势……更不必说已遭受打击的第四集团军……”",
+      "sixStarStageId": null,
+      "dangerLevel": "-",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": false,
+      "apCost": 0,
+      "apFailReturn": 0,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 0,
+      "dailyStageDifficulty": 0,
+      "expGain": 0,
+      "goldGain": 0,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 0,
+      "completeFavor": 0,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": true,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": false,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_08": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_st03",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_08",
+      "levelId": "Activities/act55side/level_act55side_08",
+      "zoneId": "act55side_zone1",
+      "code": "TL-8",
+      "name": "潮湿的火焰",
+      "description": "“众所周知，乌萨斯的大地上遍布对和平的热爱者和对平等的向往者……为此理想，我们正用尽一切努力……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+      "sixStarStageId": null,
+      "dangerLevel": "精英2 LV.10",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 21,
+      "apFailReturn": 21,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 210,
+      "goldGain": 210,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 21,
+      "completeFavor": 21,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "31083",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "USUAL",
+            "type": "MATERIAL",
+            "id": "31083",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_09": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_08",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_09",
+      "levelId": "Activities/act55side/level_act55side_09",
+      "zoneId": "act55side_zone1",
+      "code": "TL-9",
+      "name": "自由的黄昏",
+      "description": "“……一场光荣的战争……取得了辉煌的胜利……人们纷纷走到街上庆祝……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+      "sixStarStageId": null,
+      "dangerLevel": "精英2 LV.10",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 21,
+      "apFailReturn": 21,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 210,
+      "goldGain": 210,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 21,
+      "completeFavor": 21,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "MATERIAL",
+            "id": "31113",
+            "dropType": "NORMAL"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "USUAL",
+            "type": "MATERIAL",
+            "id": "31113",
+            "dropType": "NORMAL"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_10": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_09",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_10",
+      "levelId": "Activities/act55side/level_act55side_10",
+      "zoneId": "act55side_zone1",
+      "code": "TL-10",
+      "name": "活着的重量",
+      "description": "“在苔原上、在田野里再见吧，我的朋友！我要去建设，带着热情和赤诚的心……我们等待着圣骏堡的好消息……”\\n<@lv.item><战壕></>可以部署远程干员，部署后不容易受到伤害\\n<@lv.item><翻板></>可以部署在<战壕>上形成<暗阱>，远程干员部署后掉入<战壕>并短暂晕眩\\n<@lv.item><自爆榴弹></>爆炸后摧毁周围所有<翻板>并晕眩周围所有单位",
+      "sixStarStageId": null,
+      "dangerLevel": "精英2 LV.10",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": true,
+      "apCost": 10,
+      "apFailReturn": 10,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 1,
+      "dailyStageDifficulty": 0,
+      "expGain": 100,
+      "goldGain": 100,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 10,
+      "completeFavor": 10,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": false,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "ACTIVITY_ITEM",
+            "id": "act55side_token_record",
+            "dropType": "COMPLETE"
+          },
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": true,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
+    },
+    "act55side_st04": {
+      "stageType": "ACTIVITY",
+      "difficulty": "NORMAL",
+      "performanceStageFlag": "NORMAL_STAGE",
+      "diffGroup": "NONE",
+      "unlockCondition": [
+        {
+          "stageId": "act55side_10",
+          "completeState": "PASS"
+        }
+      ],
+      "stageId": "act55side_st04",
+      "levelId": null,
+      "zoneId": "act55side_zone1",
+      "code": "TL-ST-4",
+      "name": "年轻的未来",
+      "description": "请翻开下一页吧，瞧瞧明天的报纸上又会说些什么。",
+      "sixStarStageId": null,
+      "dangerLevel": "-",
+      "dangerPoint": -1.0,
+      "loadingPicId": "loading_TL_square",
+      "canPractice": true,
+      "canBattleReplay": false,
+      "apCost": 0,
+      "apFailReturn": 0,
+      "maxSlot": -1,
+      "etCost": -1,
+      "etFailReturn": -1,
+      "apProtectTimes": 0,
+      "diamondOnceDrop": 1,
+      "practiceTicketCost": 0,
+      "dailyStageDifficulty": 0,
+      "expGain": 0,
+      "goldGain": 0,
+      "loseExpGain": 0,
+      "loseGoldGain": 0,
+      "passFavor": 0,
+      "completeFavor": 0,
+      "slProgress": 0,
+      "displayMainItem": null,
+      "hilightMark": false,
+      "bossMark": false,
+      "isPredefined": false,
+      "isHardPredefined": false,
+      "isSkillSelectablePredefined": false,
+      "isStoryOnly": true,
+      "appearanceStyle": "MAIN_NORMAL",
+      "stageDropInfo": {
+        "displayRewards": [
+          {
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ],
+        "displayDetailRewards": [
+          {
+            "occPercent": "ALWAYS",
+            "type": "DIAMOND",
+            "id": "4002",
+            "dropType": "COMPLETE"
+          }
+        ]
+      },
+      "canUseCharm": false,
+      "canUseTech": false,
+      "canUseTrapTool": false,
+      "canUseBattlePerformance": false,
+      "canUseFirework": false,
+      "canMultipleBattle": false,
+      "isStagePatch": false,
+      "mainStageId": "act55side_st01",
+      "sixStarDisplayRewardList": null,
+      "advancedRuneIdList1": [],
+      "advancedRuneIdList2": [],
+      "useSpecialSizeMapPreview": false,
+      "hardStagedId": null
     },
     "act1museum_m1_01": {
       "stageType": "ACTIVITY",
@@ -332628,7 +334304,8 @@
       "mainStageId": "act1autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_01.png"
     },
     "act1autochess_m02": {
       "stageType": "ACTIVITY",
@@ -332679,7 +334356,8 @@
       "mainStageId": "act1autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_01.png"
     },
     "act1autochess_m03": {
       "stageType": "ACTIVITY",
@@ -332730,7 +334408,8 @@
       "mainStageId": "act1autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_01.png"
     },
     "act1autochess_m04": {
       "stageType": "ACTIVITY",
@@ -332781,7 +334460,8 @@
       "mainStageId": "act1autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_01.png"
     },
     "act1autochess_m05": {
       "stageType": "ACTIVITY",
@@ -332832,7 +334512,8 @@
       "mainStageId": "act1autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_01.png"
     },
     "act1autochess_m06": {
       "stageType": "ACTIVITY",
@@ -332883,7 +334564,8 @@
       "mainStageId": "act1autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_01.png"
     },
     "act1autochess_m07": {
       "stageType": "ACTIVITY",
@@ -332934,7 +334616,8 @@
       "mainStageId": "act1autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_01.png"
     },
     "act2autochess_m01": {
       "stageType": "ACTIVITY",
@@ -332985,7 +334668,8 @@
       "mainStageId": "act2autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_02.png"
     },
     "act2autochess_m02": {
       "stageType": "ACTIVITY",
@@ -333036,7 +334720,8 @@
       "mainStageId": "act2autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_02.png"
     },
     "act2autochess_m03": {
       "stageType": "ACTIVITY",
@@ -333087,7 +334772,8 @@
       "mainStageId": "act2autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_02.png"
     },
     "act2autochess_m04": {
       "stageType": "ACTIVITY",
@@ -333138,7 +334824,8 @@
       "mainStageId": "act2autochess_m01",
       "advancedRuneIdList1": [],
       "advancedRuneIdList2": [],
-      "useSpecialSizeMapPreview": false
+      "useSpecialSizeMapPreview": false,
+      "levelMapId": "Activity/[UC]act4BossRush/Arts/StageMapPreviews/stage_act4bossrush_group02_02.png"
     },
     "camp_01": {
       "stageType": "CAMPAIGN",
@@ -334836,7 +336523,7 @@
       "zoneId": "camp_zone_2",
       "code": "炎国",
       "name": "壬午号水稻田",
-      "description": "百亩农田，稻谷飘香，亦是农人消除饥荒的梦想。残存的害兽再次来袭，病害行将污染庄稼。请罗德岛施以援手，守护职农们辛苦耕作的成果吧！\\n<@lv.rem><特殊条件>部署费用不会自然回复</>\\n<@lv.item><田地></>根据病害程度使部署其上的干员恢复生命/受到伤害",
+      "description": "百亩农田，稻谷飘香，亦是农人消除饥荒的梦想。残存的害兽再次来袭，病害行将污染庄稼。请罗德岛施以援手，守护职农们辛苦耕作的成果吧！\\n<@lv.rem><特殊条件></>部署费用不会自然回复\\n<@lv.item><田地></>根据病害程度使部署其上的干员恢复生命/受到伤害",
       "dangerLevel": "-",
       "dangerPoint": -1.0,
       "loadingPicId": "loading_HS_field",
@@ -349280,6 +350967,12 @@
       "tileKey": "tile_alchemy_wall",
       "name": "塑能砖",
       "description": "部署我方干员时，发出一道<@ba.kw>能量束</>",
+      "isFunctional": true
+    },
+    "tile_trench": {
+      "tileKey": "tile_trench",
+      "name": "战壕",
+      "description": "可以部署远程干员，部署后不容易受到伤害",
       "isFunctional": true
     }
   },
@@ -546375,6 +548068,66 @@
       "startTs": 1715155200,
       "endTs": -1
     },
+    "act55side_st01": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_tr01": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_01": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_02": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_03": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_04": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_st02": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_05": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_06": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_07": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_st03": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_08": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_09": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_10": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_st04": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
     "act1museum_m1_01": {
       "startTs": 1792848600,
       "endTs": 1793995199
@@ -559051,6 +560804,15 @@
           "presentStageId": "main_01-10",
           "unlockStageId": "st_16-02",
           "relevantStorySetId": "setId_mainline_3_3"
+        },
+        "ssLine_act55side": {
+          "locationId": "ssLine_act55side",
+          "locationType": "STORY_SET",
+          "sortId": 13030,
+          "startTime": 1793487600,
+          "presentStageId": "main_01-10",
+          "unlockStageId": "main_01-10",
+          "relevantStorySetId": "setId_ssLine_act55side"
         }
       }
     },
@@ -560386,6 +562148,30 @@
         "backgroundId": "storybg_people_a_people",
         "tags": [
           "tag_13",
+          "tag_14"
+        ],
+        "isRecommended": false
+      }
+    },
+    "setId_ssLine_act55side": {
+      "storySetId": "setId_ssLine_act55side",
+      "storySetType": "SS",
+      "sortByYear": 8,
+      "sortWithinYear": 5,
+      "kvImageId": "kv_time_set_forth",
+      "titleImageId": "title_time_set_forth",
+      "haveVideoToPlay": false,
+      "backgroundId": null,
+      "gameMusicId": "music_3in1bg_act55side",
+      "coreRewardType": "CHAR",
+      "relevantActivityId": "act55side",
+      "mainlineData": null,
+      "coreRewardId": "char_4246_dminon",
+      "ssData": {
+        "desc": "一场突如其来的灾变暴露出这片土地上无数沉疴。\n皇权摇摇欲坠，人们积蓄已久的怒火一触即燃。\n沉默、祈祷、悲泣、忍耐……我们不需要再如此。\n拿起我们手中的矿镐与锄头，刀剑与纸笔。\n我们为旧时代敲响丧钟，我们在废土上搭建希望。\n人们呼唤已久的一场大火终于在这个冬天燃起。\n冬天已经过去了，我们还来得及拥抱春天。",
+        "backgroundId": "storybg_time_set_forth",
+        "tags": [
+          "tag_12",
           "tag_14"
         ],
         "isRecommended": false
@@ -561902,7 +563688,10 @@
     }
   },
   "storylineConst": {
-    "recommendHideGuideGroupId": "guide_g_6",
+    "recommendHideGuideGroupId": [
+      "guide_g_6",
+      "newguide_g_6"
+    ],
     "tutorialSelectStorylineId": "ssLine_1",
     "mainlineStorylineId": "mainLine"
   },
@@ -566825,6 +568614,534 @@
       "sortId": 17,
       "relatedStoryId": "activities/act51side/level_act51side_st02",
       "relatedStageId": "act51side_st02"
+    },
+    "cgId_ssLine_act55side_1": {
+      "displayId": "cgId_ssLine_act55side_1",
+      "cgList": [
+        "79_i01",
+        "79_i01_1"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "无梦之梦",
+      "displayDesc": "你瞧啊，那是怎样一张纯洁而可怖的面容啊。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 1,
+      "relatedStoryId": "activities/act55side/level_act55side_st01",
+      "relatedStageId": "act55side_st01"
+    },
+    "cgId_ssLine_act55side_2": {
+      "displayId": "cgId_ssLine_act55side_2",
+      "cgList": [
+        "79_i02"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "涉过黑雪",
+      "displayDesc": "春天正以肉眼可见的速度降临。\n它分隔了寒冬。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 2,
+      "relatedStoryId": "activities/act55side/level_act55side_st01",
+      "relatedStageId": "act55side_st01"
+    },
+    "cgId_ssLine_act55side_3": {
+      "displayId": "cgId_ssLine_act55side_3",
+      "cgList": [
+        "79_i14"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "重逢时",
+      "displayDesc": "终于……再见了。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 3,
+      "relatedStoryId": "activities/act55side/level_act55side_02_end",
+      "relatedStageId": "act55side_02"
+    },
+    "cgId_ssLine_act55side_4": {
+      "displayId": "cgId_ssLine_act55side_4",
+      "cgList": [
+        "79_i34"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "观众",
+      "displayDesc": "……是呀，多熟悉的剧本啊。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 4,
+      "relatedStoryId": "activities/act55side/level_act55side_02_end",
+      "relatedStageId": "act55side_02"
+    },
+    "cgId_ssLine_act55side_5": {
+      "displayId": "cgId_ssLine_act55side_5",
+      "cgList": [
+        "79_i15"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "昨日，今日",
+      "displayDesc": "米拉娜转过了身，但塔露拉忘不了刚刚与她对上的眼神。\n眼前的青年是如此赤诚，自己仿佛要被她的热情所灼痛。\n这些坚定的话语似乎触及了塔露拉心底许久不曾展露的热血，也触及了她快要忘记的恐惧。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 5,
+      "relatedStoryId": "activities/act55side/level_act55side_02_end",
+      "relatedStageId": "act55side_02"
+    },
+    "cgId_ssLine_act55side_6": {
+      "displayId": "cgId_ssLine_act55side_6",
+      "cgList": [
+        "79_i16_1",
+        "79_i16_2",
+        "79_i16_3"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "她的话语",
+      "displayDesc": "你回忆她。\n你如何回忆她？",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 6,
+      "relatedStoryId": "activities/act55side/level_act55side_03_beg",
+      "relatedStageId": "act55side_03"
+    },
+    "cgId_ssLine_act55side_7": {
+      "displayId": "cgId_ssLine_act55side_7",
+      "cgList": [
+        "79_i03"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "审讯室中",
+      "displayDesc": "“我，阿洛伊泽·戈尔奇科娃。\n“发誓与卡特琳娜·佐洛塔列娃绝不相互欺骗，绝不相互利用，绝不相互遗忘。\n“若我背离誓言，则紫杉见证，我将吞下你的果实与种子，使其以剧毒剜我，以灼痛焚我，至死方休。”",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 7,
+      "relatedStoryId": "activities/act55side/level_act55side_03_end",
+      "relatedStageId": "act55side_03"
+    },
+    "cgId_ssLine_act55side_8": {
+      "displayId": "cgId_ssLine_act55side_8",
+      "cgList": [
+        "79_i04"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "血色呼号",
+      "displayDesc": "……你能看到吗……乌萨斯……",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 8,
+      "relatedStoryId": "activities/act55side/level_act55side_04_beg",
+      "relatedStageId": "act55side_04"
+    },
+    "cgId_ssLine_act55side_9": {
+      "displayId": "cgId_ssLine_act55side_9",
+      "cgList": [
+        "79_i35"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "渴求",
+      "displayDesc": "救救……我们……",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 9,
+      "relatedStoryId": "activities/act55side/level_act55side_st02",
+      "relatedStageId": "act55side_st02"
+    },
+    "cgId_ssLine_act55side_10": {
+      "displayId": "cgId_ssLine_act55side_10",
+      "cgList": [
+        "79_i05"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "最后警告",
+      "displayDesc": "她举起剑来，横在身前。\n正如有人曾为她所做的那般。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 10,
+      "relatedStoryId": "activities/act55side/level_act55side_st02",
+      "relatedStageId": "act55side_st02"
+    },
+    "cgId_ssLine_act55side_11": {
+      "displayId": "cgId_ssLine_act55side_11",
+      "cgList": [
+        "79_i06"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "俱寂",
+      "displayDesc": "艰难吞咽寒风时的某一个瞬间，他仿佛清楚地看见了雪，看见被风吹动的针叶林，也看见被践踏得面目全非的冻土——\n可就算耳边有人似乎报出了一个早已不存在的部队编号，他也没有回过头去。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 11,
+      "relatedStoryId": "activities/act55side/level_act55side_st02",
+      "relatedStageId": "act55side_st02"
+    },
+    "cgId_ssLine_act55side_12": {
+      "displayId": "cgId_ssLine_act55side_12",
+      "cgList": [
+        "79_i07"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "重复的明日",
+      "displayDesc": "白色的羽兽，带来了风的低语——\n它们在说，看呐，我触碰到了过去，像是一个沉重的钟摆。\n它们在说，肿胀的齿轮仍会互相啃食。\n直到嚼碎另一颗矿石、另一个名字，与另一段历史。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 12,
+      "relatedStoryId": "activities/act55side/level_act55side_05_beg",
+      "relatedStageId": "act55side_05"
+    },
+    "cgId_ssLine_act55side_13": {
+      "displayId": "cgId_ssLine_act55side_13",
+      "cgList": [
+        "79_i20"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "祈盼",
+      "displayDesc": "她不会在春天来临前放弃希望。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 13,
+      "relatedStoryId": "activities/act55side/level_act55side_05_end",
+      "relatedStageId": "act55side_05"
+    },
+    "cgId_ssLine_act55side_14": {
+      "displayId": "cgId_ssLine_act55side_14",
+      "cgList": [
+        "79_i19"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "“许诺”",
+      "displayDesc": "如果你们愿意，那扎莫列斯就将成为一座属于感染者、属于整合运动的城市。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 14,
+      "relatedStoryId": "activities/act55side/level_act55side_06_end",
+      "relatedStageId": "act55side_06"
+    },
+    "cgId_ssLine_act55side_15": {
+      "displayId": "cgId_ssLine_act55side_15",
+      "cgList": [
+        "79_i33"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "直面怒火",
+      "displayDesc": "这简陋的武器，被精准地掷向了前方一名年轻的中央集团军士兵。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 15,
+      "relatedStoryId": "activities/act55side/level_act55side_07_beg",
+      "relatedStageId": "act55side_07"
+    },
+    "cgId_ssLine_act55side_16": {
+      "displayId": "cgId_ssLine_act55side_16",
+      "cgList": [
+        "79_i21_1",
+        "79_i21_2",
+        "79_i21_3"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "再战",
+      "displayDesc": "我不会停下。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 16,
+      "relatedStoryId": "activities/act55side/level_act55side_07_end",
+      "relatedStageId": "act55side_07"
+    },
+    "cgId_ssLine_act55side_17": {
+      "displayId": "cgId_ssLine_act55side_17",
+      "cgList": [
+        "79_i08_1"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "“陛下万岁”",
+      "displayDesc": "当他回过头去，看到的只是那些原本曾围在他身边与他交谈，给他干净的茶水，将他当作亲人一般对待的人们的退却。\n他们驯顺地伏跪在地。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 17,
+      "relatedStoryId": "activities/act55side/level_act55side_st03",
+      "relatedStageId": "act55side_st03"
+    },
+    "cgId_ssLine_act55side_18": {
+      "displayId": "cgId_ssLine_act55side_18",
+      "cgList": [
+        "79_i08_2"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "向太阳致敬",
+      "displayDesc": "那些含糊的话语突然间变得刺耳异常。转瞬之间，“费奥多尔”就已经不复存在，此刻在这里的，只是乌萨斯的“皇帝”。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 18,
+      "relatedStoryId": "activities/act55side/level_act55side_st03",
+      "relatedStageId": "act55side_st03"
+    },
+    "cgId_ssLine_act55side_19": {
+      "displayId": "cgId_ssLine_act55side_19",
+      "cgList": [
+        "79_i08_3"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "以皇帝之名",
+      "displayDesc": "这个头衔，能够带来的难道只有这些……也总是这些？\n……究竟，为什么？",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 19,
+      "relatedStoryId": "activities/act55side/level_act55side_st03",
+      "relatedStageId": "act55side_st03"
+    },
+    "cgId_ssLine_act55side_20": {
+      "displayId": "cgId_ssLine_act55side_20",
+      "cgList": [
+        "79_i22_1"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "长路",
+      "displayDesc": "就像你看到的那样，我是一名感染者。\n如果这里是我们的家……如果乌萨斯是我们的家……\n那又有什么好害怕的呢？",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 20,
+      "relatedStoryId": "activities/act55side/level_act55side_st03",
+      "relatedStageId": "act55side_st03"
+    },
+    "cgId_ssLine_act55side_21": {
+      "displayId": "cgId_ssLine_act55side_21",
+      "cgList": [
+        "79_i22_3"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "归家",
+      "displayDesc": "他们像是等待着审判，他们走了如此之远，以至于许多人都忘记了走在路上的意义……现在，他们想要追问下去。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 21,
+      "relatedStoryId": "activities/act55side/level_act55side_st03",
+      "relatedStageId": "act55side_st03"
+    },
+    "cgId_ssLine_act55side_22": {
+      "displayId": "cgId_ssLine_act55side_22",
+      "cgList": [
+        "79_i10"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "集结时刻",
+      "displayDesc": "大地震动，一支舰队出现在了东方的地平线上。\n像是一柄尖刀，直直对准了被困在原地的第四集团军的精锐舰队。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 22,
+      "relatedStoryId": "activities/act55side/level_act55side_08_beg",
+      "relatedStageId": "act55side_08"
+    },
+    "cgId_ssLine_act55side_23": {
+      "displayId": "cgId_ssLine_act55side_23",
+      "cgList": [
+        "79_i24"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "重燃",
+      "displayDesc": "有一个人，正在从灰烬中走来。\n她走过的路，还燃着火。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 23,
+      "relatedStoryId": "activities/act55side/level_act55side_08_end",
+      "relatedStageId": "act55side_08"
+    },
+    "cgId_ssLine_act55side_24": {
+      "displayId": "cgId_ssLine_act55side_24",
+      "cgList": [
+        "79_i30"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "荣光不再",
+      "displayDesc": "那柄放置在皇座厅中的、象征乌萨斯永续皇权的弯刀，毫无征兆地自行断裂了。\n它散落在原地，像四周散落满室的、祈求的絮语。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 24,
+      "relatedStoryId": "activities/act55side/level_act55side_09_beg",
+      "relatedStageId": "act55side_09"
+    },
+    "cgId_ssLine_act55side_25": {
+      "displayId": "cgId_ssLine_act55side_25",
+      "cgList": [
+        "79_i25"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "帝国的“复仇者”",
+      "displayDesc": "他站立在焦土与明天之间，未退一步。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 25,
+      "relatedStoryId": "activities/act55side/level_act55side_09_end",
+      "relatedStageId": "act55side_09"
+    },
+    "cgId_ssLine_act55side_26": {
+      "displayId": "cgId_ssLine_act55side_26",
+      "cgList": [
+        "79_i09"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "“塞梦珂”",
+      "displayDesc": "一座属于自由民的新生城市破水而来，而这仅仅只是一个开始。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 26,
+      "relatedStoryId": "activities/act55side/level_act55side_09_end",
+      "relatedStageId": "act55side_09"
+    },
+    "cgId_ssLine_act55side_27": {
+      "displayId": "cgId_ssLine_act55side_27",
+      "cgList": [
+        "79_i11"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "“叫阵”",
+      "displayDesc": "听好了，不管你们是第一集团军还是第四集团军，总之——你爷爷我带人回来干架了！",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 27,
+      "relatedStoryId": "activities/act55side/level_act55side_09_end",
+      "relatedStageId": "act55side_09"
+    },
+    "cgId_ssLine_act55side_28": {
+      "displayId": "cgId_ssLine_act55side_28",
+      "cgList": [
+        "79_i17"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "明悟",
+      "displayDesc": "这个国家……已经不需要你我曾效忠的主人，也不需要你我了。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 28,
+      "relatedStoryId": "activities/act55side/level_act55side_10_beg",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_29": {
+      "displayId": "cgId_ssLine_act55side_29",
+      "cgList": [
+        "79_i18"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "决断",
+      "displayDesc": "勋章掉落的声音，不会比良心坠地时更响。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 29,
+      "relatedStoryId": "activities/act55side/level_act55side_10_beg",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_30": {
+      "displayId": "cgId_ssLine_act55side_30",
+      "cgList": [
+        "79_i12_1"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "往日残响",
+      "displayDesc": "……姐姐？",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 30,
+      "relatedStoryId": "activities/act55side/level_act55side_10_beg",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_31": {
+      "displayId": "cgId_ssLine_act55side_31",
+      "cgList": [
+        "79_i12_3"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "目今回声",
+      "displayDesc": "姐姐。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 31,
+      "relatedStoryId": "activities/act55side/level_act55side_10_beg",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_32": {
+      "displayId": "cgId_ssLine_act55side_32",
+      "cgList": [
+        "79_i29_2"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "找到她",
+      "displayDesc": "我听到了那条黑蛇对我说的一切蛊惑的话语。\n我也听见了你的回答。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 32,
+      "relatedStoryId": "activities/act55side/level_act55side_10_end",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_33": {
+      "displayId": "cgId_ssLine_act55side_33",
+      "cgList": [
+        "79_i29_1"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "握紧她",
+      "displayDesc": "黑发的青年皱了皱眉，很快又舒展开。她朝塔露拉笑了一下，露出能让她的朋友安心的笑容。\n在她的身后，零散的蛇影，正在扭成一团，它发出可怖又凄凉的尖啸。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 33,
+      "relatedStoryId": "activities/act55side/level_act55side_10_end",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_34": {
+      "displayId": "cgId_ssLine_act55side_34",
+      "cgList": [
+        "79_i28"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "斩断锁链与一切",
+      "displayDesc": "塔露拉忍不住会去想……如果是在五年前，甚至是更早的时候，自己能挥出这一剑，是不是可以挽回无数悲剧？",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 34,
+      "relatedStoryId": "activities/act55side/level_act55side_10_end",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_35": {
+      "displayId": "cgId_ssLine_act55side_35",
+      "cgList": [
+        "79_i13_1",
+        "79_i13_2",
+        "79_i13_3"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "从未拥有",
+      "displayDesc": "即使这只手如此冰冷，即使这真实如此虚幻，至少，最后可以在记忆中留下这本不可能存在的时刻……也许？",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 35,
+      "relatedStoryId": "activities/act55side/level_act55side_10_end",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_36": {
+      "displayId": "cgId_ssLine_act55side_36",
+      "cgList": [
+        "79_i27"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "滚烫的夜幕",
+      "displayDesc": "屹立千年的殿堂，在她的眼前，正在一点点化为灰烬。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 36,
+      "relatedStoryId": "activities/act55side/level_act55side_10_end",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_37": {
+      "displayId": "cgId_ssLine_act55side_37",
+      "cgList": [
+        "79_i32"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "生花",
+      "displayDesc": "顺着小女孩手指的方向看去，她在漫天的烟尘里，看到了一抹扎眼的白色。\n在这个依然寒冷的夜晚，圣骏堡的城墙脚下，开出了一朵报春的花。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 37,
+      "relatedStoryId": "activities/act55side/level_act55side_10_end",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_38": {
+      "displayId": "cgId_ssLine_act55side_38",
+      "cgList": [
+        "79_i26_1",
+        "79_i26_2"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "无愧",
+      "displayDesc": "远处的火光照亮了半边天空，战士刀刃上的火渐渐熄灭。\n乌萨斯的复仇者，完成了他最后的复仇。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 38,
+      "relatedStoryId": "activities/act55side/level_act55side_10_end",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_39": {
+      "displayId": "cgId_ssLine_act55side_39",
+      "cgList": [
+        "79_i31"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "人民万岁",
+      "displayDesc": "一千年过去了，创造出了一切的人们，终于有资格决定自己造物的命运。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 39,
+      "relatedStoryId": "activities/act55side/level_act55side_10_end",
+      "relatedStageId": "act55side_10"
+    },
+    "cgId_ssLine_act55side_40": {
+      "displayId": "cgId_ssLine_act55side_40",
+      "cgList": [
+        "79_i23"
+      ],
+      "cgSource": "IMAGE",
+      "displayName": "“好梦”",
+      "displayDesc": "我们已经忍耐过了最寒冷的严冬，现在是时候拿回推开窗的勇气。\n推开窗看看吧。\n春天已经到了。",
+      "storySetId": "setId_ssLine_act55side",
+      "sortId": 40,
+      "relatedStoryId": "activities/act55side/level_act55side_st04",
+      "relatedStageId": "act55side_st04"
     },
     "cgId_ssLine_act16side_1": {
       "displayId": "cgId_ssLine_act16side_1",
@@ -575311,6 +577628,53 @@
         "cgId_ssLine_act51side_17"
       ]
     },
+    "setId_ssLine_act55side": {
+      "storySetId": "setId_ssLine_act55side",
+      "storylineId": "ssLine_13",
+      "locationId": "ssLine_act55side",
+      "displays": [
+        "cgId_ssLine_act55side_1",
+        "cgId_ssLine_act55side_2",
+        "cgId_ssLine_act55side_3",
+        "cgId_ssLine_act55side_4",
+        "cgId_ssLine_act55side_5",
+        "cgId_ssLine_act55side_6",
+        "cgId_ssLine_act55side_7",
+        "cgId_ssLine_act55side_8",
+        "cgId_ssLine_act55side_9",
+        "cgId_ssLine_act55side_10",
+        "cgId_ssLine_act55side_11",
+        "cgId_ssLine_act55side_12",
+        "cgId_ssLine_act55side_13",
+        "cgId_ssLine_act55side_14",
+        "cgId_ssLine_act55side_15",
+        "cgId_ssLine_act55side_16",
+        "cgId_ssLine_act55side_17",
+        "cgId_ssLine_act55side_18",
+        "cgId_ssLine_act55side_19",
+        "cgId_ssLine_act55side_20",
+        "cgId_ssLine_act55side_21",
+        "cgId_ssLine_act55side_22",
+        "cgId_ssLine_act55side_23",
+        "cgId_ssLine_act55side_24",
+        "cgId_ssLine_act55side_25",
+        "cgId_ssLine_act55side_26",
+        "cgId_ssLine_act55side_27",
+        "cgId_ssLine_act55side_28",
+        "cgId_ssLine_act55side_29",
+        "cgId_ssLine_act55side_30",
+        "cgId_ssLine_act55side_31",
+        "cgId_ssLine_act55side_32",
+        "cgId_ssLine_act55side_33",
+        "cgId_ssLine_act55side_34",
+        "cgId_ssLine_act55side_35",
+        "cgId_ssLine_act55side_36",
+        "cgId_ssLine_act55side_37",
+        "cgId_ssLine_act55side_38",
+        "cgId_ssLine_act55side_39",
+        "cgId_ssLine_act55side_40"
+      ]
+    },
     "setId_ssLine_act16side": {
       "storySetId": "setId_ssLine_act16side",
       "storylineId": "ssLine_2",
@@ -579196,6 +581560,342 @@
       "sortId": 2,
       "compositeType": "NONE",
       "storySetId": "setId_ssLine_act51side"
+    },
+    "79_i01": {
+      "cgId": "79_i01",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i01_1": {
+      "cgId": "79_i01_1",
+      "sortId": 1,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i02": {
+      "cgId": "79_i02",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i14": {
+      "cgId": "79_i14",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i34": {
+      "cgId": "79_i34",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i15": {
+      "cgId": "79_i15",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i16_1": {
+      "cgId": "79_i16_1",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i16_2": {
+      "cgId": "79_i16_2",
+      "sortId": 1,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i16_3": {
+      "cgId": "79_i16_3",
+      "sortId": 2,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i03": {
+      "cgId": "79_i03",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i04": {
+      "cgId": "79_i04",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i35": {
+      "cgId": "79_i35",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i05": {
+      "cgId": "79_i05",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i06": {
+      "cgId": "79_i06",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i07": {
+      "cgId": "79_i07",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i20": {
+      "cgId": "79_i20",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i19": {
+      "cgId": "79_i19",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i33": {
+      "cgId": "79_i33",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i21_1": {
+      "cgId": "79_i21_1",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i21_2": {
+      "cgId": "79_i21_2",
+      "sortId": 1,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i21_3": {
+      "cgId": "79_i21_3",
+      "sortId": 2,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i08_1": {
+      "cgId": "79_i08_1",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i08_2": {
+      "cgId": "79_i08_2",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i08_3": {
+      "cgId": "79_i08_3",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i22_1": {
+      "cgId": "79_i22_1",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i22_3": {
+      "cgId": "79_i22_3",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i10": {
+      "cgId": "79_i10",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i24": {
+      "cgId": "79_i24",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i30": {
+      "cgId": "79_i30",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i25": {
+      "cgId": "79_i25",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i09": {
+      "cgId": "79_i09",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i11": {
+      "cgId": "79_i11",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i17": {
+      "cgId": "79_i17",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i18": {
+      "cgId": "79_i18",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i12_1": {
+      "cgId": "79_i12_1",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i12_3": {
+      "cgId": "79_i12_3",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i29_2": {
+      "cgId": "79_i29_2",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i29_1": {
+      "cgId": "79_i29_1",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i28": {
+      "cgId": "79_i28",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i13_1": {
+      "cgId": "79_i13_1",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i13_2": {
+      "cgId": "79_i13_2",
+      "sortId": 1,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i13_3": {
+      "cgId": "79_i13_3",
+      "sortId": 2,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i27": {
+      "cgId": "79_i27",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i32": {
+      "cgId": "79_i32",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i26_1": {
+      "cgId": "79_i26_1",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i26_2": {
+      "cgId": "79_i26_2",
+      "sortId": 1,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i31": {
+      "cgId": "79_i31",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
+    },
+    "79_i23": {
+      "cgId": "79_i23",
+      "sortId": 0,
+      "compositeType": "NONE",
+      "compositeList": null,
+      "storySetId": "setId_ssLine_act55side"
     },
     "26_i07": {
       "cgId": "26_i07",

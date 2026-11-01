@@ -1769,7 +1769,7 @@
         "tauntLevel": 0,
         "massLevel": 2,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -1779,7 +1779,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -1812,7 +1813,7 @@
         "tauntLevel": 0,
         "massLevel": 2,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -1822,7 +1823,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -1855,7 +1857,7 @@
         "tauntLevel": 0,
         "massLevel": 1,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -1865,7 +1867,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -1898,7 +1901,7 @@
         "tauntLevel": 0,
         "massLevel": 1,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -1908,7 +1911,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -1941,9 +1945,9 @@
         "tauntLevel": 0,
         "massLevel": 1,
         "baseForceLevel": 0,
-        "stunImmune": true,
-        "silenceImmune": false,
-        "sleepImmune": true,
+        "stunImmune": false,
+        "silenceImmune": true,
+        "sleepImmune": false,
         "frozenImmune": false,
         "levitateImmune": false,
         "disarmedCombatImmune": false,
@@ -1951,7 +1955,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -1984,9 +1989,9 @@
         "tauntLevel": 0,
         "massLevel": 1,
         "baseForceLevel": 0,
-        "stunImmune": true,
-        "silenceImmune": false,
-        "sleepImmune": true,
+        "stunImmune": false,
+        "silenceImmune": true,
+        "sleepImmune": false,
         "frozenImmune": false,
         "levitateImmune": false,
         "disarmedCombatImmune": false,
@@ -1994,7 +1999,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2027,7 +2033,7 @@
         "tauntLevel": 0,
         "massLevel": 4,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2037,7 +2043,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2070,7 +2077,7 @@
         "tauntLevel": 0,
         "massLevel": 4,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2080,7 +2087,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2113,7 +2121,7 @@
         "tauntLevel": 0,
         "massLevel": 3,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2123,7 +2131,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2171,7 +2180,7 @@
         "tauntLevel": 0,
         "massLevel": 3,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2181,7 +2190,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2229,7 +2239,7 @@
         "tauntLevel": 0,
         "massLevel": 3,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2239,7 +2249,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2302,7 +2313,7 @@
         "tauntLevel": 0,
         "massLevel": 3,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2312,7 +2323,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2375,7 +2387,7 @@
         "tauntLevel": 0,
         "massLevel": 4,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2385,7 +2397,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2418,7 +2431,7 @@
         "tauntLevel": 0,
         "massLevel": 4,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2428,7 +2441,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2461,7 +2475,7 @@
         "tauntLevel": 0,
         "massLevel": 4,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2471,7 +2485,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2510,7 +2525,7 @@
         "tauntLevel": 0,
         "massLevel": 4,
         "baseForceLevel": 0,
-        "stunImmune": true,
+        "stunImmune": false,
         "silenceImmune": false,
         "sleepImmune": false,
         "frozenImmune": false,
@@ -2520,7 +2535,8 @@
         "palsyImmune": false,
         "attractImmune": false,
         "teleportImmune": false,
-        "groundBoundImmune": false
+        "groundBoundImmune": false,
+        "blockVolume": -1
       },
       "applyWay": "MELEE",
       "motion": "WALK",

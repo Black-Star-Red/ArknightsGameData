@@ -44935,7 +44935,7 @@
       "obtainApproach": "见习任务获得",
       "hideInItemGet": false,
       "classifyType": "NONE",
-      "itemType": 97,
+      "itemType": "OPEN_SERVER_CREDIT",
       "stageDropList": [],
       "buildingProductList": [],
       "voucherRelateList": null,

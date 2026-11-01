@@ -1,5 +1,5 @@
 {
-  "probed_at": "2026-11-01T00:26:11Z",
+  "probed_at": "2026-11-01T02:45:39Z",
   "apk": {
     "entry": "https://ak.hypergryph.com/downloads/android_lastest",
     "final_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/package/1/1/Android/79.0.0_R4C8v7EmosKsRK1Q/arknights-hg-2791.apk",
@@ -22,8 +22,8 @@
   "fbs": {
     "repo": "MooncellWiki/OpenArknightsFBS",
     "branch": "main",
-    "sha": "dbbc98306982259956f271b71c7fb63a05cdd5d5",
-    "message": "Update 2.7.81"
+    "sha": "6b17ffebbfcc5cc5a9c743eb69822f8e8294e739",
+    "message": "Update 2.7.91"
   },
   "studio": {
     "repo": "aelurum/AssetStudio",

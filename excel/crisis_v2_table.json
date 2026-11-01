@@ -115,7 +115,8 @@
           "buildableMask": "ALL",
           "playerSideMask": "ALL",
           "sideType": "ALL",
-          "heightTypeMask": "ALL"
+          "heightTypeMask": "ALL",
+          "mapLayerMask": "ALL"
         },
         "blackboard": [
           {
@@ -134,7 +135,8 @@
           "buildableMask": "ALL",
           "playerSideMask": "ALL",
           "sideType": "ALL",
-          "heightTypeMask": "ALL"
+          "heightTypeMask": "ALL",
+          "mapLayerMask": "ALL"
         },
         "blackboard": [
           {
@@ -153,7 +155,8 @@
           "buildableMask": "ALL",
           "playerSideMask": "ALL",
           "sideType": "ALL",
-          "heightTypeMask": "ALL"
+          "heightTypeMask": "ALL",
+          "mapLayerMask": "ALL"
         },
         "blackboard": [
           {
@@ -172,7 +175,8 @@
           "buildableMask": "ALL",
           "playerSideMask": "ALL",
           "sideType": "ALL",
-          "heightTypeMask": "ALL"
+          "heightTypeMask": "ALL",
+          "mapLayerMask": "ALL"
         },
         "blackboard": [
           {
@@ -191,7 +195,8 @@
           "buildableMask": "ALL",
           "playerSideMask": "ALL",
           "sideType": "ALL",
-          "heightTypeMask": "ALL"
+          "heightTypeMask": "ALL",
+          "mapLayerMask": "ALL"
         },
         "blackboard": [
           {
@@ -250,7 +255,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -272,7 +278,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -314,7 +321,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -331,7 +339,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -352,7 +361,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -378,7 +388,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -395,7 +406,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -437,7 +449,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -482,7 +495,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -503,7 +517,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -539,7 +554,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -560,7 +576,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -626,7 +643,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -656,7 +674,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -693,7 +712,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -718,7 +738,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -754,7 +775,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -786,7 +808,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -818,7 +841,8 @@
                         "buildableMask": "RANGED",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -851,7 +875,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -868,7 +893,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -885,7 +911,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -922,7 +949,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -939,7 +967,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -956,7 +985,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -993,7 +1023,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1010,7 +1041,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1055,7 +1087,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1072,7 +1105,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1117,7 +1151,8 @@
                         "buildableMask": "MELEE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1150,7 +1185,8 @@
                         "buildableMask": "MELEE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1183,7 +1219,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -1210,7 +1247,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -1237,7 +1275,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -1282,7 +1321,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1303,7 +1343,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1325,7 +1366,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1346,7 +1388,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1367,7 +1410,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1389,7 +1433,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1406,7 +1451,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1439,7 +1485,8 @@
                         "buildableMask": "RANGED",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -1466,7 +1513,8 @@
                         "buildableMask": "MELEE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -1492,7 +1540,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1524,7 +1573,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1541,7 +1591,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1558,7 +1609,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1594,7 +1646,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1611,7 +1664,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1643,7 +1697,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1680,7 +1735,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1697,7 +1753,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1729,7 +1786,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1762,7 +1820,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1795,7 +1854,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1828,7 +1888,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1845,7 +1906,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1866,7 +1928,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1899,7 +1962,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1920,7 +1984,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1957,7 +2022,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1974,7 +2040,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -1995,7 +2062,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2032,7 +2100,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2049,7 +2118,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2070,7 +2140,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2107,7 +2178,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2140,7 +2212,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2191,7 +2264,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2213,7 +2287,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2238,7 +2313,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2259,7 +2335,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2280,7 +2357,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2301,7 +2379,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2318,7 +2397,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2343,7 +2423,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2364,7 +2445,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2397,7 +2479,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2418,7 +2501,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2464,7 +2548,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2501,7 +2586,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2518,7 +2604,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2551,7 +2638,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2568,7 +2656,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2606,7 +2695,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2628,7 +2718,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2650,7 +2741,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2688,7 +2780,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2726,7 +2819,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2755,7 +2849,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2788,7 +2883,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2826,7 +2922,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2863,7 +2960,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2908,7 +3006,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2941,7 +3040,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2963,7 +3063,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -2984,7 +3085,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3006,7 +3108,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3043,7 +3146,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3073,7 +3177,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3094,7 +3199,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3131,7 +3237,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3169,7 +3276,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3202,7 +3310,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3219,7 +3328,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3252,7 +3362,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3273,7 +3384,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3310,7 +3422,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3327,7 +3440,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3344,7 +3458,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3381,7 +3496,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3410,7 +3526,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3427,7 +3544,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3464,7 +3582,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3497,7 +3616,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3530,7 +3650,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3563,7 +3684,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3596,7 +3718,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3629,7 +3752,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3662,7 +3786,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3695,7 +3820,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3746,7 +3872,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3768,7 +3895,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3785,7 +3913,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3802,7 +3931,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3819,7 +3949,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3836,7 +3967,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3869,7 +4001,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3890,7 +4023,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3923,7 +4057,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3949,7 +4084,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -3986,7 +4122,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4023,7 +4160,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4045,7 +4183,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4067,7 +4206,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4089,7 +4229,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4111,7 +4252,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4133,7 +4275,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4159,7 +4302,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4185,7 +4329,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4211,7 +4356,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4243,7 +4389,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4264,7 +4411,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4285,7 +4433,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4310,7 +4459,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4327,7 +4477,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4359,7 +4510,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4380,7 +4532,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4401,7 +4554,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4418,7 +4572,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4451,7 +4606,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4472,7 +4628,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4497,7 +4654,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4529,7 +4687,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4562,7 +4721,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4594,7 +4754,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4611,7 +4772,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4628,7 +4790,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4649,7 +4812,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4670,7 +4834,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4703,7 +4868,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4736,7 +4902,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4769,7 +4936,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4802,7 +4970,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4832,7 +5001,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4869,7 +5039,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4890,7 +5061,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4932,7 +5104,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -4965,7 +5138,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -4992,7 +5166,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5025,7 +5200,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -5091,7 +5267,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5113,7 +5290,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5139,7 +5317,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5156,7 +5335,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5173,7 +5353,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5206,7 +5387,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5223,7 +5405,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5240,7 +5423,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5266,7 +5450,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5308,7 +5493,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5334,7 +5520,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5371,7 +5558,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5412,7 +5600,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5460,7 +5649,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5477,7 +5667,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5538,7 +5729,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5555,7 +5747,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5595,7 +5788,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5616,7 +5810,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5653,7 +5848,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5679,7 +5875,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5712,7 +5909,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5738,7 +5936,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5771,7 +5970,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5804,7 +6004,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5837,7 +6038,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5874,7 +6076,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5911,7 +6114,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5944,7 +6148,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -5977,7 +6182,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6010,7 +6216,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6043,7 +6250,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6076,7 +6284,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6109,7 +6318,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6142,7 +6352,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6193,7 +6404,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6215,7 +6427,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6248,7 +6461,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6270,7 +6484,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6291,7 +6506,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6324,7 +6540,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6350,7 +6567,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6375,7 +6593,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6407,7 +6626,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6439,7 +6659,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6461,7 +6682,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6497,7 +6719,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6529,7 +6752,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6561,7 +6785,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6602,7 +6827,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6639,7 +6865,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6676,7 +6903,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6709,7 +6937,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6742,7 +6971,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6775,7 +7005,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6808,7 +7039,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6841,7 +7073,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6874,7 +7107,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6907,7 +7141,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -6934,7 +7169,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -6967,7 +7203,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": []
                     }
@@ -7013,7 +7250,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7035,7 +7273,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7072,7 +7311,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7105,7 +7345,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7131,7 +7372,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7157,7 +7399,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7183,7 +7426,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7209,7 +7453,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7235,7 +7480,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7261,7 +7507,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7287,7 +7534,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7313,7 +7561,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7339,7 +7588,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7365,7 +7615,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7391,7 +7642,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7433,7 +7685,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7454,7 +7707,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7475,7 +7729,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7513,7 +7768,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7546,7 +7802,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7579,7 +7836,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7596,7 +7854,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7613,7 +7872,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7634,7 +7894,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7671,7 +7932,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7708,7 +7970,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7729,7 +7992,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7762,7 +8026,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7783,7 +8048,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7804,7 +8070,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7830,7 +8097,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7863,7 +8131,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7884,7 +8153,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7906,7 +8176,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7939,7 +8210,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7960,7 +8232,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -7981,7 +8254,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8003,7 +8277,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8036,7 +8311,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8069,7 +8345,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8102,7 +8379,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8135,7 +8413,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8168,7 +8447,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8201,7 +8481,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8234,7 +8515,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8267,7 +8549,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8319,7 +8602,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8341,7 +8625,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8374,7 +8659,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8407,7 +8693,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8424,7 +8711,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8457,7 +8745,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8483,7 +8772,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8505,7 +8795,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8527,7 +8818,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8573,7 +8865,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8594,7 +8887,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8615,7 +8909,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8648,7 +8943,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8669,7 +8965,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8706,7 +9003,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8739,7 +9037,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8772,7 +9071,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8805,7 +9105,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8838,7 +9139,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8871,7 +9173,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8904,7 +9207,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8937,7 +9241,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -8970,7 +9275,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9007,7 +9313,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9044,7 +9351,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9077,7 +9385,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9098,7 +9407,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9115,7 +9425,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9136,7 +9447,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9162,7 +9474,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9195,7 +9508,8 @@
                         "buildableMask": "ALL",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "ALL"
+                        "heightTypeMask": "ALL",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9216,7 +9530,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9241,7 +9556,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9274,7 +9590,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
@@ -9307,7 +9624,8 @@
                         "buildableMask": "NONE",
                         "playerSideMask": "ALL",
                         "sideType": "ALL",
-                        "heightTypeMask": "NONE"
+                        "heightTypeMask": "NONE",
+                        "mapLayerMask": "ALL"
                       },
                       "blackboard": [
                         {
