@@ -6448,7 +6448,7 @@
             "m_value": 0.0
           },
           "stunImmune": {
-            "m_defined": true,
+            "m_defined": false,
             "m_value": true
           },
           "silenceImmune": {
@@ -6468,8 +6468,8 @@
             "m_value": true
           },
           "disarmedCombatImmune": {
-            "m_defined": false,
-            "m_value": false
+            "m_defined": true,
+            "m_value": true
           },
           "fearedImmune": {
             "m_defined": false,
@@ -6862,7 +6862,7 @@
             "m_value": 0.0
           },
           "stunImmune": {
-            "m_defined": true,
+            "m_defined": false,
             "m_value": true
           },
           "silenceImmune": {
@@ -6882,8 +6882,8 @@
             "m_value": true
           },
           "disarmedCombatImmune": {
-            "m_defined": false,
-            "m_value": false
+            "m_defined": true,
+            "m_value": true
           },
           "fearedImmune": {
             "m_defined": false,

@@ -4491,6 +4491,33 @@
       "canPreview": false,
       "hasAdditionalPanel": false,
       "diamondRewardCount": 0
+    },
+    "act55side_zone1": {
+      "zoneID": "act55side_zone1",
+      "zoneIndex": 0,
+      "type": "ACTIVITY",
+      "zoneNameSecond": "残照终尽",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
+    },
+    "act55side_zone2": {
+      "zoneID": "act55side_zone2",
+      "zoneIndex": 1,
+      "type": "ACTIVITY",
+      "zoneNameSecond": "长冬初青",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
+    },
+    "act55side_zone3": {
+      "zoneID": "act55side_zone3",
+      "zoneIndex": 2,
+      "type": "ACTIVITY",
+      "zoneNameSecond": "世纪之春",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
     }
   },
   "weeklyAdditionInfo": {
@@ -4580,6 +4607,18 @@
     }
   },
   "zoneValidInfo": {
+    "act55side_zone1": {
+      "startTs": 1793487600,
+      "endTs": 1795291199
+    },
+    "act55side_zone2": {
+      "startTs": 1794124800,
+      "endTs": 1795291199
+    },
+    "act55side_zone3": {
+      "startTs": 1794729600,
+      "endTs": 1795291199
+    },
     "act1museum_zone_1": {
       "startTs": 1792848600,
       "endTs": 1793995199
