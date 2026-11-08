@@ -80240,6 +80240,778 @@
         "onYear": 0,
         "onPeriod": 0
       }
+    },
+    "char_618_acrbot#1": {
+      "skinId": "char_618_acrbot#1",
+      "charId": "char_618_acrbot",
+      "illustId": "illust_char_618_acrbot_1",
+      "avatarId": "char_618_acrbot",
+      "portraitId": "char_618_acrbot_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false,
+        "skinOrPrefabId": "DefaultSkin"
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "char_618_acrbot#2": {
+      "skinId": "char_618_acrbot#2",
+      "charId": "char_618_acrbot",
+      "illustId": "illust_char_618_acrbot_2",
+      "avatarId": "char_618_acrbot_2",
+      "portraitId": "char_618_acrbot_2",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false,
+        "skinOrPrefabId": "DefaultSkin"
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_2",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -10,
+        "sortId": -1,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1126_acarm126#1": {
+      "skinId": "trap_1126_acarm126#1",
+      "charId": "trap_1126_acarm126",
+      "illustId": "illust_trap_1126_acarm126_1",
+      "avatarId": "trap_1126_acarm126",
+      "portraitId": "trap_1126_acarm126_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1127_acarm127#1": {
+      "skinId": "trap_1127_acarm127#1",
+      "charId": "trap_1127_acarm127",
+      "illustId": "illust_trap_1127_acarm127_1",
+      "avatarId": "trap_1127_acarm127",
+      "portraitId": "trap_1127_acarm127_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1128_acarm128#1": {
+      "skinId": "trap_1128_acarm128#1",
+      "charId": "trap_1128_acarm128",
+      "illustId": "illust_trap_1128_acarm128_1",
+      "avatarId": "trap_1128_acarm128",
+      "portraitId": "trap_1128_acarm128_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1129_acarm129#1": {
+      "skinId": "trap_1129_acarm129#1",
+      "charId": "trap_1129_acarm129",
+      "illustId": "illust_trap_1129_acarm129_1",
+      "avatarId": "trap_1129_acarm129",
+      "portraitId": "trap_1129_acarm129_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1130_acarm130#1": {
+      "skinId": "trap_1130_acarm130#1",
+      "charId": "trap_1130_acarm130",
+      "illustId": "illust_trap_1130_acarm130_1",
+      "avatarId": "trap_1130_acarm130",
+      "portraitId": "trap_1130_acarm130_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1131_acarm131#1": {
+      "skinId": "trap_1131_acarm131#1",
+      "charId": "trap_1131_acarm131",
+      "illustId": "illust_trap_1131_acarm131_1",
+      "avatarId": "trap_1131_acarm131",
+      "portraitId": "trap_1131_acarm131_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1132_acarm132#1": {
+      "skinId": "trap_1132_acarm132#1",
+      "charId": "trap_1132_acarm132",
+      "illustId": "illust_trap_1132_acarm132_1",
+      "avatarId": "trap_1132_acarm132",
+      "portraitId": "trap_1132_acarm132_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1133_acarm133#1": {
+      "skinId": "trap_1133_acarm133#1",
+      "charId": "trap_1133_acarm133",
+      "illustId": "illust_trap_1133_acarm133_1",
+      "avatarId": "trap_1133_acarm133",
+      "portraitId": "trap_1133_acarm133_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1134_acarm134#1": {
+      "skinId": "trap_1134_acarm134#1",
+      "charId": "trap_1134_acarm134",
+      "illustId": "illust_trap_1134_acarm134_1",
+      "avatarId": "trap_1134_acarm134",
+      "portraitId": "trap_1134_acarm134_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1136_acarm136#1": {
+      "skinId": "trap_1136_acarm136#1",
+      "charId": "trap_1136_acarm136",
+      "illustId": "illust_trap_1136_acarm136_1",
+      "avatarId": "trap_1136_acarm136",
+      "portraitId": "trap_1136_acarm136_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1137_acarm137#1": {
+      "skinId": "trap_1137_acarm137#1",
+      "charId": "trap_1137_acarm137",
+      "illustId": "illust_trap_1137_acarm137_1",
+      "avatarId": "trap_1137_acarm137",
+      "portraitId": "trap_1137_acarm137_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1138_acarm138#1": {
+      "skinId": "trap_1138_acarm138#1",
+      "charId": "trap_1138_acarm138",
+      "illustId": "illust_trap_1138_acarm138_1",
+      "avatarId": "trap_1138_acarm138",
+      "portraitId": "trap_1138_acarm138_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1139_acarm139#1": {
+      "skinId": "trap_1139_acarm139#1",
+      "charId": "trap_1139_acarm139",
+      "illustId": "illust_trap_1139_acarm139_1",
+      "avatarId": "trap_1139_acarm139",
+      "portraitId": "trap_1139_acarm139_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1140_acarm140#1": {
+      "skinId": "trap_1140_acarm140#1",
+      "charId": "trap_1140_acarm140",
+      "illustId": "illust_trap_1140_acarm140_1",
+      "avatarId": "trap_1140_acarm140",
+      "portraitId": "trap_1140_acarm140_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1141_acarm141#1": {
+      "skinId": "trap_1141_acarm141#1",
+      "charId": "trap_1141_acarm141",
+      "illustId": "illust_trap_1141_acarm141_1",
+      "avatarId": "trap_1141_acarm141",
+      "portraitId": "trap_1141_acarm141_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1142_acarm142#1": {
+      "skinId": "trap_1142_acarm142#1",
+      "charId": "trap_1142_acarm142",
+      "illustId": "illust_trap_1142_acarm142_1",
+      "avatarId": "trap_1142_acarm142",
+      "portraitId": "trap_1142_acarm142_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1143_acarm143#1": {
+      "skinId": "trap_1143_acarm143#1",
+      "charId": "trap_1143_acarm143",
+      "illustId": "illust_trap_1143_acarm143_1",
+      "avatarId": "trap_1143_acarm143",
+      "portraitId": "trap_1143_acarm143_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1144_acarm144#1": {
+      "skinId": "trap_1144_acarm144#1",
+      "charId": "trap_1144_acarm144",
+      "illustId": "illust_trap_1144_acarm144_1",
+      "avatarId": "trap_1144_acarm144",
+      "portraitId": "trap_1144_acarm144_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1145_acarm145#1": {
+      "skinId": "trap_1145_acarm145#1",
+      "charId": "trap_1145_acarm145",
+      "illustId": "illust_trap_1145_acarm145_1",
+      "avatarId": "trap_1145_acarm145",
+      "portraitId": "trap_1145_acarm145_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1146_acarm146#1": {
+      "skinId": "trap_1146_acarm146#1",
+      "charId": "trap_1146_acarm146",
+      "illustId": "illust_trap_1146_acarm146_1",
+      "avatarId": "trap_1146_acarm146",
+      "portraitId": "trap_1146_acarm146_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1147_acarm147#1": {
+      "skinId": "trap_1147_acarm147#1",
+      "charId": "trap_1147_acarm147",
+      "illustId": "illust_trap_1147_acarm147_1",
+      "avatarId": "trap_1147_acarm147",
+      "portraitId": "trap_1147_acarm147_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1148_acarm148#1": {
+      "skinId": "trap_1148_acarm148#1",
+      "charId": "trap_1148_acarm148",
+      "illustId": "illust_trap_1148_acarm148_1",
+      "avatarId": "trap_1148_acarm148",
+      "portraitId": "trap_1148_acarm148_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1149_acarm149#1": {
+      "skinId": "trap_1149_acarm149#1",
+      "charId": "trap_1149_acarm149",
+      "illustId": "illust_trap_1149_acarm149_1",
+      "avatarId": "trap_1149_acarm149",
+      "portraitId": "trap_1149_acarm149_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1150_acarm150#1": {
+      "skinId": "trap_1150_acarm150#1",
+      "charId": "trap_1150_acarm150",
+      "illustId": "illust_trap_1150_acarm150_1",
+      "avatarId": "trap_1150_acarm150",
+      "portraitId": "trap_1150_acarm150_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1151_acarm151#1": {
+      "skinId": "trap_1151_acarm151#1",
+      "charId": "trap_1151_acarm151",
+      "illustId": "illust_trap_1151_acarm151_1",
+      "avatarId": "trap_1151_acarm151",
+      "portraitId": "trap_1151_acarm151_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1152_acarm152#1": {
+      "skinId": "trap_1152_acarm152#1",
+      "charId": "trap_1152_acarm152",
+      "illustId": "illust_trap_1152_acarm152_1",
+      "avatarId": "trap_1152_acarm152",
+      "portraitId": "trap_1152_acarm152_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1153_acarm153#1": {
+      "skinId": "trap_1153_acarm153#1",
+      "charId": "trap_1153_acarm153",
+      "illustId": "illust_trap_1153_acarm153_1",
+      "avatarId": "trap_1153_acarm153",
+      "portraitId": "trap_1153_acarm153_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1154_acarm154#1": {
+      "skinId": "trap_1154_acarm154#1",
+      "charId": "trap_1154_acarm154",
+      "illustId": "illust_trap_1154_acarm154_1",
+      "avatarId": "trap_1154_acarm154",
+      "portraitId": "trap_1154_acarm154_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1155_acarm155#1": {
+      "skinId": "trap_1155_acarm155#1",
+      "charId": "trap_1155_acarm155",
+      "illustId": "illust_trap_1155_acarm155_1",
+      "avatarId": "trap_1155_acarm155",
+      "portraitId": "trap_1155_acarm155_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1156_acarm156#1": {
+      "skinId": "trap_1156_acarm156#1",
+      "charId": "trap_1156_acarm156",
+      "illustId": "illust_trap_1156_acarm156_1",
+      "avatarId": "trap_1156_acarm156",
+      "portraitId": "trap_1156_acarm156_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1157_acarm157#1": {
+      "skinId": "trap_1157_acarm157#1",
+      "charId": "trap_1157_acarm157",
+      "illustId": "illust_trap_1157_acarm157_1",
+      "avatarId": "trap_1157_acarm157",
+      "portraitId": "trap_1157_acarm157_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_1158_acarm158#1": {
+      "skinId": "trap_1158_acarm158#1",
+      "charId": "trap_1158_acarm158",
+      "illustId": "illust_trap_1158_acarm158_1",
+      "avatarId": "trap_1158_acarm158",
+      "portraitId": "trap_1158_acarm158_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
+    },
+    "trap_2000_acclsr#1": {
+      "skinId": "trap_2000_acclsr#1",
+      "charId": "trap_2000_acclsr",
+      "illustId": "illust_trap_2000_acclsr_1",
+      "avatarId": "trap_2000_acclsr",
+      "portraitId": "trap_2000_acclsr_1",
+      "buildingId": "",
+      "battleSkin": {
+        "overwritePrefab": false
+      },
+      "isBuySkin": false,
+      "voiceType": "NONE",
+      "displaySkin": {
+        "skinGroupId": "ILLUST_0",
+        "skinGroupName": "默认服装",
+        "skinGroupSortIndex": -50,
+        "sortId": -3,
+        "getTime": 0,
+        "onYear": 0,
+        "onPeriod": 0
+      }
     }
   },
   "buildinEvolveMap": {
@@ -84870,6 +85642,109 @@
     },
     "trap_355_dsjsye": {
       "0": "trap_355_dsjsye#1"
+    },
+    "char_618_acrbot": {
+      "0": "char_618_acrbot#1",
+      "2": "char_618_acrbot#2"
+    },
+    "trap_1126_acarm126": {
+      "0": "trap_1126_acarm126#1"
+    },
+    "trap_1127_acarm127": {
+      "0": "trap_1127_acarm127#1"
+    },
+    "trap_1128_acarm128": {
+      "0": "trap_1128_acarm128#1"
+    },
+    "trap_1129_acarm129": {
+      "0": "trap_1129_acarm129#1"
+    },
+    "trap_1130_acarm130": {
+      "0": "trap_1130_acarm130#1"
+    },
+    "trap_1131_acarm131": {
+      "0": "trap_1131_acarm131#1"
+    },
+    "trap_1132_acarm132": {
+      "0": "trap_1132_acarm132#1"
+    },
+    "trap_1133_acarm133": {
+      "0": "trap_1133_acarm133#1"
+    },
+    "trap_1134_acarm134": {
+      "0": "trap_1134_acarm134#1"
+    },
+    "trap_1136_acarm136": {
+      "0": "trap_1136_acarm136#1"
+    },
+    "trap_1137_acarm137": {
+      "0": "trap_1137_acarm137#1"
+    },
+    "trap_1138_acarm138": {
+      "0": "trap_1138_acarm138#1"
+    },
+    "trap_1139_acarm139": {
+      "0": "trap_1139_acarm139#1"
+    },
+    "trap_1140_acarm140": {
+      "0": "trap_1140_acarm140#1"
+    },
+    "trap_1141_acarm141": {
+      "0": "trap_1141_acarm141#1"
+    },
+    "trap_1142_acarm142": {
+      "0": "trap_1142_acarm142#1"
+    },
+    "trap_1143_acarm143": {
+      "0": "trap_1143_acarm143#1"
+    },
+    "trap_1144_acarm144": {
+      "0": "trap_1144_acarm144#1"
+    },
+    "trap_1145_acarm145": {
+      "0": "trap_1145_acarm145#1"
+    },
+    "trap_1146_acarm146": {
+      "0": "trap_1146_acarm146#1"
+    },
+    "trap_1147_acarm147": {
+      "0": "trap_1147_acarm147#1"
+    },
+    "trap_1148_acarm148": {
+      "0": "trap_1148_acarm148#1"
+    },
+    "trap_1149_acarm149": {
+      "0": "trap_1149_acarm149#1"
+    },
+    "trap_1150_acarm150": {
+      "0": "trap_1150_acarm150#1"
+    },
+    "trap_1151_acarm151": {
+      "0": "trap_1151_acarm151#1"
+    },
+    "trap_1152_acarm152": {
+      "0": "trap_1152_acarm152#1"
+    },
+    "trap_1153_acarm153": {
+      "0": "trap_1153_acarm153#1"
+    },
+    "trap_1154_acarm154": {
+      "0": "trap_1154_acarm154#1"
+    },
+    "trap_1155_acarm155": {
+      "0": "trap_1155_acarm155#1"
+    },
+    "trap_1156_acarm156": {
+      "0": "trap_1156_acarm156#1"
+    },
+    "trap_1157_acarm157": {
+      "0": "trap_1157_acarm157#1"
+    },
+    "trap_1158_acarm158": {
+      "0": "trap_1158_acarm158#1"
+    },
+    "trap_2000_acclsr": {
+      "0": "trap_2000_acclsr#1"
     }
   },
   "buildinPatchMap": {

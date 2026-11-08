@@ -14681,6 +14681,277 @@
       "advancedMedal": null
     },
     {
+      "medalId": "medal_activity_3autochess_01",
+      "medalName": "规程完备奖章",
+      "medalType": "activityMedal",
+      "slotId": 1,
+      "preMedalIdList": [
+        "medal_activity_3autochess_02",
+        "medal_activity_3autochess_03",
+        "medal_activity_3autochess_04",
+        "medal_activity_3autochess_05",
+        "medal_activity_3autochess_06",
+        "medal_activity_3autochess_07",
+        "medal_activity_3autochess_08",
+        "medal_activity_3autochess_09",
+        "medal_activity_3autochess_10"
+      ],
+      "rarity": "T3",
+      "template": null,
+      "unlockParam": [],
+      "getMethod": null,
+      "description": "您完成了卫戍协议：规程中的所有挑战性作战任务。\n战场指挥与临场决策清晰且高效，毋庸置疑您将获得模拟中的最高评价。",
+      "advancedMedal": null,
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false
+    },
+    {
+      "medalId": "medal_activity_3autochess_02",
+      "medalName": "规程认证奖章",
+      "medalType": "activityMedal",
+      "slotId": 2,
+      "preMedalIdList": [],
+      "rarity": "T1",
+      "template": "ActivityCoinCost",
+      "unlockParam": [
+        "act3autochess",
+        "act3autochess_token_chess",
+        "9000"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，累计消耗9000卫戍协议认证",
+      "description": "您在卫戍协议：规程中获取并使用了大量卫戍认证。\n成功的模拟作战背后离不开合理的后勤安排和资金调度，而您已精通此道。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "advancedMedal": null
+    },
+    {
+      "medalId": "medal_activity_3autochess_03",
+      "medalName": "规程中枢奖章",
+      "medalType": "activityMedal",
+      "slotId": 3,
+      "preMedalIdList": [],
+      "rarity": "T1",
+      "template": "ActivityAutoChessPassGame",
+      "unlockParam": [
+        "act3autochess",
+        "1",
+        "mode_multi_normal"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，通关1次[险境模拟]",
+      "description": "您在卫戍协议：规程中完整体验了险境模拟的内容。\n这种模拟方式或许尚有瑕疵，但团队作战的必要性已经得到验证。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "advancedMedal": null
+    },
+    {
+      "medalId": "medal_activity_3autochess_04",
+      "medalName": "规程战阵奖章",
+      "medalType": "activityMedal",
+      "slotId": 4,
+      "preMedalIdList": [],
+      "rarity": "T1",
+      "template": "ActivityAutoChessPassGame",
+      "unlockParam": [
+        "act3autochess",
+        "1",
+        "mode_single_12"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，通关1次[规程等级12]",
+      "description": "您在卫戍协议：规程中完整体验了规程等级12的内容。\n这种模拟方式或许尚不完善，但个人演练的实用性已经得到展现。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "advancedMedal": null
+    },
+    {
+      "medalId": "medal_activity_3autochess_05",
+      "medalName": "规程跃升奖章",
+      "medalType": "activityMedal",
+      "slotId": 5,
+      "preMedalIdList": [],
+      "rarity": "T1",
+      "template": "ActivityAutoChessCharChessUpgrade",
+      "unlockParam": [
+        "act3autochess",
+        "200"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，累计晋级200次干员",
+      "description": "您在卫戍协议：规程中使数量众多的干员得到晋升。\n您通过实际表现证明了知人善任的重要性，同时让精锐作战力量得以发挥实力。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "advancedMedal": null
+    },
+    {
+      "medalId": "medal_activity_3autochess_06",
+      "medalName": "规程应变奖章",
+      "medalType": "activityMedal",
+      "slotId": 6,
+      "preMedalIdList": [],
+      "rarity": "T1",
+      "template": "ActivityAutoChessPassWithBandAccumulative",
+      "unlockParam": [
+        "act3autochess",
+        "15"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，以15种不同的策略通关过任意模拟（不包含入门协议）",
+      "description": "您在卫戍协议：规程中依靠多种策略成功完成模拟作战。\n面对瞬息万变的战场环境，必须要有灵活应变的指挥能力，您做到了这一点。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "advancedMedal": null
+    },
+    {
+      "medalId": "medal_activity_3autochess_07",
+      "medalName": "规程履约奖章",
+      "medalType": "activityMedal",
+      "slotId": 7,
+      "preMedalIdList": [],
+      "rarity": "T2",
+      "template": "AutoChessMissionsSome",
+      "unlockParam": [
+        "act3autochess",
+        "20"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，获得[关键目标]中的全部奖励",
+      "description": "您履行了卫戍协议：规程包含的所有条款。\n该协议旨在优化罗德岛应对极端危机的措施，而您完美完成了任务。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "advancedMedal": null
+    },
+    {
+      "medalId": "medal_activity_3autochess_08",
+      "medalName": "规程突破奖章",
+      "medalType": "activityMedal",
+      "slotId": 8,
+      "preMedalIdList": [],
+      "rarity": "T2",
+      "template": "AutoChessBondAtLeastLayer",
+      "unlockParam": [
+        "act3autochess",
+        "ursusShip,iberiaShip,lethaniaShip,yanShip,sargonShip,victoriaShip,kjeragShip,egirShip,siracusaShip,kazimierzShip",
+        "1",
+        "300"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，任意核心盟约最高层数达到300层",
+      "description": "您在卫戍协议：规程中成功为特定盟约叠加了大量层数。\n如何发挥盟约干员的全部实力是模拟中的终极考验之一，您对此做出了模范解答。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "advancedMedal": null
+    },
+    {
+      "medalId": "medal_activity_3autochess_09",
+      "medalName": "规程全能奖章",
+      "medalType": "activityMedal",
+      "slotId": 9,
+      "preMedalIdList": [],
+      "rarity": "T2",
+      "template": "ActivityAutoChessPassWithBondAccumulative",
+      "unlockParam": [
+        "act3autochess",
+        "15"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，累计使用过15种不同的盟约通关过任意模拟",
+      "description": "您在卫戍协议：规程中成功激活了大量盟约。\n优秀的指挥官能让麾下每一位战士的能力得以发挥，您已在这一点上证明了自己。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false
+    },
+    {
+      "medalId": "medal_activity_3autochess_10",
+      "medalName": "规程尖峰奖章",
+      "medalType": "activityMedal",
+      "slotId": 10,
+      "preMedalIdList": [],
+      "rarity": "T2",
+      "template": "ActivityAutoChessBandBadgeCount",
+      "unlockParam": [
+        "act3autochess",
+        "10"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，累计10个策略获得普通标识",
+      "description": "您在卫戍协议：规程中将大量策略运用到了极致。\n决策者不仅要有对胜利的坚信，更要有不惧险境的无畏意志，您的表现堪称完美。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "advancedMedal": "medal_activity_3autochess_105"
+    },
+    {
       "medalId": "medal_activity_55side_01",
       "medalName": "“铁流”",
       "medalType": "activityMedal",
@@ -14701,7 +14972,6 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您见证了一场伟大斗争的胜利。\n——它属于所有人。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -14711,7 +14981,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_55side_02",
@@ -14754,6 +15025,7 @@
       ],
       "getMethod": "时间啊，向前！活动期间，在[炮火所掩埋的]中消耗4000个失效的记录",
       "description": "您收集那些已失效的记录，想象着上面曾短暂留驻的面孔。\n每张底片都属于一张或数张面孔，也属于那些未曾在历史中留名之人。火光中的一霎远无法描述这个冬天，你知道。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -14763,8 +15035,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_55side_04",
@@ -14790,8 +15061,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_55side_05",
@@ -14816,8 +15086,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_55side_06",
@@ -14826,13 +15095,11 @@
       "slotId": 16,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "TotalSimpleTokenCount",
       "unlockParam": [
         "act55side",
         "dsjhye_trench",
         "20"
       ],
-      "getMethod": "时间啊，向前！活动期间，累计将20个暗阱的地块变为战壕",
       "description": "您学会了一种特殊的战术，并将其运用得炉火纯青。\n“这是老乌萨斯人的绝招，现在教给你。在战壕里，即使是没受过战斗训练的普通人也能痛扁那些混蛋——天知道他们想这么做有多久了！你看，他们正跃跃欲试呢。”",
       "displayTime": -1,
       "expireTimes": [
@@ -14844,6 +15111,8 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
+      "template": "TotalSimpleTokenCount",
+      "getMethod": "时间啊，向前！活动期间，累计将20个暗阱的地块变为战壕",
       "advancedMedal": null
     },
     {
@@ -14868,8 +15137,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_55side_08",
@@ -14923,7 +15191,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_55side_10",
@@ -14982,8 +15251,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_52side_02",
@@ -15008,8 +15276,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_52side_03",
@@ -15026,7 +15293,6 @@
       ],
       "getMethod": "昨日海活动期间，在[劳工配给所]中消耗4000个“未来瞻望镜”",
       "description": "由审判庭教士祝福过的圣牌，颁发给在劳工物资配给领域表现公正的配给人员。\n长久以来，伊比利亚的各类物资都由审判庭分配。要做到绝对公正并不容易，毕竟，在伊比利亚，人与人常常是不等价的。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -15078,6 +15344,7 @@
       ],
       "getMethod": "完成[打捞方案]中全部内容，并领取奖励",
       "description": "由审判庭教士祝福过的圣牌，颁发给在港都设施修缮领域表现优异的施工人员。\n他们其实根本不知道这些设施原本长什么样，但他们太清楚自己生活里缺什么。该把这些设施修缮成什么模样，他们有的是想法。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -15096,11 +15363,13 @@
       "slotId": 26,
       "preMedalIdList": [],
       "rarity": "T1",
+      "template": "TotalSimpleTokenCount",
       "unlockParam": [
         "act52side",
         "enemy_fireseed_being_absorbed",
         "100"
       ],
+      "getMethod": "昨日海活动期间，累计使用塑能力场吸收100个塑能基质",
       "description": "由审判庭教士祝福过的圣牌，颁发给在塑能基质回收领域表现优异的技术人员。\n炼金术一度被视为禁术，因为它“象征着贪婪”“预兆着危险”。可如果把这些炼金产物扔进壁炉，你只会看到它们默默地燃烧。",
       "displayTime": -1,
       "expireTimes": [
@@ -15112,8 +15381,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "TotalSimpleTokenCount",
-      "getMethod": "昨日海活动期间，累计使用塑能力场吸收100个塑能基质",
       "advancedMedal": null
     },
     {
@@ -15142,7 +15409,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_52side_08",
@@ -15215,6 +15483,7 @@
       ],
       "getMethod": "以3星评价通关YW-8，且圣徒瓦列里奥使用【绝罚】不多于4次",
       "description": "你注视着颂圣棱堡的石碑，上面刻着已故圣徒和其他为伊比利亚牺牲之人的名字。\n海风侵蚀着它们，一如它侵蚀着整片土地，但在每个惩戒军士兵的心里，它们始终维持着原本的样貌——无论那些名字代表的英雄事迹是事实还是谎言。",
+      "advancedMedal": "medal_activity_52side_105",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -15224,8 +15493,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": "medal_activity_52side_105"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1museum_01",
@@ -15234,13 +15502,11 @@
       "slotId": 31,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "GotItemBeforeTime",
       "unlockParam": [
         "1",
         "bg_arcade_1",
         "1794254400"
       ],
-      "getMethod": "视相博物馆：演化活动期间，获得主题场景演化",
       "description": "视相博物馆：演化中随主题场景附送的蚀刻章。\n当游玩的技艺已至化境，就理应获得最精美的奖励。",
       "displayTime": 1792848600,
       "expireTimes": [
@@ -15251,7 +15517,10 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "GotItemBeforeTime",
+      "getMethod": "视相博物馆：演化活动期间，获得主题场景演化",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act1museum_02",
@@ -15275,7 +15544,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act3break_01",
@@ -15307,7 +15577,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act3break_02",
@@ -15333,7 +15604,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act3break_03",
@@ -15468,8 +15740,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act3break_08",
@@ -15488,7 +15759,6 @@
       ],
       "getMethod": "矢量突破#3：拟生态活动期间，通关VEC-07且至少使用一次“再度绽放”",
       "description": "矢量突破中达成特殊目标后为您颁发的奖章，以兹鼓励。\n您的队伍成功通过了核心突破训练场的考验，并在战斗中抑制了已被活化的痛苦。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -15498,7 +15768,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act3break_09",
@@ -15524,8 +15795,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "GotItemBeforeTime",
-      "getMethod": "矢量突破#3：拟生态活动期间，获得家具饰牌《拟生》",
-      "advancedMedal": null
+      "getMethod": "矢量突破#3：拟生态活动期间，获得家具饰牌《拟生》"
     },
     {
       "medalId": "medal_activity_act3break_10",
@@ -15553,8 +15823,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_ac1dp_01",
@@ -15580,8 +15849,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_ac1dp_02",
@@ -15608,8 +15876,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_1arkhub_01",
@@ -15626,7 +15893,6 @@
       ],
       "getMethod": "从任意途径收集到4幅画像",
       "description": "奇象巡展期间，向收集了大量画像的游客赠送的奖章。\n用鲜艳的色彩，记录下展会上的欢乐回忆。",
-      "advancedMedal": null,
       "displayTime": 1786176000,
       "expireTimes": [
         {
@@ -15636,7 +15902,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_1arkhub_02",
@@ -15695,8 +15962,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_53side_02",
@@ -15748,7 +16014,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_53side_04",
@@ -15764,6 +16031,7 @@
       ],
       "getMethod": "完成[愿望清单]中全部内容，并领取奖励",
       "description": "您见证了旅途中所有愿望的实现。\n并在心中祝愿她们能够跑得更快、更远，永远跑在前进的路上。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -15773,8 +16041,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_53side_05",
@@ -15800,7 +16067,8 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "ArkodcVarSeqAtLeast",
-      "getMethod": "在[安洁莉娜的旅行小记]中，解锁“黄昏突进号”的全部可探索区域"
+      "getMethod": "在[安洁莉娜的旅行小记]中，解锁“黄昏突进号”的全部可探索区域",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_53side_06",
@@ -15854,7 +16122,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_53side_09",
@@ -15880,7 +16149,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_53side_08",
@@ -16181,7 +16451,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_5crisisv2_06",
@@ -16297,10 +16568,12 @@
       "slotId": 71,
       "preMedalIdList": [],
       "rarity": "T1",
+      "template": "CrisisV2UseAssist",
       "unlockParam": [
         "crisis_v2_season_5_1",
         "5"
       ],
+      "getMethod": "涤墨作战期间，使用助战并通关任意作战不小于5次",
       "description": "涤墨作战中颁发给互帮互助之人的蚀刻章。",
       "displayTime": -1,
       "expireTimes": [
@@ -16312,8 +16585,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "CrisisV2UseAssist",
-      "getMethod": "涤墨作战期间，使用助战并通关任意作战不小于5次",
       "advancedMedal": null
     },
     {
@@ -16349,13 +16620,11 @@
       "slotId": 73,
       "preMedalIdList": [],
       "rarity": "T2",
-      "template": "PassStageSome",
       "unlockParam": [
         "3",
         "act1football_04",
         "1"
       ],
-      "getMethod": "阵地足球锦标活动期间，完成关卡PF-4",
       "description": "阵地足球锦标中，为成功从业余组别晋级的队伍颁发的奖章，以兹鼓励。\n每一场比赛都同等重要，坚实的基础才能保证胜利。",
       "displayTime": -1,
       "expireTimes": [
@@ -16367,6 +16636,8 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
+      "template": "PassStageSome",
+      "getMethod": "阵地足球锦标活动期间，完成关卡PF-4",
       "advancedMedal": null
     },
     {
@@ -16549,7 +16820,6 @@
       ],
       "getMethod": "人们，我们活动期间，获得赠送干员伯塔尼",
       "description": "您获得了卡托加封锁区全面静默中那缕孤独讯号的认可。\n听见，并且发出自己的声音，让更多人听到，不只是为了真相，更是为了催生改变。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -16585,8 +16855,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_51side_04",
@@ -16603,6 +16872,7 @@
       ],
       "getMethod": "以3星评价完成[告别天真年代]内的全部关卡（不包含教学关）",
       "description": "您走出了卡托加封锁区。\n雪正在落下，血正在流淌。雪花落在这座历史不止千年的城中，也落在其间每一个人的肩上。他们扔下了那些天真幼稚的空想，他们正走向一个新的时代。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -16621,10 +16891,12 @@
       "slotId": 83,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "MissionCompleteSome",
       "unlockParam": [
         "51sideActivity_1;51sideActivity_2;51sideActivity_3;51sideActivity_4;51sideActivity_5;51sideActivity_6;51sideActivity_7;51sideActivity_8;51sideActivity_9;51sideActivity_10;51sideActivity_11;51sideActivity_12;51sideActivity_13;51sideActivity_14;51sideActivity_15;51sideActivity_16;51sideActivity_17;51sideActivity_18;51sideActivity_19;51sideActivity_20;51sideActivity_21;51sideActivity_22;51sideActivity_23;51sideActivity_24",
         "24"
       ],
+      "getMethod": "完成[临时听证会]中全部内容，并领取奖励",
       "description": "您见证了“第八十七号临时审查听证会”的召开与落幕。\n“言辞的交锋，也是一种艰险的战斗。暴力不是唯一的手段，同学们，我们不是无知的暴徒，和平才是我们最终的目标！”",
       "displayTime": -1,
       "expireTimes": [
@@ -16636,8 +16908,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "MissionCompleteSome",
-      "getMethod": "完成[临时听证会]中全部内容，并领取奖励",
       "advancedMedal": null
     },
     {
@@ -16717,7 +16987,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_51side_09",
@@ -16736,6 +17007,7 @@
       ],
       "getMethod": "以3星评价通关PA-5，且被警戒塔发现不超过4次",
       "description": "您将卡托加封锁区内的警戒塔耍得团团转。\n必须化身锈蚀钢铁间致命的阴影，让那些鲁莽残暴的家伙感到恐惧，再赐予他们惩罚。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -16754,7 +17026,6 @@
       "slotId": 88,
       "preMedalIdList": [],
       "rarity": "T2",
-      "template": "PassStageWithSimpleCountLess",
       "unlockParam": [
         "3",
         "act51side_08",
@@ -16774,6 +17045,7 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
+      "template": "PassStageWithSimpleCountLess",
       "advancedMedal": "medal_activity_51side_105"
     },
     {
@@ -16825,7 +17097,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_2autochess_03",
@@ -16867,7 +17140,6 @@
       ],
       "getMethod": "卫戍协议:盟约下半期活动期间，累计使用过8种不同的盟约通关过任意模拟",
       "description": "您在卫戍协议：盟约下半期中成功激活了大量盟约。\n优秀的指挥官能让麾下每一位战士的能力得以发挥，您已在这一点上证明了自己。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -16877,7 +17149,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_2autochess_05",
@@ -16961,8 +17234,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act2break_03",
@@ -16979,6 +17251,7 @@
       ],
       "getMethod": "矢量突破#2：巫术之夜活动期间，获得时装都会送报员",
       "description": "矢量突破中随时装附送的蚀刻章。\n他风雨无阻地穿越大街小巷，为人们带去希望的光芒。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -16988,8 +17261,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act2break_04",
@@ -17006,7 +17278,6 @@
       ],
       "getMethod": "矢量突破#2：巫术之夜活动期间，完成[特别战线]内的全部关卡",
       "description": "您的队伍成功击退了特别战线训练场中的所有敌人。\n历史上不乏孤军奋战的勇士，但比起壮烈的牺牲，我们更珍视团结、配合与互相扶持。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17016,7 +17287,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act2break_05",
@@ -17025,6 +17297,7 @@
       "slotId": 98,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "PassStageSome",
       "unlockParam": [
         "3",
         "act2break_01;act2break_02;act2break_03;act2break_04;act2break_05;act2break_06;act2break_07;act2break_08;act2break_09;act2break_10;act2break_11;act2break_12",
@@ -17042,7 +17315,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "PassStageSome",
       "advancedMedal": "medal_activity_act2break_055"
     },
     {
@@ -17069,7 +17341,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act2break_07",
@@ -17096,8 +17369,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act2break_08",
@@ -17125,7 +17397,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act2break_09",
@@ -17142,6 +17415,7 @@
       ],
       "getMethod": "矢量突破#2：巫术之夜活动期间，获得家具饰牌《巫术》",
       "description": "矢量突破中随家具附送的蚀刻章。\n得到训练官的承认并非易事，不过这件饰物证明您已经达成了这项成就。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17151,8 +17425,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act2break_10",
@@ -17222,12 +17495,10 @@
       "slotId": 105,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "GotCharsBeforeTime",
       "unlockParam": [
         "char_4221_ju",
         "1773086399"
       ],
-      "getMethod": "辞岁行活动期间，获得赠送干员矩",
       "description": "您在落日下的百灶楼头遇到一位相貌奇特的匠人，你们聊着各自的抱负，恍然已至深夜。\n尚同，尚贤，兼爱，互利，祂与您同为奉理者，同非怯命人，是故相悦如是矣。",
       "displayTime": -1,
       "expireTimes": [
@@ -17238,7 +17509,10 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "GotCharsBeforeTime",
+      "getMethod": "辞岁行活动期间，获得赠送干员矩",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_49side_03",
@@ -17255,7 +17529,6 @@
       ],
       "getMethod": "辞岁行活动期间，在[天镜茶室]中消耗4000个“未定稿”",
       "description": "您遍访名山，将觅得史稿尽数交给天镜阁中，那位被书卷淹没却面容沉静的典水官。\n今古悠矣，天地辽矣，敢不惧欤？敢不念欤？",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17265,7 +17538,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_49side_04",
@@ -17345,8 +17619,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_49side_07",
@@ -17416,7 +17689,6 @@
       ],
       "getMethod": "完成[待笔新篇]中全部关卡的突袭模式",
       "description": "您将白纸徐徐展开，沉思间，仿佛看见古今行人，纷纷向您走来。\n把春秋、收拾付长卷，如椽笔。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17476,6 +17748,7 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您在雅赛努斯遇到了一些英雄，见证了一场复仇。\n高山的积雪融化后总会流淌，英雄的故事也将被不断地谱写成新的篇章。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17537,8 +17810,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_48side_04",
@@ -17555,6 +17827,7 @@
       ],
       "getMethod": "以3星评价完成[神殿仪式]内的全部关卡（不包含教学关）",
       "description": "您的勇气与气概都得到了米诺斯的认可。\n希望您能将米诺斯的精神放在心底，带着它回到故乡，或是前往这片大地每一个需要它的地方。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17564,8 +17837,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_48side_05",
@@ -17590,7 +17862,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_48side_06",
@@ -17615,7 +17888,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_48side_07",
@@ -17641,7 +17915,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_48side_08",
@@ -17667,8 +17942,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_48side_09",
@@ -17695,7 +17969,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_48side_10",
@@ -17746,7 +18021,6 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您目睹了一场难以定性的“天空生活展会”。\n各大报刊纷纷揣测事故起因，可惜无论是商家噱头还是政治阴谋都无法吸引民众的眼球。特区市民从写字楼里探出身，默默看着仍悬浮天际的“树”，表情好奇而单纯。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17781,8 +18055,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "GotCharsBeforeTime",
-      "getMethod": "未许之地活动期间，获得赠送干员天空盒",
-      "advancedMedal": null
+      "getMethod": "未许之地活动期间，获得赠送干员天空盒"
     },
     {
       "medalId": "medal_activity_47side_03",
@@ -17799,6 +18072,7 @@
       ],
       "getMethod": "未许之地活动期间，消耗4000个天空氧气瓶",
       "description": "恭喜您打破了连续中奖记录，刻有“再来一瓶”的四千枚瓶盖会成为您飞向未来的幸运物。\n不用担心，您不是在对饮料上瘾，而是在对天空上瘾。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17851,6 +18125,7 @@
       ],
       "getMethod": "完成[浮空舱检修单]中全部内容，并领取奖励",
       "description": "在您的帮助下，所有展品均已顺利升空。\n说不定几周之后，这些天空的装饰品就会换上一批，常事。记住那些令您头晕眼花的新鲜体验就好，别记它们啦。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17860,8 +18135,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_47side_06",
@@ -17878,6 +18152,7 @@
       ],
       "getMethod": "未许之地活动期间，累计在“可浮空区块”上部署50次干员",
       "description": "推荐身边的朋友尽早熟悉空中的生活样态是非常明智的决策，您展现了面向未来的高远目光。\n“等等，就算凭奖章也不能带那么多随行人员，这里是哥伦比亚最尖端的科技园区，不是医药公司的团建场所！”",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -17887,8 +18162,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_47side_07",
@@ -17942,7 +18216,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_47side_09",
@@ -17951,14 +18226,12 @@
       "slotId": 132,
       "preMedalIdList": [],
       "rarity": "T2",
-      "template": "PassStageWithSimpleTokenCountLess",
       "unlockParam": [
         "3",
         "act47side_06",
         "killed_by_nstree",
         "0"
       ],
-      "getMethod": "以3星评价通关UR-6，且没有干员被“自由的树”击倒",
       "description": "“哥伦比亚的未来未必容不下一棵飞天的树！” \n——某家厂商仿照莱茵生命而设计的浮空种植单元的包装上如是写道。",
       "displayTime": -1,
       "expireTimes": [
@@ -17970,6 +18243,8 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
+      "template": "PassStageWithSimpleTokenCountLess",
+      "getMethod": "以3星评价通关UR-6，且没有干员被“自由的树”击倒",
       "advancedMedal": null
     },
     {
@@ -18023,7 +18298,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_6bossrush_02",
@@ -18032,11 +18308,13 @@
       "slotId": 135,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "PassStageWithBossRush",
       "unlockParam": [
         "2",
         "act6bossrush_ex04",
         "1"
       ],
+      "getMethod": "通关TN-4凋零奏鸣的恢宏试炼",
       "description": "以在办公室里复盘作战记录的引航者为印象制作的奖章。\n即便是至臻完美的作战，您也能从中复盘出更创新的思路用于未来。",
       "displayTime": 1766692800,
       "expireTimes": [
@@ -18048,8 +18326,7 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "PassStageWithBossRush",
-      "getMethod": "通关TN-4凋零奏鸣的恢宏试炼"
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_46side_01",
@@ -18072,7 +18349,6 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您知晓了心的重量与求心之旅中的苦难与救赎。\n所求者、意志坚定者、虔诚与敬畏者、怀有反叛之勇气者，可得心中之心。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18103,7 +18379,6 @@
       ],
       "getMethod": "雪山降临1101活动期间，获得赠送干员溯光星源",
       "description": "您在雪地里偶遇了埃琳娜所带领的能源探索小队。\n如星般的光芒，如磐石般毫不转移的心。那正是她笨拙而可贵的行迹。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18135,7 +18410,6 @@
       ],
       "getMethod": "雪山降临1101活动期间，在[观测站后勤处]中消耗4000个雪地用多功能探测器",
       "description": "您充分的功能测试与信息回执对莱茵生命的探测器研究起到了至关重要的作用。\n负责的研究员会把您的名字放在感谢名单的前列，等到它发表的那日，人人都能看见您的名字。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18150,7 +18424,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_46side_04",
@@ -18166,7 +18441,6 @@
       ],
       "getMethod": "完成[神谕谜题]中全部内容，并领取奖励",
       "description": "“谜题”，问与答最基础的形式。\n“寻找”者不再寻找，“提问”者不再提问。从草蒲团上站起来吧，用自由的双腿走向新的旅途。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18229,6 +18503,7 @@
       ],
       "getMethod": "雪山降临1101活动期间，累计使用15次雪崩触发装置、积雪固定装置或落雪防护装置",
       "description": "遥远或温顺的雪是美景，迫近或倾落的雪便成了灾难。\n放下手中的扫帚，我们暂时用不到那个。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18243,8 +18518,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_46side_07",
@@ -18388,6 +18662,7 @@
       ],
       "getMethod": "完成[关键目标]中全部内容，并领取奖励",
       "description": "您履行了卫戍协议：盟约包含的所有条款。\n该协议旨在优化罗德岛应对极端危机的措施，而您完美完成了任务。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18423,7 +18698,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_1autochess_03",
@@ -18449,8 +18725,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_1autochess_04",
@@ -18476,7 +18751,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_1autochess_05",
@@ -18525,7 +18801,6 @@
       "unlockParam": [],
       "getMethod": "促融共竞#2活动期间，获得所有其他蚀刻章",
       "description": "促融共竞能有今日的盛况，正是因为有您的全力支持。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18535,7 +18810,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act2multi_02",
@@ -18561,8 +18837,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "ActMultiV3TotalStar",
-      "getMethod": "促融共竞#2活动期间，[常规项目]累计获得50枚嘉奖印章",
-      "advancedMedal": null
+      "getMethod": "促融共竞#2活动期间，[常规项目]累计获得50枚嘉奖印章"
     },
     {
       "medalId": "medal_activity_act2multi_03",
@@ -18617,8 +18892,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act2multi_05",
@@ -18645,7 +18919,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act2multi_06",
@@ -18663,7 +18938,6 @@
       ],
       "getMethod": "促融共竞#2活动期间，在堡垒守御中与2个不同的试炼丰碑发生过战斗",
       "description": "罗德岛促融共竞#2中，给在堡垒守御项目中坚守阵地的选手颁发的奖章，以兹鼓励。\n韧性、决心、勇气，是在这个项目上表现出众的选手们都具备的特质。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18673,7 +18947,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act2multi_07",
@@ -18700,8 +18975,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act2multi_08",
@@ -18796,6 +19070,7 @@
       ],
       "getMethod": "次生预案活动期间，通关所有常规关卡",
       "description": "您在次生预案中成功建立了多座前哨支点。\n依靠您的指挥布局，诸多生产基地在远方拔地而起。它们支撑起的是罗德岛未来的希望。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -18805,8 +19080,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_1vhalfidle_02",
@@ -18815,11 +19089,13 @@
       "slotId": 162,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "PassStageSome",
       "unlockParam": [
         "3",
         "act1halfidle_h01;act1halfidle_h02;act1halfidle_h03;act1halfidle_h04;act1halfidle_h05;act1halfidle_h06;act1halfidle_h07;act1halfidle_h08",
         "8"
       ],
+      "getMethod": "次生预案活动期间，通关所有险地关卡",
       "description": "您在次生预案中成功于艰险之地建立了多座前哨支点。\n依靠您的指挥布局，即便最艰险的环境中也有罗德岛的生产基地在高效运作。我们此刻的冒险拼搏正是为了将来的道路能走得更平稳。",
       "displayTime": -1,
       "expireTimes": [
@@ -18831,8 +19107,7 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "PassStageSome",
-      "getMethod": "次生预案活动期间，通关所有险地关卡"
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_1vhalfidle_03",
@@ -18868,7 +19143,6 @@
       "slotId": 164,
       "preMedalIdList": [],
       "rarity": "T2",
-      "template": "GotItemBeforeTime",
       "unlockParam": [
         "1",
         "furni_act1vhalfidle_bonsai_01",
@@ -18885,7 +19159,9 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "GotItemBeforeTime",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_1vhalfidle_05",
@@ -18966,7 +19242,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_44side_01",
@@ -19033,8 +19310,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_44side_03",
@@ -19082,7 +19358,6 @@
       ],
       "getMethod": "完成[御机便览]中全部内容，并领取奖励",
       "description": "您对城市秘闻和巷弄内情的掌握，更甚于御机本地人。\n怀旧与前卫不停地被解构、再重塑，但您仍能在那之中找到不变的万家日常。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -19113,6 +19388,7 @@
       ],
       "getMethod": "在[相谈室·御影]中，获取87500个“宝物袋”",
       "description": "您协助森内彻经营情报屋并赚取了他从未见过的巨量宝物。\n“那您呢？您想知道些什么情报？我保证知无不言，言无不尽。”",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -19127,8 +19403,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_44side_06",
@@ -19159,8 +19434,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_44side_07",
@@ -19174,7 +19448,6 @@
         "act44side_01;act44side_02;act44side_03;act44side_04;act44side_05;act44side_06;act44side_07;act44side_08",
         "8"
       ],
-      "getMethod": "以3星评价完成[不夜街区]内的全部关卡",
       "description": "您领略了一场寥落但绚烂的花火大会。\n就连失乡的旅人，也收获了一朵渺小的花火。",
       "displayTime": -1,
       "expireTimes": [
@@ -19192,6 +19465,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "PassStageSome",
+      "getMethod": "以3星评价完成[不夜街区]内的全部关卡",
       "advancedMedal": null
     },
     {
@@ -19348,7 +19622,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_4crisisv2_03",
@@ -19402,7 +19677,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_4crisisv2_05",
@@ -19419,7 +19695,6 @@
       ],
       "getMethod": "弧光作战期间，完成主测试地中的任意一个关键节点",
       "description": "弧光作战中颁发给随机应变之人的蚀刻章。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -19429,7 +19704,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_4crisisv2_06",
@@ -19446,6 +19722,7 @@
       ],
       "getMethod": "弧光作战期间，完成轮换测试地中的任意一个关键节点",
       "description": "弧光作战中颁发给戍守阵线之人的蚀刻章。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -19481,8 +19758,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "CrisisV2NodeSome",
-      "getMethod": "弧光作战期间，完成所有轮换测试地中的全部关键节点",
-      "advancedMedal": null
+      "getMethod": "弧光作战期间，完成所有轮换测试地中的全部关键节点"
     },
     {
       "medalId": "medal_activity_4crisisv2_08",
@@ -19508,8 +19784,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_4crisisv2_09",
@@ -19527,6 +19802,7 @@
       ],
       "getMethod": "弧光作战期间，主测试地的任意一项分数历史最高达到100分",
       "description": "弧光作战中颁发给专研精进之人的蚀刻章。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -19536,8 +19812,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_4crisisv2_10",
@@ -19584,7 +19859,8 @@
       "displayTime": 1756368000,
       "expireTimes": [],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_1recalrune_02",
@@ -19684,7 +19960,6 @@
       ],
       "getMethod": "解锁遏制单元[链式激活]、[冗量阵列]和[全面过载]",
       "description": "由“引航者试炼”开发者可露希尔亲手制作的奖章。 在您睁眼醒来之前，她已经备好了热茶和口味独特的点心作为犒劳。",
-      "advancedMedal": null,
       "displayTime": 1750752000,
       "expireTimes": [
         {
@@ -19720,7 +19995,8 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "PassStageWithBossRush",
-      "getMethod": "通关TN-4沸海遮日的恢宏试炼"
+      "getMethod": "通关TN-4沸海遮日的恢宏试炼",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_43side_01",
@@ -19773,7 +20049,6 @@
       ],
       "getMethod": "红丝绒活动期间，获得赠送干员Miss.Christine",
       "description": "您获得了一次抚摸Miss.Christine下巴的特别许可。\n毛茸茸，暖乎乎……终于从繁忙的工作中抽身，您沉浸在这奇妙的触感中久久无法回神。不知为何，烦闷一扫而空，您感受到了一丝雀跃。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -19996,6 +20271,7 @@
       ],
       "getMethod": "以3星评价通关AD-5，且“主角阵营角色”和“反派阵营角色”互相展开了攻击",
       "description": "周而复始，永无尽头，您见证了一场空洞的争斗。\n凭空捏造的悲喜滋养着他们的灵魂，而他们对此再无思考，您知道这场争斗的结果只会走向一片虚无。趁早离开吧。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -20019,12 +20295,14 @@
       "slotId": 204,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "PassStageWithSimpleTokenCountLess",
       "unlockParam": [
         "3",
         "act43side_07",
         "crblt_boom",
         "4"
       ],
+      "getMethod": "以3星评价通关AD-7，且“不满摄影师”扔出的胶卷最多爆炸4次",
       "description": "戏剧的癫狂让死物都产生了虚假的意识。好在，您一直都很清醒。\n风暴散去，劫后余生的人们在荒原上迎来自己真实的新生。",
       "displayTime": -1,
       "expireTimes": [
@@ -20041,8 +20319,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "PassStageWithSimpleTokenCountLess",
-      "getMethod": "以3星评价通关AD-7，且“不满摄影师”扔出的胶卷最多爆炸4次",
       "advancedMedal": "medal_activity_43side_105"
     },
     {
@@ -20075,7 +20351,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act1break_02",
@@ -20084,13 +20361,11 @@
       "slotId": 206,
       "preMedalIdList": [],
       "rarity": "T2",
-      "template": "PassStageSome",
       "unlockParam": [
         "3",
         "act1break_h01;act1break_h02;act1break_h03;act1break_h04",
         "4"
       ],
-      "getMethod": "矢量突破#1：无机物活动期间，完成[全力以赴]内的全部关卡",
       "description": "您的队伍成功通过了所有全力以赴训练场的考核。\n真实的战场并不为任何人提供难度等级选项，正因如此，您敢于向困难发起冲击的勇气才更显可贵。",
       "displayTime": -1,
       "expireTimes": [
@@ -20101,7 +20376,10 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "PassStageSome",
+      "getMethod": "矢量突破#1：无机物活动期间，完成[全力以赴]内的全部关卡",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act1break_03",
@@ -20127,8 +20405,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1break_04",
@@ -20235,8 +20512,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1break_08",
@@ -20279,7 +20555,6 @@
       ],
       "getMethod": "矢量突破#1：无机物活动期间，获得家具“大胆地滑”",
       "description": "矢量突破中随家具附送的蚀刻章。 \n“这个告示牌摆在这里的意思是，请不要在训练场中随地举办圆凳滑行赛……涨潮时地面滑行阻力会降低，真的假的？那不得不试试了！”",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -20316,7 +20591,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_42side_01",
@@ -20339,6 +20615,7 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您知晓了“律法”的本质。\n圣城在灾变后依然屹立，信仰的流变不由它的奠定者决定。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -20353,8 +20630,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_42side_02",
@@ -20363,10 +20639,12 @@
       "slotId": 216,
       "preMedalIdList": [],
       "rarity": "T1",
+      "template": "GotCharsBeforeTime",
       "unlockParam": [
         "char_4194_rmixer",
         "1780603199"
       ],
+      "getMethod": "众生行记活动期间，获得干员信仰搅拌机",
       "description": "您与帕特里奇昂在《电锯侠》系列观影会上相逢并成了朋友。\n他是一位守护圣城的铳骑，也是一位历尽悲欢的老人。",
       "displayTime": -1,
       "expireTimes": [
@@ -20383,8 +20661,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "GotCharsBeforeTime",
-      "getMethod": "众生行记活动期间，获得干员信仰搅拌机",
       "advancedMedal": null
     },
     {
@@ -20478,7 +20754,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_42side_06",
@@ -20495,6 +20772,7 @@
       ],
       "getMethod": "众生行记活动期间，累计在入梦砖上部署20次干员",
       "description": "无论是鼾声如雷的岩角兽，还是长出光环的巨型奶瓶，都在您的努力下回到现实。\n育婴圣堂抚育了成千上万的生灵与死物，可拉特兰究竟该往何处去，应由拉特兰人自己决定。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -20518,14 +20796,12 @@
       "slotId": 221,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "PassStageKilled",
       "unlockParam": [
         "3",
         "act42side_08",
         "enemy_10091_hlsttu_3",
         "1"
       ],
-      "getMethod": "以3星评价通关MT-8，且击败“牧首”",
       "description": "曾在高高的树巅上歌唱的木攀兽在梦里长出光环，而您在这奇景面前保持了清醒。\n生命是伟大的，“常识”这种标尺从来都无法用来测量它的进程。您对此深有体会。",
       "displayTime": -1,
       "expireTimes": [
@@ -20541,7 +20817,9 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "PassStageKilled",
+      "getMethod": "以3星评价通关MT-8，且击败“牧首”"
     },
     {
       "medalId": "medal_activity_42side_08",
@@ -20572,7 +20850,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_42side_09",
@@ -20603,7 +20882,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_42side_10",
@@ -20651,7 +20931,6 @@
       ],
       "getMethod": "争锋频道：青草城活动期间，获得头像“还我！”",
       "description": "随本届争锋频道头像附送的蚀刻章。\n本届赛事的成功离不开您的热情参与，当然，也离不开您慷慨赞助的所有礼物。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -20661,7 +20940,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act1enemyduel_02",
@@ -20687,8 +20967,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1multi_01",
@@ -20746,8 +21025,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1multi_03",
@@ -20774,8 +21052,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1multi_04",
@@ -20812,12 +21089,14 @@
       "slotId": 231,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "ActMultiV3StageStar",
       "unlockParam": [
         "act1multi",
         "act1multi_hard-01;act1multi_hard-02;act1multi_hard-03",
         "1",
         "3"
       ],
+      "getMethod": "促融共竞#1活动期间，以3枚嘉奖印章完成1次[常规项目·特级赛]",
       "description": "罗德岛促融共竞#1中，给在特级赛中攻坚克难的选手颁发的奖章，以兹鼓励。",
       "displayTime": -1,
       "expireTimes": [
@@ -20828,9 +21107,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "template": "ActMultiV3StageStar",
-      "getMethod": "促融共竞#1活动期间，以3枚嘉奖印章完成1次[常规项目·特级赛]"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1multi_06",
@@ -20856,8 +21133,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1multi_07",
@@ -20925,33 +21201,7 @@
       ],
       "getMethod": "促融共竞#1活动期间，累计获得30个称号",
       "description": "您的名号响彻竞技场——不是一个，而是几十个响亮的名号。\n您更愿意以其中的哪一个示人？",
-      "displayTime": -1,
-      "expireTimes": [
-        {
-          "start": 1744488000,
-          "end": -1,
-          "type": "PERM"
-        }
-      ],
-      "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": "medal_activity_act1multi_095"
-    },
-    {
-      "medalId": "medal_activity_act1multi_10",
-      "medalName": "共竞风尚奖章·I",
-      "medalType": "activityMedal",
-      "slotId": 236,
-      "preMedalIdList": [],
-      "rarity": "T1",
-      "template": "GotItemBeforeTime",
-      "unlockParam": [
-        "1",
-        "char_190_clour@epoque#43",
-        "1744487999"
-      ],
-      "getMethod": "促融共竞#1活动期间，获得时装玩伴",
-      "description": "随时装赠送的奖章，一定程度上起到了吊牌的作用。\n优异的性能要有，时尚的外观也要有，这样才是符合共竞精神的时装。",
+      "advancedMedal": "medal_activity_act1multi_095",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -20962,6 +21212,33 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false
+    },
+    {
+      "medalId": "medal_activity_act1multi_10",
+      "medalName": "共竞风尚奖章·I",
+      "medalType": "activityMedal",
+      "slotId": 236,
+      "preMedalIdList": [],
+      "rarity": "T1",
+      "unlockParam": [
+        "1",
+        "char_190_clour@epoque#43",
+        "1744487999"
+      ],
+      "description": "随时装赠送的奖章，一定程度上起到了吊牌的作用。\n优异的性能要有，时尚的外观也要有，这样才是符合共竞精神的时装。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 1744488000,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "template": "GotItemBeforeTime",
+      "getMethod": "促融共竞#1活动期间，获得时装玩伴",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_41side_01",
@@ -21028,7 +21305,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_41side_03",
@@ -21059,7 +21337,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_41side_04",
@@ -21076,7 +21355,6 @@
       ],
       "getMethod": "以3星评价完成[摇曳的影]内的全部关卡（不包含教学关）",
       "description": "您听完了一位失语者创作的故事。\n失语是他最后的尊严。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -21091,7 +21369,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_41side_05",
@@ -21183,8 +21462,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_41side_08",
@@ -21201,6 +21479,7 @@
       ],
       "getMethod": "完成[将熄的火]中全部关卡的突袭模式",
       "description": "您循着火光走上了生者的道途，把已死的留在身后。\n那断断续续地唱了千年的挽歌，也将在日出时分燃烧殆尽。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -21233,7 +21512,6 @@
       ],
       "getMethod": "以3星评价通关EA-4，且生成的树丛不超过6个",
       "description": "您阻遏了许多在黑林中疯长的坚硬枯枝。\n别让它们将黑雾弥漫处的一切都肆意歪曲成别的形状。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -21248,7 +21526,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_41side_10",
@@ -21313,7 +21592,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_3crisisv2_02",
@@ -21422,7 +21702,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_3crisisv2_06",
@@ -21474,7 +21755,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_3crisisv2_08",
@@ -21491,7 +21773,6 @@
       ],
       "getMethod": "净罪作战期间，获得时装封面佣兵",
       "description": "净罪作战中随时装附送的蚀刻章。\n镜头聚焦，时尚一刻。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -21519,6 +21800,7 @@
       ],
       "getMethod": "净罪作战期间，主测试地的任意一项分数历史最高达到100分",
       "description": "净罪作战中颁发给专研精进之人的蚀刻章。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -21528,8 +21810,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_3crisisv2_10",
@@ -21554,7 +21835,8 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "CrisisV2UseAssist",
-      "getMethod": "净罪作战期间，使用助战并通关任意作战不小于5次"
+      "getMethod": "净罪作战期间，使用助战并通关任意作战不小于5次",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_40side_01",
@@ -21591,8 +21873,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_40side_02",
@@ -21717,8 +21998,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_40side_06",
@@ -21802,6 +22082,7 @@
       ],
       "getMethod": "完成[阅世情]中全部关卡的突袭模式",
       "description": "您饱览了这座城市的繁荣昌盛。\n被牺牲之人，做选择之人。繁荣之下，您也看见了代价。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -21833,7 +22114,6 @@
       ],
       "getMethod": "完成[怅别离]中全部关卡的突袭模式",
       "description": "您倾听了友人倾诉的遗憾。\n人生苦短，聚少离多，有些久别不会再重逢。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -21857,11 +22137,13 @@
       "slotId": 145,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "TotalSimpleTokenCount",
       "unlockParam": [
         "act40sre",
         "summon_dragon",
         "10"
       ],
+      "getMethod": "相见欢活动期间，累计触发10次“人间烟火”",
       "description": "您在漫步中感受了这座城市的烟火气。\n学宫门口的零食铺，下班路上的小吃摊，举办寿宴的大酒楼，在百灶，不同的人生阶段都与独特的滋味联系在一起。",
       "displayTime": -1,
       "expireTimes": [
@@ -21878,8 +22160,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "TotalSimpleTokenCount",
-      "getMethod": "相见欢活动期间，累计触发10次“人间烟火”",
       "advancedMedal": "medal_activity_40side_105"
     },
     {
@@ -21906,7 +22186,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_1arcade_02",
@@ -21921,6 +22202,7 @@
       ],
       "getMethod": "视相博物馆活动期间，解锁秘籍卡册中的全部名人堂珐琅",
       "description": "您集齐了视相博物馆中全部的名人堂珐琅。\n一步一步升级，冲刺最高得分。",
+      "advancedMedal": null,
       "displayTime": 1735459200,
       "expireTimes": [
         {
@@ -21930,8 +22212,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_39side_01",
@@ -22009,13 +22290,11 @@
       "slotId": 271,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "ActivityCoinCost",
       "unlockParam": [
         "act39sre",
         "act39side_token_garum_rep_1",
         "2400"
       ],
-      "getMethod": "出苍白海活动期间，在[盐船晚集]中消耗2400个盐鳞咸鳞汁",
       "description": "您在盐船的市集挥霍了如此之多的咸鳞汁，以至于咸鳞汁开始急剧地贬值。\n拿这种饮料当一般等价物确有弊端，不论有多少货物要买卖，一个人能喝下去的咸鳞汁终归是有限的……真的好齁啊。",
       "displayTime": -1,
       "expireTimes": [
@@ -22031,7 +22310,10 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "ActivityCoinCost",
+      "getMethod": "出苍白海活动期间，在[盐船晚集]中消耗2400个盐鳞咸鳞汁",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_39side_04",
@@ -22112,7 +22394,6 @@
       ],
       "getMethod": "以3星评价通关EP-5，且使至少3名敌人坠入盐漠",
       "description": "您见证了盐漠吃人不眨眼的残酷。\n即使最老到的船员也分不清，盐漠中究竟何处是可以落脚的板结盐层，何处是会吃人的细碎流盐。唯一可靠的判断方法，是看走在前面的人有没有陷下去。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -22192,8 +22473,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_39side_09",
@@ -22243,7 +22523,6 @@
       ],
       "getMethod": "以3星评价通关EP-8，且至少拆毁1架盐坨子炮",
       "description": "您堵死了即将开火的炮口。\n海盗秘密之一：盐坨子炮发射的盐坨子，是和着鳞屎搓成的。哪怕它的威力小得可怜，也没人想被砸中。",
-      "advancedMedal": "medal_activity_39side_105",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -22258,7 +22537,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": "medal_activity_39side_105"
     },
     {
       "medalId": "medal_activity_1vautochess_01",
@@ -22301,6 +22581,7 @@
       ],
       "getMethod": "卫戍协议活动期间，获得时装斜照",
       "description": "卫戍协议中随时装附送的蚀刻章。\n千头万绪，线索潜藏何处？",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -22310,8 +22591,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_1vautochess_03",
@@ -22337,8 +22617,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "GotItemBeforeTime",
-      "getMethod": "卫戍协议活动期间，获得头像“船舰”",
-      "advancedMedal": null
+      "getMethod": "卫戍协议活动期间，获得头像“船舰”"
     },
     {
       "medalId": "medal_activity_1vautochess_04",
@@ -22380,6 +22659,7 @@
       ],
       "getMethod": "卫戍协议活动期间，通关1次[原型协议]",
       "description": "您在协议模拟中完整体验了协议内容。\n这种模拟方式或许尚有瑕疵，但在优化罗德岛内外防御方面起到的作用暂时无可替代。",
+      "advancedMedal": "medal_activity_1vautochess_055",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -22389,8 +22669,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": "medal_activity_1vautochess_055"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_38side_01",
@@ -22457,7 +22736,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_38side_03",
@@ -22488,7 +22768,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_38side_04",
@@ -22519,8 +22800,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_38side_05",
@@ -22550,7 +22830,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_38side_06",
@@ -22583,8 +22864,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_38side_07",
@@ -22602,7 +22882,6 @@
       ],
       "getMethod": "活动中累计击破150个气球",
       "description": "您视狂欢节的气球为仇寇，它们在您的眼前无可遁逃。\n装饰工们正在追杀狂欢节期间蓄意破坏气球的“神秘杀手”，您有什么头绪吗？",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -22626,11 +22905,13 @@
       "slotId": 291,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "PassStageSome",
       "unlockParam": [
         "3",
         "act38side_ex01#f#;act38side_ex02#f#;act38side_ex03#f#;act38side_ex04#f#;act38side_ex05#f#;act38side_ex06#f#;act38side_ex07#f#;act38side_ex08#f#",
         "8"
       ],
+      "getMethod": "完成[彩车游行]中全部关卡的突袭模式",
       "description": "您作为花车游行的领队，完成了环绕全城的巡游。\n崭新的花车绕着新沃尔西尼全城巡游，许诺叙拉古和以往再不相同。",
       "displayTime": -1,
       "expireTimes": [
@@ -22647,8 +22928,7 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "PassStageSome",
-      "getMethod": "完成[彩车游行]中全部关卡的突袭模式"
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_38side_09",
@@ -22688,14 +22968,11 @@
       "slotId": 293,
       "preMedalIdList": [],
       "rarity": "T2",
-      "template": "Act38SideCompletePuzzle",
       "unlockParam": [
         "act38sre",
         "2"
       ],
-      "getMethod": "完成[烟花筹委会]委托2次",
       "description": "您为狂欢节设计了多款饱受好评的烟花。\n狂欢气氛热烈，您功不可没，现颁发此证，特聘您为烟花筹备委员会的艺术指导。别想了，没有津贴。",
-      "advancedMedal": "medal_activity_38side_105",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -22710,7 +22987,10 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "Act38SideCompletePuzzle",
+      "getMethod": "完成[烟花筹委会]委托2次",
+      "advancedMedal": "medal_activity_38side_105"
     },
     {
       "medalId": "medal_activity_act1vecb_01",
@@ -22789,8 +23069,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act1vecb_04",
@@ -22816,7 +23095,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_act1vecb_05",
@@ -22910,7 +23190,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_37side_03",
@@ -22959,6 +23240,7 @@
       ],
       "getMethod": "以3星评价完成[无名之勋]内的全部关卡（不包含教学关）",
       "description": "您看完了一本关于维多利亚的回忆录。\n说到夕阳，她脑海中浮现的总是诺伯特区的街道，醉醺醺地碰拳的友人。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -23035,7 +23317,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_37side_07",
@@ -23233,8 +23516,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_35side_03",
@@ -23265,8 +23547,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_35side_04",
@@ -23328,7 +23609,8 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "MissionCompleteSome",
-      "getMethod": "完成[观光导览册]中全部内容，并领取奖励"
+      "getMethod": "完成[观光导览册]中全部内容，并领取奖励",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_35side_06",
@@ -23361,8 +23643,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_35side_07",
@@ -23381,6 +23662,7 @@
       ],
       "getMethod": "以3星评价完成AS-EX-3，且放置纯净结晶时，单次连通10块以上结晶",
       "description": "您用刚刚学来的知识反制了构装体。\n有一群捣蛋的文物混入了大巴扎游客的队伍，该让它们回到博物馆的展柜中了。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -23395,8 +23677,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_35side_08",
@@ -23427,7 +23708,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_35side_09",
@@ -23527,7 +23809,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_34side_02",
@@ -23557,7 +23840,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_34side_03",
@@ -23588,7 +23872,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_34side_04",
@@ -23605,7 +23890,6 @@
       ],
       "getMethod": "以3星评价完成[信标投放]中的全部关卡（不包含教学关与剧情关）",
       "description": "您见证了阿戈尔的航道穿过混沌的浪潮，直指大洋的深处。\n您望着延伸至海平线的航道，不由得感到安心。危机从未真正解除，但这一次，文明仍有前路。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -23650,8 +23934,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "MissionCompleteSome",
-      "getMethod": "完成[斗智场的谜题]中全部内容，并领取奖励",
-      "advancedMedal": null
+      "getMethod": "完成[斗智场的谜题]中全部内容，并领取奖励"
     },
     {
       "medalId": "medal_activity_34side_06",
@@ -23703,7 +23986,6 @@
       ],
       "getMethod": "以3星评价通关BP-EX-3，且至少在3个不同的赘生甲壳上部署过干员",
       "description": "您利用海嗣“结壳”的习性为前线的军团舰队争取了回旋的余地。\n以理性推演本能，一如凭本能感知理性，都是登天跨海般的难事。但或许您有办法将海嗣的本能化为己用？",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -23749,8 +24031,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_34side_09",
@@ -23815,8 +24096,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act2vmulti_01",
@@ -23842,8 +24122,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_act2vmulti_02",
@@ -23915,6 +24194,7 @@
       ],
       "getMethod": "促融共竞活动期间，累计获取2100个参赛纪念",
       "description": "在您的努力下，本次促融共竞活动开展得如火如荼。\n在如此火热的氛围当中，再顽固的坚冰也会融化吧。看来您完满地达到了破冰的活动目的。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -23933,11 +24213,13 @@
       "slotId": 333,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "GotItemBeforeTime",
       "unlockParam": [
         "1",
         "char_376_therex@marthe#7",
         "1717185599"
       ],
+      "getMethod": "促融共竞活动期间，获得时装双料四分卫",
       "description": "记录了THRM-EX在比赛中的传奇表现的蚀刻章。\n“THRM-EX持球冲锋，没人能挡住他的车轮！看哪，那个空中360度翻车的精彩动作，他冲过了门线，他爆炸了！”",
       "displayTime": -1,
       "expireTimes": [
@@ -23949,8 +24231,7 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "GotItemBeforeTime",
-      "getMethod": "促融共竞活动期间，获得时装双料四分卫"
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_33side_01",
@@ -24017,7 +24298,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_33side_03",
@@ -24048,7 +24330,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_33side_04",
@@ -24065,37 +24348,7 @@
       ],
       "getMethod": "以3星评价完成[我赠予未来]内的全部关卡（不包含教学关）",
       "description": "您见证了巴别塔的历史，见证了一种信念战胜另一种信念。\n她愿意相信您，相信您泪涤初心，相信您理想长存。",
-      "displayTime": -1,
-      "expireTimes": [
-        {
-          "start": 1715198400,
-          "end": 1745222399,
-          "type": "TEMP"
-        },
-        {
-          "start": 1746388800,
-          "end": -1,
-          "type": "PERM"
-        }
-      ],
-      "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
-    },
-    {
-      "medalId": "medal_activity_33side_05",
-      "medalName": "“理智与渴望”",
-      "medalType": "activityMedal",
-      "slotId": 338,
-      "preMedalIdList": [],
-      "rarity": "T2",
-      "template": "MissionCompleteSome",
-      "unlockParam": [
-        "33sreActivity_1;33sreActivity_2;33sreActivity_3;33sreActivity_4;33sreActivity_5;33sreActivity_6;33sreActivity_7;33sreActivity_8;33sreActivity_9;33sreActivity_10;33sreActivity_11;33sreActivity_12;33sreActivity_13;33sreActivity_14;33sreActivity_15;33sreActivity_16;33sreActivity_17;33sreActivity_18;33sreActivity_19;33sreActivity_20;33sreActivity_21;33sreActivity_22;33sreActivity_23;33sreActivity_24;33sreActivity_25;33sreActivity_26;33sreActivity_27;33sreActivity_28;33sreActivity_29;33sreActivity_30;33sreActivity_31",
-        "31"
-      ],
-      "getMethod": "完成[“魔王”征令]中全部内容，并领取奖励",
-      "description": "您分析了卡兹戴尔内战的局势。\n最纯洁的理念碰撞，最无奈的悲剧上演。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -24111,6 +24364,37 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false
+    },
+    {
+      "medalId": "medal_activity_33side_05",
+      "medalName": "“理智与渴望”",
+      "medalType": "activityMedal",
+      "slotId": 338,
+      "preMedalIdList": [],
+      "rarity": "T2",
+      "unlockParam": [
+        "33sreActivity_1;33sreActivity_2;33sreActivity_3;33sreActivity_4;33sreActivity_5;33sreActivity_6;33sreActivity_7;33sreActivity_8;33sreActivity_9;33sreActivity_10;33sreActivity_11;33sreActivity_12;33sreActivity_13;33sreActivity_14;33sreActivity_15;33sreActivity_16;33sreActivity_17;33sreActivity_18;33sreActivity_19;33sreActivity_20;33sreActivity_21;33sreActivity_22;33sreActivity_23;33sreActivity_24;33sreActivity_25;33sreActivity_26;33sreActivity_27;33sreActivity_28;33sreActivity_29;33sreActivity_30;33sreActivity_31",
+        "31"
+      ],
+      "description": "您分析了卡兹戴尔内战的局势。\n最纯洁的理念碰撞，最无奈的悲剧上演。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 1715198400,
+          "end": 1745222399,
+          "type": "TEMP"
+        },
+        {
+          "start": 1746388800,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "template": "MissionCompleteSome",
+      "getMethod": "完成[“魔王”征令]中全部内容，并领取奖励",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_33side_06",
@@ -24224,7 +24508,6 @@
       ],
       "getMethod": "完成[我始终如一]中全部关卡的突袭模式（不包含BB-MO-1）",
       "description": "巴别塔最高级别的奖章，其中有一枚曾被授予您。\n岁月不曾在这枚闪亮的奖章上留下痕迹，也没有冲淡它所承载的期望。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -24239,7 +24522,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_33side_10",
@@ -24493,7 +24777,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_2crisisv2_09",
@@ -24675,11 +24960,13 @@
       "slotId": 358,
       "preMedalIdList": [],
       "rarity": "T1",
+      "template": "ActivityCoinCost",
       "unlockParam": [
         "act31side",
         "act31side_token_box_rep_1",
         "2400"
       ],
+      "getMethod": "怀黍离活动期间，在[神农市集]中消耗2400个天桩",
       "description": "您听罢社戏，忍不住买了好几样庙会上才有的大荒城特产。\n神农祭庙会海纳大炎各地的习俗与风物，就像这片土地上，同样来自天南海北的人们。",
       "displayTime": -1,
       "expireTimes": [
@@ -24695,10 +24982,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "template": "ActivityCoinCost",
-      "getMethod": "怀黍离活动期间，在[神农市集]中消耗2400个天桩",
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_31side_04",
@@ -24738,12 +25022,10 @@
       "slotId": 360,
       "preMedalIdList": [],
       "rarity": "T2",
-      "template": "MissionCompleteSome",
       "unlockParam": [
         "31sreActivity_1;31sreActivity_2;31sreActivity_3;31sreActivity_4;31sreActivity_5;31sreActivity_6;31sreActivity_7;31sreActivity_8;31sreActivity_9;31sreActivity_10;31sreActivity_11;31sreActivity_12;31sreActivity_13;31sreActivity_14;31sreActivity_15;31sreActivity_16;31sreActivity_17;31sreActivity_18;31sreActivity_19;31sreActivity_20;31sreActivity_21;31sreActivity_22;31sreActivity_23;31sreActivity_24;31sreActivity_25;31sreActivity_26;31sreActivity_27;31sreActivity_28;31sreActivity_29;31sreActivity_30",
         "30"
       ],
-      "getMethod": "完成[天师府委托]中全部内容，并领取奖励",
       "description": "您把天师府积压多年的疑难课题一扫而空。\n不知不觉中，您替许多天师学徒解决了导师指派的难题，恩同再造。",
       "displayTime": -1,
       "expireTimes": [
@@ -24760,6 +25042,8 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
+      "template": "MissionCompleteSome",
+      "getMethod": "完成[天师府委托]中全部内容，并领取奖励",
       "advancedMedal": null
     },
     {
@@ -24792,8 +25076,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_31side_07",
@@ -24975,7 +25258,6 @@
       ],
       "getMethod": "银心湖列车活动期间，获得干员哈洛德",
       "description": "您在谢拉格的庆典中认识了这位来自维多利亚的子爵。\n你们曾有一面之缘，从未想到，再见的日子来得如此之快。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -25021,7 +25303,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_30side_04",
@@ -25038,6 +25321,7 @@
       ],
       "getMethod": "以3星评价完成[三号站台]内的全部关卡（不包含教学关）",
       "description": "您见证了暗流涌动的谢拉格庆典。\n故事仍在继续。但这终究是一个好的结束，也是一个好的开始。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -25061,10 +25345,12 @@
       "slotId": 370,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "MissionCompleteSome",
       "unlockParam": [
         "30sreActivity_1;30sreActivity_2;30sreActivity_3;30sreActivity_4;30sreActivity_5;30sreActivity_6;30sreActivity_7;30sreActivity_8;30sreActivity_9;30sreActivity_10;30sreActivity_11;30sreActivity_12;30sreActivity_13;30sreActivity_14;30sreActivity_15;30sreActivity_16;30sreActivity_17;30sreActivity_18;30sreActivity_19;30sreActivity_20;30sreActivity_21;30sreActivity_22;30sreActivity_23;30sreActivity_24",
         "24"
       ],
+      "getMethod": "完成[观光打卡]中全部内容，并领取奖励",
       "description": "您已领略了这片雪境中最美丽的风光。\n当高山驮兽群向远处跑去，升腾而起的雪沫和肉眼可见的喘息，让所有世俗纠纷都能被抛到脑后。",
       "displayTime": -1,
       "expireTimes": [
@@ -25081,8 +25367,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "MissionCompleteSome",
-      "getMethod": "完成[观光打卡]中全部内容，并领取奖励",
       "advancedMedal": null
     },
     {
@@ -25180,7 +25464,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_30side_09",
@@ -25212,7 +25497,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_30side_10",
@@ -25221,14 +25507,12 @@
       "slotId": 375,
       "preMedalIdList": [],
       "rarity": "T2",
-      "template": "PassStageWithSimpleTokenCountMax",
       "unlockParam": [
         "3",
         "act30side_ex08",
         "burning_count",
         "4"
       ],
-      "getMethod": "以3星评价完成RS-EX-8，并且场上至少同时激活过4个紧急供暖器",
       "description": "您已完全知晓如何应对来自异国的攻势。\n这场艰苦的战斗很快将成为小说家笔下传奇故事的绝好蓝本。",
       "displayTime": -1,
       "expireTimes": [
@@ -25245,6 +25529,8 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
+      "template": "PassStageWithSimpleTokenCountMax",
+      "getMethod": "以3星评价完成RS-EX-8，并且场上至少同时激活过4个紧急供暖器",
       "advancedMedal": "medal_activity_30side_105"
     },
     {
@@ -25349,7 +25635,6 @@
       ],
       "getMethod": "浊燃作战期间，完成主测试地中的全部指标集（不含指标集：应变）",
       "description": "浊燃作战中颁发给攻克万难之人的蚀刻章。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -25438,8 +25723,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_1crisisv2_08",
@@ -25484,6 +25768,7 @@
       ],
       "getMethod": "浊燃作战期间，主测试地的任意一项分数历史最高达到100分",
       "description": "浊燃作战中颁发给专研精进之人的蚀刻章。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -25493,8 +25778,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_1crisisv2_10",
@@ -25519,7 +25803,8 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "CrisisV2UseAssist",
-      "getMethod": "浊燃作战期间，使用助战并通关任意作战不小于5次"
+      "getMethod": "浊燃作战期间，使用助战并通关任意作战不小于5次",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_29side_01",
@@ -25572,6 +25857,7 @@
       ],
       "getMethod": "崔林特尔梅之金活动期间，获得干员止颂",
       "description": "一位修习者登舰拜访。\n他将自己的剑、身体和精神紧缚，以换取美德、力量和正义的理想。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -25648,7 +25934,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_29side_05",
@@ -25741,7 +26028,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_29side_08",
@@ -25790,7 +26078,6 @@
       ],
       "getMethod": "完成[权威无情]中全部关卡的突袭模式",
       "description": "您见证了帕维永的终局。\n所谓“建造”终将毁于湮灭，但人类的丰碑永不消亡。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -25877,7 +26164,6 @@
       ],
       "getMethod": "纷争演绎活动期间，解锁拟构战场中的A区：战场腹地",
       "description": "在拟构战场中越过重重阻碍，PRTS评估通过后弹出的纪念章。\n您高超的指挥艺术，是队伍突出重围的关键所在。",
-      "advancedMedal": null,
       "displayTime": 1695801600,
       "expireTimes": [
         {
@@ -26064,8 +26350,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_28side_04",
@@ -26082,6 +26367,7 @@
       ],
       "getMethod": "以3星评价完成[苍白平台]内的全部关卡（不包含教学关）",
       "description": "您离开城市中的纷争，向着荒野进发。\n有时候，离开并不意味着逃避，只是换一个方向去找寻答案。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -26105,10 +26391,12 @@
       "slotId": 405,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "MissionCompleteSome",
       "unlockParam": [
         "28sreActivity_1;28sreActivity_2;28sreActivity_3;28sreActivity_4;28sreActivity_5;28sreActivity_6;28sreActivity_7;28sreActivity_8;28sreActivity_9;28sreActivity_10;28sreActivity_11;28sreActivity_12;28sreActivity_13;28sreActivity_14;28sreActivity_15;28sreActivity_16;28sreActivity_17;28sreActivity_18;28sreActivity_19;28sreActivity_20;28sreActivity_21;28sreActivity_22;28sreActivity_23;28sreActivity_24",
         "24"
       ],
+      "getMethod": "完成[大奖兑换处]中全部内容，并领取奖励",
       "description": "您完成了为黑钢国际资深佣兵准备的多项任务。\n事实证明，要想干好佣兵这一行，不是行使暴力就可以的。",
       "displayTime": -1,
       "expireTimes": [
@@ -26125,8 +26413,7 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "MissionCompleteSome",
-      "getMethod": "完成[大奖兑换处]中全部内容，并领取奖励"
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_28side_06",
@@ -26166,7 +26453,6 @@
       "slotId": 407,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "PassStageWithSimpleCountLess",
       "unlockParam": [
         "3",
         "act28side_06",
@@ -26174,7 +26460,6 @@
         "egun_over_energy",
         "2"
       ],
-      "getMethod": "以3星评价通关CV-6，且至多让匪帮射手进入过2次过载状态",
       "description": "您指挥小队迅速出击，让匪帮无法有效利用热能增幅装置。\n这支黑钢小队的成员虽然年纪不大，战斗经验却已相当丰富。",
       "displayTime": -1,
       "expireTimes": [
@@ -26190,7 +26475,10 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "PassStageWithSimpleCountLess",
+      "getMethod": "以3星评价通关CV-6，且至多让匪帮射手进入过2次过载状态",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_28side_08",
@@ -26355,8 +26643,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_27side_03",
@@ -26403,7 +26690,6 @@
       ],
       "getMethod": "完成[多利的任务单]中全部内容，并领取奖励",
       "description": "您出色地完成了多利的任务。\n“北风、种子、皮毛……还不够！我们再来玩一场吧！”",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -26448,8 +26734,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_27side_06",
@@ -26466,6 +26751,7 @@
       ],
       "getMethod": "以3星评价完成[温泉假日]内的全部关卡",
       "description": "您与毛绒绒生物们度过了一个充满嬉闹的夏天。\n它们离开时悄无声息，但您不会忘却那些沾着草莓冰淇淋的脚印。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -26632,7 +26918,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_3bossrush_02",
@@ -26658,7 +26945,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_26side_01",
@@ -26695,7 +26983,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_26side_02",
@@ -26797,10 +27086,12 @@
       "slotId": 427,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "MissionCompleteSome",
       "unlockParam": [
         "26sreActivity_1;26sreActivity_2;26sreActivity_3;26sreActivity_4;26sreActivity_5;26sreActivity_6;26sreActivity_7;26sreActivity_8;26sreActivity_9;26sreActivity_10;26sreActivity_11;26sreActivity_12;26sreActivity_13;26sreActivity_14;26sreActivity_15;26sreActivity_16;26sreActivity_17;26sreActivity_18;26sreActivity_19;26sreActivity_20;26sreActivity_21;26sreActivity_22;26sreActivity_23;26sreActivity_24",
         "24"
       ],
+      "getMethod": "完成[教皇厅密令]中全部内容，并领取奖励",
       "description": "教宗阁下亲自授封您为教皇厅荣誉劳模。\n您可以从“使命达成者”“任务收割机”以及“勤劳螺丝人”中选择一个喜欢的称号。",
       "displayTime": -1,
       "expireTimes": [
@@ -26816,10 +27107,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "template": "MissionCompleteSome",
-      "getMethod": "完成[教皇厅密令]中全部内容，并领取奖励",
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_26side_06",
@@ -26828,14 +27116,12 @@
       "slotId": 428,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "TotalSimpleTokenCount",
       "unlockParam": [
         "act26sre",
         "rdrepairFixWoodrd",
         "50",
         "act26side_tr01;act26side_tr02"
       ],
-      "getMethod": "活动期间，总计使用备用木材修复临时步道50次",
       "description": "您亲手修复过修道院内的每一处破损。\n岁月带走曾经的光辉，留下满地狼藉。可即便如此，仍然还有人在努力维护这片家园。",
       "displayTime": -1,
       "expireTimes": [
@@ -26851,7 +27137,9 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "TotalSimpleTokenCount",
+      "getMethod": "活动期间，总计使用备用木材修复临时步道50次"
     },
     {
       "medalId": "medal_activity_26side_07",
@@ -26915,8 +27203,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_26side_09",
@@ -26968,6 +27255,7 @@
       ],
       "getMethod": "以3星评价通关HE-EX-7，且关卡中临时步道被破坏次数不超过2次",
       "description": "您已熟知如何安抚人们不安的心灵。\n人们为何不安，您已知晓。人们从何处获得宁静，您已有答案。",
+      "advancedMedal": "medal_activity_26side_105",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -26982,8 +27270,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": "medal_activity_26side_105"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_38d1_01",
@@ -27009,8 +27296,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_38d1_02",
@@ -27063,7 +27349,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_38d1_04",
@@ -27080,7 +27367,6 @@
       ],
       "getMethod": "在尖灭测试作战中，激活全部三个测试地块",
       "description": "尖灭测试作战中颁发给坚守阵线之人的蚀刻章。\n您已具备了指挥高强度阵地战的能力。",
-      "advancedMedal": null,
       "displayTime": 1684742400,
       "expireTimes": [
         {
@@ -27115,7 +27401,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_25side_01",
@@ -27182,8 +27469,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_25side_03",
@@ -27200,6 +27486,7 @@
       ],
       "getMethod": "孤星活动期间，在[专案联络处]中消耗2400个飞行数据记录芯片",
       "description": "专案联络处对您的工作给予高度评价。\n只要您有工作的意愿，哥伦比亚总是能给出让您满意的报酬。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -27261,7 +27548,6 @@
       ],
       "getMethod": "完成[指令目录]中全部内容，并领取奖励",
       "description": "您顺利完成了所有的任务。\n梅兰德基金会已经注意到了您的能力，哥伦比亚需要您这样的人才。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -27307,7 +27593,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_25side_07",
@@ -27490,7 +27777,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_12rune_03",
@@ -27544,8 +27832,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_12rune_05",
@@ -27571,7 +27858,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_12rune_06",
@@ -27723,7 +28011,9 @@
         "medal_activity_23side_10"
       ],
       "rarity": "T3",
+      "template": null,
       "unlockParam": [],
+      "getMethod": null,
       "description": "您完成了此次在玉门的行程。\n受伤的城市暂时停泊，找到答案的旅人重新启程，一切都为时未晚。",
       "displayTime": -1,
       "expireTimes": [
@@ -27739,9 +28029,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "template": null,
-      "getMethod": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_23side_02",
@@ -27781,15 +28069,12 @@
       "slotId": 460,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "ActivityCoinCost",
       "unlockParam": [
         "act23sre",
         "act23side_token_spirit_rep_1",
         "2400"
       ],
-      "getMethod": "登临意活动期间，在[铸剑坊]中消耗2400份新酿烈刀子",
       "description": "您观摩了铸剑坊的匠人锻造武器，并收藏了不少珍品。\n故人已矣，而仍有刀剑新发于硎，江湖还在。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -27804,7 +28089,9 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "ActivityCoinCost",
+      "getMethod": "登临意活动期间，在[铸剑坊]中消耗2400份新酿烈刀子"
     },
     {
       "medalId": "medal_activity_23side_04",
@@ -27898,8 +28185,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_23side_07",
@@ -28054,7 +28340,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_2bossrush_02",
@@ -28071,6 +28358,7 @@
       ],
       "getMethod": "通关TN-4骄阳之影的恢宏试炼",
       "description": "以在办公室里彻夜工作的引航者为印象制作的奖章。\n试炼的内容时有变化，而您始终如一的坚持令人肃然起敬。",
+      "advancedMedal": null,
       "displayTime": 1673337600,
       "expireTimes": [
         {
@@ -28080,8 +28368,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_22side_01",
@@ -28211,7 +28498,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_22side_05",
@@ -28242,7 +28530,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_22side_06",
@@ -28274,8 +28563,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_22side_07",
@@ -28305,7 +28593,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_22side_08",
@@ -28368,8 +28657,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_22side_10",
@@ -28484,6 +28772,7 @@
       ],
       "getMethod": "叙拉古人活动期间，获得干员伺夜",
       "description": "您与贝洛内家族的继承人相识，哦，是前贝洛内家族。\n青年的狼叼过父亲的旗帜，将腐朽的秩序甩在身后，向着心中的月亮奔去。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -28498,8 +28787,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_21side_04",
@@ -28593,7 +28881,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_21side_07",
@@ -28656,7 +28945,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_21side_09",
@@ -28702,7 +28992,6 @@
       ],
       "getMethod": "叙拉古人活动期间，完成7名角色的所有待办事项",
       "description": "您的名声逐渐传开，许多家族都听说了您的事迹。\n走夜路的时候，记得小心一点。",
-      "advancedMedal": "medal_activity_21side_105",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -28717,7 +29006,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": "medal_activity_21side_105"
     },
     {
       "medalId": "medal_activity_21side_11",
@@ -28800,7 +29090,6 @@
       ],
       "getMethod": "理想城：长夏狂欢季活动期间，获得干员至简",
       "description": "您见到了一位被嘉维尔拖来的新干员。\n他在设计之道上浸淫多年，但他真正的设计师生涯才刚刚开始不久。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -28939,8 +29228,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_20side_07",
@@ -29017,6 +29305,7 @@
       ],
       "getMethod": "完成[升降梯整备]中全部关卡的突袭模式（不包含IC-MO-1）",
       "description": "您确保升降梯安全地将际崖城的居民们带上阿卡胡拉。\n运送一座城的居民，这可是个大工程。考虑到居民几乎都是杜林人，工程难度就更大了。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -29120,7 +29409,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_11rune_03",
@@ -29201,7 +29491,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_11rune_06",
@@ -29253,8 +29544,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_11rune_08",
@@ -29383,6 +29673,7 @@
       ],
       "getMethod": "在尘环行动中，常驻行动地点达到S评价",
       "description": "尘环行动中颁发给面对逆境之人的蚀刻章。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -29392,8 +29683,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_10rune_03",
@@ -29527,7 +29817,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_10rune_08",
@@ -29553,7 +29844,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_10rune_09",
@@ -29571,7 +29863,6 @@
       ],
       "getMethod": "在尘环行动中，在任意一个轮换行动地点获得S评价",
       "description": "尘环行动中颁发给深思熟虑之人的蚀刻章。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -29648,7 +29939,6 @@
       ],
       "getMethod": "通关TN-4理念之争的恢宏试炼",
       "description": "以在罗德岛甲板上迎接晨光的引航者为印象制作的奖章。\n一次试炼或许说明不了什么，但您无惧任何敌人的魄力感染了所有人。",
-      "advancedMedal": null,
       "displayTime": 1660809600,
       "expireTimes": [
         {
@@ -29658,7 +29948,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_19side_01",
@@ -29758,8 +30049,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_19side_04",
@@ -29852,8 +30142,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_19side_07",
@@ -29872,6 +30161,7 @@
       ],
       "getMethod": "以3星评价完成DV-EX-2，且至少激活3个R-31a重型动力装甲",
       "description": "您在挑战科技的路上走到了极致。\n科技理应成为人类前进的助力，而非阻挠，但人们似乎总喜欢利用它来互相倾轧。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -30081,7 +30371,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_18side_04",
@@ -30142,8 +30433,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_18side_06",
@@ -30289,6 +30579,7 @@
       ],
       "getMethod": "以3星评价完成LE-8，在“虚无悲叹”期间离开战场的我方干员不超过3名",
       "description": "您承受住了自过去呼啸而来的重压。\n没几个人能在吞噬一切意义的虚无面前镇定自若，您恰好是其中一位。",
+      "advancedMedal": "medal_activity_18side_105",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -30303,8 +30594,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": "medal_activity_18side_105"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_9rune_01",
@@ -30443,7 +30733,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_9rune_06",
@@ -30469,7 +30760,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_9rune_07",
@@ -30486,7 +30778,6 @@
       ],
       "getMethod": "在渊默行动中，完成常驻行动地点的8个合约挑战任务并领取奖励",
       "description": "渊默行动中颁发给当机立断之人的蚀刻章。\n您已具备了响应多种紧急事态的实力。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -30565,7 +30856,6 @@
       ],
       "getMethod": "在渊默行动中，使用助战并通关任意行动地点不小于5次",
       "description": "渊默行动中颁发给互帮互助之人的蚀刻章。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -30575,7 +30865,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_17side_01",
@@ -30628,6 +30919,7 @@
       ],
       "getMethod": "激活“小帮手”中全部组件",
       "description": "您掌握了许多来自过去的科技。\n“科技”总是与“未来”挂钩，但有时驻足回首，也会看到一些令人耳目一新的东西。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -30642,8 +30934,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_17side_03",
@@ -30673,8 +30964,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_17side_04",
@@ -30767,8 +31057,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_17side_07",
@@ -30800,7 +31089,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_17side_08",
@@ -30809,12 +31099,43 @@
       "slotId": 560,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "PassStageSome",
       "unlockParam": [
         "3",
         "act17side_ex01#f#;act17side_ex02#f#;act17side_ex03#f#;act17side_ex04#f#;act17side_ex05#f#;act17side_ex06#f#;act17side_ex07#f#;act17side_ex08#f#",
         "8"
       ],
+      "getMethod": "完成[蒙尘图册]中全部关卡的突袭模式",
       "description": "您对来自深海的入侵者下达了判决。\n弱肉强食，物竞天择。\n作为更强大的一方，您为自己赢得了可以下达判决的身份。",
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 1653768000,
+          "end": 1681977600,
+          "type": "TEMP"
+        },
+        {
+          "start": 1683144000,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false
+    },
+    {
+      "medalId": "medal_activity_17side_09",
+      "medalName": "“波涛尽头”",
+      "medalType": "activityMedal",
+      "slotId": 561,
+      "preMedalIdList": [],
+      "rarity": "T2",
+      "unlockParam": [
+        "3",
+        "act17side_s01_a;act17side_s01_b;act17side_s02_a;act17side_s02_b;act17side_s03_a;act17side_s03_b;act17side_s04_a;act17side_s04_b;act17side_s05",
+        "9"
+      ],
+      "description": "您踏上了潮水退去后的海岸。\n波涛的尽头，是干燥的土地还是平静的海面？",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -30831,38 +31152,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "PassStageSome",
-      "getMethod": "完成[蒙尘图册]中全部关卡的突袭模式"
-    },
-    {
-      "medalId": "medal_activity_17side_09",
-      "medalName": "“波涛尽头”",
-      "medalType": "activityMedal",
-      "slotId": 561,
-      "preMedalIdList": [],
-      "rarity": "T2",
-      "template": "PassStageSome",
-      "unlockParam": [
-        "3",
-        "act17side_s01_a;act17side_s01_b;act17side_s02_a;act17side_s02_b;act17side_s03_a;act17side_s03_b;act17side_s04_a;act17side_s04_b;act17side_s05",
-        "9"
-      ],
-      "getMethod": "以3星评价通关[镜前映像]中所有关卡",
-      "description": "您踏上了潮水退去后的海岸。\n波涛的尽头，是干燥的土地还是平静的海面？",
-      "displayTime": -1,
-      "expireTimes": [
-        {
-          "start": 1653768000,
-          "end": 1681977600,
-          "type": "TEMP"
-        },
-        {
-          "start": 1683144000,
-          "end": -1,
-          "type": "PERM"
-        }
-      ],
-      "medalRewardGroup": [],
-      "isHidden": false
+      "getMethod": "以3星评价通关[镜前映像]中所有关卡"
     },
     {
       "medalId": "medal_activity_17side_10",
@@ -30918,6 +31208,7 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您来过，又离开了拉特兰。\n这座圣城，因它的信仰而从未在风暴中倾颓，正如您从来都信自己所信。既然步履不停，何妨此刻身在迷途。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -30950,7 +31241,6 @@
       ],
       "getMethod": "通关GA-7，且击败寻路者信使",
       "description": "您与寻路者们有过一次深谈。\n他们质疑，他们求索，他们是迷途之人，也是坚定的寻路者。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -30995,7 +31285,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16side_04",
@@ -31026,7 +31317,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16side_05",
@@ -31056,8 +31348,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_16side_06",
@@ -31088,7 +31379,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16side_07",
@@ -31241,7 +31533,6 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "以旷野之上孤独却长明的火炬为蓝本制作的蚀刻章。\n路远夜遥，与其在原地枯守黎明，不若照亮前路，星夜兼程。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -31332,8 +31623,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_8rune_05",
@@ -31412,8 +31702,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_8rune_08",
@@ -31430,6 +31719,7 @@
       ],
       "getMethod": "在寻昼行动中，常驻行动地点解锁4个3级合约",
       "description": "寻昼行动中颁发给遍历战场之人的蚀刻章。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -31448,12 +31738,14 @@
       "slotId": 581,
       "preMedalIdList": [],
       "rarity": "T1",
+      "template": "CrisisStageScoreSome",
       "unlockParam": [
         "rune_season_8_1",
         "level_rune_06-01;level_rune_07-01;level_rune_08-01;level_rune_08-02;level_rune_09-01;level_rune_09-02;level_rune_10-02",
         "1",
         "8"
       ],
+      "getMethod": "在寻昼行动中，在任意一个轮换行动地点获得S评价",
       "description": "寻昼行动中颁发给深思熟虑之人的蚀刻章。",
       "displayTime": -1,
       "expireTimes": [
@@ -31464,9 +31756,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "template": "CrisisStageScoreSome",
-      "getMethod": "在寻昼行动中，在任意一个轮换行动地点获得S评价"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_8rune_10",
@@ -31511,9 +31801,7 @@
         "medal_activity_15side_10"
       ],
       "rarity": "T3",
-      "template": null,
       "unlockParam": [],
-      "getMethod": null,
       "description": "您已成功寻到了酒盏的主人。\n所谓我们自身，还有这片大地的宿命，本就是无解之问，愤之无益，惧之不必，不妨且饮且歌，坦荡胸襟。",
       "displayTime": -1,
       "expireTimes": [
@@ -31529,7 +31817,10 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": null,
+      "getMethod": null,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_15side_02",
@@ -31577,6 +31868,7 @@
       ],
       "getMethod": "将进酒活动期间，获得干员寒芒克洛丝",
       "description": "“举起弩瞄准之后，眼中就只剩下瞄具和目标了。但在扣下扳机前，还需要思考很多。”弩箭并不只是一件武器，箭头与目标之间，有更复杂的联系。对于这一点的思考，意味着成长。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -31591,8 +31883,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_15side_04",
@@ -31653,7 +31944,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_15side_06",
@@ -31735,7 +32027,6 @@
       ],
       "getMethod": "通关IW-EX-6，至少击败5个金属器伥（包括新硎、言省）",
       "description": "您为山城老字号带来了新的变革。\n镖局、客栈……总有些老的物和事未被文明变迁的潮水冲走。但是规矩规矩，立而守，守而破，不破不立，有破有立，从来都难说得清楚。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -31750,7 +32041,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_15side_09",
@@ -31851,8 +32143,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": null,
-      "getMethod": null,
-      "advancedMedal": null
+      "getMethod": null
     },
     {
       "medalId": "medal_activity_14side_02",
@@ -31901,7 +32192,6 @@
       ],
       "getMethod": "风雪过境活动期间，获得干员耶拉",
       "description": "您获得了祂的青睐。\n神并不存在，但神又真实存在。当祂俯瞰自身守护的土地时，是会自豪，还是迷茫，谁也不知道。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -31916,7 +32206,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_14side_04",
@@ -31947,7 +32238,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_14side_05",
@@ -31977,8 +32269,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_14side_06",
@@ -32009,8 +32300,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_14side_07",
@@ -32043,7 +32333,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_14side_08",
@@ -32125,6 +32416,7 @@
       ],
       "getMethod": "通关BI-EX-2，且使至少10名敌人坠落地穴",
       "description": "您在雪原上玩弄猎物的技巧堪称艺术。\n在您的引导下，您的猎物甚至会以为，他们是自己主动走进的陷阱，而您，只是一个路过的人。",
+      "advancedMedal": "medal_activity_14side_105",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -32139,8 +32431,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": "medal_activity_14side_105"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_7rune_01",
@@ -32253,8 +32544,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_7rune_05",
@@ -32280,7 +32570,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_7rune_06",
@@ -32332,8 +32623,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_7rune_08",
@@ -32359,8 +32649,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_7rune_09",
@@ -32451,7 +32740,8 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": null,
-      "getMethod": null
+      "getMethod": null,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_13side_02",
@@ -32528,6 +32818,7 @@
       ],
       "getMethod": "长夜临光活动期间，在[博士的办公桌]中累计消耗20次议程提案完成每日事务",
       "description": "为了争取各个组织的支持，您着实下了很多功夫。\n惊叹于您的业务能力，中坚官僚们准备把您的事迹编入管理教材中。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -32605,7 +32896,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_13side_07",
@@ -32636,7 +32928,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_13side_08",
@@ -32698,7 +32991,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_13side_10",
@@ -32715,7 +33009,6 @@
       ],
       "getMethod": "以3星评价完成[城市霓虹]内的全部关卡",
       "description": "您已参观各大组织的主要驻地。\n虽然大骑士领中鲜少有正规军事单位，但这些骑士的单兵作战能力仍给你留下了深刻的印象。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -32761,8 +33054,7 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "PassStageSome",
-      "getMethod": "完成[城市霓虹]内全部关卡的突袭模式",
-      "advancedMedal": null
+      "getMethod": "完成[城市霓虹]内全部关卡的突袭模式"
     },
     {
       "medalId": "medal_activity_6rune_01",
@@ -32812,6 +33104,7 @@
       ],
       "getMethod": "在蛮鳞行动中，常驻行动地点达到S评价",
       "description": "蛮鳞行动中颁发给面对逆境之人的蚀刻章。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -32821,8 +33114,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_6rune_03",
@@ -32840,7 +33132,6 @@
       ],
       "getMethod": "在蛮鳞行动中，常驻行动地点达到SSS评价",
       "description": "蛮鳞行动中颁发给勇敢面对绝境之人的蚀刻章。\n您已克服了诸多挑战。",
-      "advancedMedal": "medal_activity_6rune_035",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -32850,7 +33141,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": "medal_activity_6rune_035"
     },
     {
       "medalId": "medal_activity_6rune_04",
@@ -32930,8 +33222,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_6rune_07",
@@ -32957,7 +33248,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_6rune_08",
@@ -33036,7 +33328,8 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "template": "CrisisUseAssist",
-      "getMethod": "在蛮鳞行动中，使用助战并通关任意行动地点不小于5次"
+      "getMethod": "在蛮鳞行动中，使用助战并通关任意行动地点不小于5次",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_12side_01",
@@ -33091,7 +33384,6 @@
       ],
       "getMethod": "多索雷斯假日活动期间，获得干员龙舌兰",
       "description": "潘乔过去一直随身携带的徽章，现在在埃内斯托手中。\n这枚徽章所代表的意义早已消逝，但这并不妨碍埃内斯托将之带在身边。对他来说，这究竟是纪念还是自省，我们不得而知。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -33106,7 +33398,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_12side_03",
@@ -33167,8 +33460,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_12side_05",
@@ -33294,8 +33586,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_12side_09",
@@ -33312,6 +33603,7 @@
       ],
       "getMethod": "完成[暗流涌动]中全部特别调查关卡的突袭模式",
       "description": "陈与她的三位伙伴跟流窜至多索雷斯的几支不法团伙斗智斗勇。\n鬼虎双星，鼠胆龙威。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -33404,6 +33696,7 @@
       ],
       "getMethod": "多索雷斯假日活动期间，在回收柜台中获得5次埃内斯托的礼物",
       "description": "不幸或者无聊，陈和林雨霞可能要从这两个标签中挑选一个。\n埃内斯托连夜为陈定制了这枚奖章，至少从他递给陈时的表情来看，他也没想到会变成这样。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -33418,8 +33711,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_18d5_01",
@@ -33478,7 +33770,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_18d5_03",
@@ -33532,7 +33825,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_18d5_05",
@@ -33602,7 +33896,6 @@
       ],
       "getMethod": "在光谱行动中，完成常驻行动地点的8个合约挑战任务并领取奖励",
       "description": "光谱行动中颁发给当机立断之人的蚀刻章。\n您已具备了响应多种紧急事态的实力。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -33612,7 +33905,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_18d5_08",
@@ -33681,7 +33975,6 @@
       ],
       "getMethod": "在光谱行动中，使用助战并通关任意行动地点不小于5次",
       "description": "光谱行动中颁发给互帮互助之人的蚀刻章。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -33691,7 +33984,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_18d3_01",
@@ -33714,6 +34008,7 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您在这座死去的城市停留了数日。\n能离开这里已属幸运。您还想回来吗？",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -33886,7 +34181,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_18d3_07",
@@ -33918,8 +34214,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_18d3_08",
@@ -34038,7 +34333,6 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您见证了她漫长旅程中的极小部分。\n她眼中安放着大地与时代。我们无法用一个准确的词语去概括文明与生命的迭起兴衰，正如我们难以去描绘她。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -34085,8 +34379,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_18d0_03",
@@ -34116,8 +34409,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_18d0_04",
@@ -34179,8 +34471,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_18d0_06",
@@ -34197,6 +34488,7 @@
       ],
       "getMethod": "以3星评价完成[漫漫独行]内的全部关卡（不包含教学关）",
       "description": "您守望着她行过诸多道路。\n这只是文明发展的漫长时间里，一些小小的切片。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -34211,8 +34503,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_18d0_07",
@@ -34307,7 +34598,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_18d0_10",
@@ -34324,6 +34616,7 @@
       ],
       "getMethod": "以3星评价完成WD-8，且在【国度】中被【坍缩恐惧】击中的次数不多于4次",
       "description": "您尽力避免了被卷入异域领土的情况。\n邪魔的国度依旧是个修饰词，它与任何现有的文明痕迹都毫无瓜葛 ，所有法术和科学研究都无法探究其核心原理。但它们绝非大地上唯一的未知存在，说到底，泰拉文明发展至今，又到底知道了什么呢？",
+      "advancedMedal": "medal_activity_18d0_105",
       "displayTime": -1,
       "expireTimes": [
         {
@@ -34338,8 +34631,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": "medal_activity_18d0_105"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_16d5_01",
@@ -34376,7 +34668,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16d5_02",
@@ -34437,7 +34730,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16d5_04",
@@ -34502,7 +34796,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16d5_06",
@@ -34518,7 +34813,6 @@
       ],
       "getMethod": "以3星评价完成WR-EX-8，且通关时没有击破过[自在]的屏障[破桎而出]",
       "description": "您放任它打碎自己的桎梏，这是您的怜悯。\n“自在”从未真正自由自在过，她其实很少经历这种场合，一时间甚至与您惺惺相惜。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -34533,7 +34827,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16d5_07",
@@ -34624,8 +34919,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_16d5_10",
@@ -34642,7 +34936,6 @@
       ],
       "getMethod": "活动期间，在[自答]中消耗2400个夕墨",
       "description": "您收集了许多夕喜爱的物件。\n有一个小小的问题，从夕的画卷之中带出来的东西，真的可以放心的扔进加工站吗？",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -34761,6 +35054,7 @@
       ],
       "getMethod": "在铅封行动中，换取干员图耶",
       "description": "铅封行动中证明干员加入的蚀刻章。\n萨尔贡的黄沙无边无际，图耶总能寻到归路。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -34823,8 +35117,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_16d0_07",
@@ -34850,7 +35143,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16d0_08",
@@ -34859,11 +35153,13 @@
       "slotId": 693,
       "preMedalIdList": [],
       "rarity": "T1",
+      "template": "CrisisUnlockPermRuneSome",
       "unlockParam": [
         "rune_season_4_1",
         "char_hp_3;enemy_bigbomdrock_3;enemy_hp_3;enemy_mdgint_amod_3;enemy_mdgint_bmod_3;enemy_atk_3;char_atk_3",
         "4"
       ],
+      "getMethod": "在铅封行动中，常驻行动地点解锁4个3级合约",
       "description": "铅封行动中颁发给遍历战场之人的蚀刻章。",
       "displayTime": -1,
       "expireTimes": [
@@ -34874,9 +35170,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "template": "CrisisUnlockPermRuneSome",
-      "getMethod": "在铅封行动中，常驻行动地点解锁4个3级合约"
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_16d0_09",
@@ -34885,14 +35179,12 @@
       "slotId": 694,
       "preMedalIdList": [],
       "rarity": "T1",
-      "template": "CrisisStageScoreSome",
       "unlockParam": [
         "rune_season_4_1",
         "level_rune_02-04;level_rune_03-01;level_rune_03-02;level_rune_04-01;level_rune_05-01;level_rune_05-02;level_rune_06-02",
         "1",
         "8"
       ],
-      "getMethod": "在铅封行动中，在任意一个轮换行动地点获得S评价",
       "description": "铅封行动中颁发给深思熟虑之人的蚀刻章。",
       "displayTime": -1,
       "expireTimes": [
@@ -34903,7 +35195,10 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "template": "CrisisStageScoreSome",
+      "getMethod": "在铅封行动中，在任意一个轮换行动地点获得S评价",
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_16d0_10",
@@ -34928,7 +35223,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_15d0_01",
@@ -34951,6 +35247,7 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "您了解了这场越狱行动表面上与背后的一切。\n当规则也可以被各种因素左右时，我们该坚持什么，这是一个问题。",
+      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -34965,8 +35262,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_15d0_02",
@@ -35027,7 +35323,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_15d0_04",
@@ -35044,7 +35341,6 @@
       ],
       "getMethod": "活动期间，在[秘密渠道]内消耗2400个工厂铁片",
       "description": "您通过囚犯们之间的特殊渠道获得了大量的资源。\n虽然您不知道他们从哪里获得的这些，您也不知道这些在监狱中有什么用处。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -35059,7 +35355,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_15d0_05",
@@ -35089,8 +35386,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_15d0_06",
@@ -35121,7 +35417,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_15d0_07",
@@ -35153,8 +35450,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_15d0_08",
@@ -35194,12 +35490,14 @@
       "slotId": 704,
       "preMedalIdList": [],
       "rarity": "T2",
+      "template": "PassStageWithTrapSurvived",
       "unlockParam": [
         "3",
         "act15d0_08",
         "trap_025_prison",
         "4"
       ],
+      "getMethod": "以3星评价完成MB-8，且通关时存在4个禁锢装置",
       "description": "许多囚犯都屈服于您的“力量”。\n机械与智慧的结合不是蛮力所能对抗的。",
       "displayTime": -1,
       "expireTimes": [
@@ -35216,8 +35514,6 @@
       ],
       "medalRewardGroup": [],
       "isHidden": false,
-      "template": "PassStageWithTrapSurvived",
-      "getMethod": "以3星评价完成MB-8，且通关时存在4个禁锢装置",
       "advancedMedal": null
     },
     {
@@ -35274,7 +35570,6 @@
       "unlockParam": [],
       "getMethod": null,
       "description": "以某位天灾信使的个人记号为蓝本制作的蚀刻章。\n只为拯救更多的生命。",
-      "advancedMedal": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -35311,7 +35606,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_14d5_03",
@@ -35498,8 +35794,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_14d5_10",
@@ -35592,8 +35887,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_13d5_03",
@@ -35624,8 +35918,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_13d5_04",
@@ -35721,8 +36014,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_13d5_07",
@@ -35752,7 +36044,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_13d5_08",
@@ -35812,7 +36105,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_13d5_10",
@@ -35843,7 +36137,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_12d0_10",
@@ -35941,7 +36236,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_12d0_03",
@@ -35972,7 +36268,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_12d0_04",
@@ -36165,8 +36462,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_11d5_01",
@@ -36278,8 +36574,7 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false,
-      "advancedMedal": null
+      "isHidden": false
     },
     {
       "medalId": "medal_activity_11d5_05",
@@ -36568,7 +36863,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "advancedMedal": null
     },
     {
       "medalId": "medal_activity_11d0_05",
@@ -37428,25 +37724,25 @@
       "medalName": "“未来的苦寒”",
       "medalType": "activityMedal",
       "slotId": 783,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "UnlockStoryGroup",
       "unlockParam": [
         "act15mini"
       ],
       "getMethod": "解锁眠于树影之中的全部故事",
-      "description": "一条新的科考线路，一片似乎未开化的土地。访客们并不知道命运的启示，因此心中充满希望。\n“不要轻举妄动，南方人。”",
+      "originMedal": null,
       "displayTime": 1688616000,
       "expireTimes": [],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "一条新的科考线路，一片似乎未开化的土地。访客们并不知道命运的启示，因此心中充满希望。\n“不要轻举妄动，南方人。”"
     },
     {
       "medalId": "medal_activity_15mini_02",
       "medalName": "“夏日出游计划”",
       "medalType": "activityMedal",
       "slotId": 784,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "GotItemBeforeTime",
       "unlockParam": [
@@ -37455,7 +37751,7 @@
         "1689451199"
       ],
       "getMethod": "眠于树影之中活动期间，获得时装悠然假日 HD29",
-      "description": "安比尔塞进你手中的奖章，感谢你陪她在沙滩和甜品店逛了一天。\n在炎炎烈日下躲进你的影子里，是她想到的最好的主意。",
+      "originMedal": null,
       "displayTime": 1688616000,
       "expireTimes": [
         {
@@ -37465,32 +37761,34 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "安比尔塞进你手中的奖章，感谢你陪她在沙滩和甜品店逛了一天。\n在炎炎烈日下躲进你的影子里，是她想到的最好的主意。"
     },
     {
       "medalId": "medal_activity_14mini_01",
       "medalName": "“层山之外”",
       "medalType": "activityMedal",
       "slotId": 785,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "UnlockStoryGroup",
       "unlockParam": [
         "act14mini"
       ],
       "getMethod": "解锁春分的全部故事",
-      "description": "驰道扎向荒野的最深处，沿着它走，走进那些默默无闻的角落，那些鲜为人知的生活。\n如果需要停下来，就停下来。",
+      "originMedal": null,
       "displayTime": 1676361600,
       "expireTimes": [],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "驰道扎向荒野的最深处，沿着它走，走进那些默默无闻的角落，那些鲜为人知的生活。\n如果需要停下来，就停下来。"
     },
     {
       "medalId": "medal_activity_14mini_02",
       "medalName": "“识海深处”",
       "medalType": "activityMedal",
       "slotId": 786,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "GotItemBeforeTime",
       "unlockParam": [
@@ -37499,7 +37797,7 @@
         "1677182399"
       ],
       "getMethod": "春分活动期间，获得时装绘声绘影",
-      "description": "深海色亲笔为你绘制的奖章，奖励你认真听完她讲述一段传奇的经历。\n或许你想要打听一下那个神秘的成像装置从何而来。",
+      "originMedal": null,
       "displayTime": 1676361600,
       "expireTimes": [
         {
@@ -37509,32 +37807,34 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "深海色亲笔为你绘制的奖章，奖励你认真听完她讲述一段传奇的经历。\n或许你想要打听一下那个神秘的成像装置从何而来。"
     },
     {
       "medalId": "medal_activity_12mini_01",
       "medalName": "“歧路彷徨”",
       "medalType": "activityMedal",
       "slotId": 787,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "UnlockStoryGroup",
       "unlockParam": [
         "act12mini"
       ],
       "getMethod": "解锁日暮寻路的全部故事",
-      "description": "城市前行的轰鸣盖过所有喧闹的理想。航道之外，他们各自回望旧日，无声告别。\n“我没有必要放弃希望。”",
+      "originMedal": null,
       "displayTime": 1662609600,
       "expireTimes": [],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "城市前行的轰鸣盖过所有喧闹的理想。航道之外，他们各自回望旧日，无声告别。\n“我没有必要放弃希望。”"
     },
     {
       "medalId": "medal_activity_12mini_02",
       "medalName": "“文静的研究者”",
       "medalType": "activityMedal",
       "slotId": 788,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "GotItemBeforeTime",
       "unlockParam": [
@@ -37543,7 +37843,7 @@
         "1663444799"
       ],
       "getMethod": "日暮寻路活动期间，获得时装伪装",
-      "description": "房间角落，书堆环绕，还有什么地方比这里更适合潜心学习？\n为了拍一张漂亮的写真，她的确愿意花上大半天时间，研究道具该怎么摆放，镜头前该露出什么表情。",
+      "originMedal": null,
       "displayTime": 1662609600,
       "expireTimes": [
         {
@@ -37553,32 +37853,34 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "房间角落，书堆环绕，还有什么地方比这里更适合潜心学习？\n为了拍一张漂亮的写真，她的确愿意花上大半天时间，研究道具该怎么摆放，镜头前该露出什么表情。"
     },
     {
       "medalId": "medal_activity_11mini_01",
       "medalName": "“时光隙隅”",
       "medalType": "activityMedal",
       "slotId": 789,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "UnlockStoryGroup",
       "unlockParam": [
         "act11mini"
       ],
       "getMethod": "解锁未尽篇章的全部故事",
-      "description": "剧目将暂歇，镜头会转向，电影有谢幕，看客终离场。但属于人的故事不会结束。\n不论观众们注视与否，时光永远在向前流动。",
+      "originMedal": null,
       "displayTime": 1658217600,
       "expireTimes": [],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "剧目将暂歇，镜头会转向，电影有谢幕，看客终离场。但属于人的故事不会结束。\n不论观众们注视与否，时光永远在向前流动。"
     },
     {
       "medalId": "medal_activity_11mini_02",
       "medalName": "未知的成长奖章",
       "medalType": "activityMedal",
       "slotId": 790,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "GotItemBeforeTime",
       "unlockParam": [
@@ -37587,7 +37889,7 @@
         "1659038399"
       ],
       "getMethod": "未尽篇章活动期间，获得时装无痕行者",
-      "description": "他是什么时候有的变化？他是经历了何种磨砺才成长为如今这样？有太多不为人所知的汗水与努力，等待我们发现。\n给他一声祝贺，再送上夸奖与肯定。",
+      "originMedal": null,
       "displayTime": 1658217600,
       "expireTimes": [
         {
@@ -37597,32 +37899,34 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "他是什么时候有的变化？他是经历了何种磨砺才成长为如今这样？有太多不为人所知的汗水与努力，等待我们发现。\n给他一声祝贺，再送上夸奖与肯定。"
     },
     {
       "medalId": "medal_activity_10mini_01",
       "medalName": "“阴云下的火花”",
       "medalType": "activityMedal",
       "slotId": 791,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "UnlockStoryGroup",
       "unlockParam": [
         "act10mini"
       ],
       "getMethod": "解锁阴云火花的全部故事",
-      "description": "在卡拉顿城镇的阴云中，名为变革的火花正在闪耀。在更加遥远的荒地之上，火花正在凝聚成更有破坏力的形态。\n“你看，我的朋友，时代要变了。”",
+      "originMedal": null,
       "displayTime": 1644912000,
       "expireTimes": [],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "在卡拉顿城镇的阴云中，名为变革的火花正在闪耀。在更加遥远的荒地之上，火花正在凝聚成更有破坏力的形态。\n“你看，我的朋友，时代要变了。”"
     },
     {
       "medalId": "medal_activity_10mini_02",
       "medalName": "干练警员",
       "medalType": "activityMedal",
       "slotId": 792,
-      "preMedalIdList": [],
       "rarity": "T2",
       "template": "GotItemBeforeTime",
       "unlockParam": [
@@ -37631,7 +37935,7 @@
         "1645732799"
       ],
       "getMethod": "阴云火花活动期间，在活动商店中获得杰克皮肤奖励",
-      "description": "像电影中的警察那样，在公共场所来回穿梭，使用各种道具与犯罪分子缠斗，造成大量公物损坏……然后被领导训斥。\n现实里可别这么干，要写检查的。",
+      "originMedal": null,
       "displayTime": 1644912000,
       "expireTimes": [
         {
@@ -37641,7 +37945,9 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "preMedalIdList": [],
+      "description": "像电影中的警察那样，在公共场所来回穿梭，使用各种道具与犯罪分子缠斗，造成大量公物损坏……然后被领导训斥。\n现实里可别这么干，要写检查的。"
     },
     {
       "medalId": "medal_activity_9mini_01",
@@ -39875,6 +40181,7 @@
       "medalName": "“识洋者”",
       "medalType": "rogueMedal",
       "slotId": 11,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "Rlv2EndingWithModeGrade",
       "unlockParam": [
@@ -39883,17 +40190,19 @@
         "7"
       ],
       "getMethod": "在集成战略：水月与深蓝之树主题中通过波涛迭起·7",
-      "originMedal": "medal_rogue_2_11",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_rogue_2_11"
     },
     {
       "medalId": "medal_activity_11rune_035",
       "medalName": "赝波合约奖章·II",
       "medalType": "activityMedal",
       "slotId": 503,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "CrisisStageScoreBeforeTime",
       "unlockParam": [
@@ -39903,7 +40212,7 @@
         "1669060799"
       ],
       "getMethod": "在赝波行动中，常驻行动地点达到18危机等级，且在赝波行动开始一周内完成（2022.11.22 03:59:59前）",
-      "originMedal": "medal_activity_11rune_03",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -39913,20 +40222,22 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_activity_11rune_03"
     },
     {
       "medalId": "medal_activity_21side_105",
       "medalName": "家族精锐奖章",
       "medalType": "activityMedal",
       "slotId": 489,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "ActivityFinishCharCardTask",
       "unlockParam": [
         "10"
       ],
       "getMethod": "叙拉古人活动期间，完成10名角色的所有待办事项",
-      "originMedal": "medal_activity_21side_10",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -39941,13 +40252,15 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_activity_21side_10"
     },
     {
       "medalId": "medal_activity_22side_105",
       "medalName": "“来日繁茂”",
       "medalType": "activityMedal",
       "slotId": 479,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "PassStageWithReedResidue",
       "unlockParam": [
@@ -39956,7 +40269,7 @@
         "6"
       ],
       "getMethod": "以3星评价通关FC-EX-8，且通关时至少有6个未燃烧的芦苇丛",
-      "originMedal": "medal_activity_22side_10",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -39971,13 +40284,15 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_activity_22side_10"
     },
     {
       "medalId": "medal_activity_23side_105",
       "medalName": "“破阵子”",
       "medalType": "activityMedal",
       "slotId": 467,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "PassStageWithSimpleCountLess",
       "unlockParam": [
@@ -39988,7 +40303,7 @@
         "0"
       ],
       "getMethod": "以3星评价通关WB-EX-4，且关卡中没有山海众掌令使登上玉门天灾工事",
-      "originMedal": "medal_activity_23side_10",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -40003,13 +40318,15 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_activity_23side_10"
     },
     {
       "medalId": "medal_activity_12rune_035",
       "medalName": "起源合约奖章·II",
       "medalType": "activityMedal",
       "slotId": 450,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "CrisisStageScoreBeforeTime",
       "unlockParam": [
@@ -40019,7 +40336,7 @@
         "1679947199"
       ],
       "getMethod": "在起源行动中，常驻行动地点达到18危机等级，且在起源行动开始一周内完成（2023.03.28 03:59:59前）",
-      "originMedal": "medal_activity_12rune_03",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -40029,20 +40346,22 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_activity_12rune_03"
     },
     {
       "medalId": "medal_activity_25side_105",
       "medalName": "“汇聚”",
       "medalType": "activityMedal",
       "slotId": 447,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "Act25SideFinInvestigation",
       "unlockParam": [
         "4"
       ],
       "getMethod": "完成[专项调查]中所有区域的调查，并领取奖励",
-      "originMedal": "medal_activity_25side_10",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -40057,13 +40376,15 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_activity_25side_10"
     },
     {
       "medalId": "medal_activity_26side_105",
       "medalName": "“宁心”",
       "medalType": "activityMedal",
       "slotId": 432,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "PassStageWithSimpleTokenCountLess",
       "unlockParam": [
@@ -40073,7 +40394,7 @@
         "0"
       ],
       "getMethod": "以3星评价通关HE-EX-7，且关卡中没有临时步道被破坏",
-      "originMedal": "medal_activity_26side_10",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -40088,13 +40409,15 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_activity_26side_10"
     },
     {
       "medalId": "medal_rogue_3_125",
       "medalName": "“与灾异同行”",
       "medalType": "rogueMedal",
       "slotId": 12,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "Rlv2EndingWithModeGrade",
       "unlockParam": [
@@ -40103,17 +40426,19 @@
         "10"
       ],
       "getMethod": "在集成战略：探索者的银凇止境主题中通过挑战自然·10",
-      "originMedal": "medal_rogue_3_12",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_rogue_3_12"
     },
     {
       "medalId": "medal_activity_27side_105",
       "medalName": "寻乡旅人奖章",
       "medalType": "activityMedal",
       "slotId": 420,
+      "preMedalIdList": null,
       "rarity": "T2D5",
       "template": "PassStageWithSimpleCountMore",
       "unlockParam": [
@@ -40124,7 +40449,7 @@
         "8"
       ],
       "getMethod": "以3星评价通关SL-MO-1，且至少击破8次水汽汽水瓶",
-      "originMedal": "medal_activity_27side_10",
+      "description": null,
       "displayTime": -1,
       "expireTimes": [
         {
@@ -40139,7 +40464,8 @@
         }
       ],
       "medalRewardGroup": [],
-      "isHidden": false
+      "isHidden": false,
+      "originMedal": "medal_activity_27side_10"
     },
     {
       "medalId": "medal_activity_28side_105",
@@ -41684,6 +42010,32 @@
       "medalRewardGroup": [],
       "isHidden": false,
       "originMedal": "medal_activity_52side_10"
+    },
+    {
+      "medalId": "medal_activity_3autochess_105",
+      "medalName": "规程尖峰奖章",
+      "medalType": "activityMedal",
+      "slotId": 10,
+      "preMedalIdList": null,
+      "rarity": "T2D5",
+      "template": "ActivityAutoChessBandBadgeCount",
+      "unlockParam": [
+        "act3autochess",
+        "20"
+      ],
+      "getMethod": "卫戍协议:规程·序列I活动期间，累计20个策略获得普通标识",
+      "description": null,
+      "displayTime": -1,
+      "expireTimes": [
+        {
+          "start": 4092580799,
+          "end": -1,
+          "type": "PERM"
+        }
+      ],
+      "medalRewardGroup": [],
+      "isHidden": false,
+      "originMedal": "medal_activity_3autochess_10"
     },
     {
       "medalId": "medal_activity_55side_105",
@@ -43762,6 +44114,33 @@
               "start": 1795896000,
               "end": -1,
               "type": "TEMP"
+            }
+          ]
+        },
+        {
+          "groupId": "medalGroupActivity3autochess",
+          "groupName": "卫戍协议：规程 ·序列I蚀刻章套组",
+          "groupDesc": "记录卫戍协议：规程·序列I条款履行情况的蚀刻章套组。 在模拟中，有无数种可能的境遇，即便身处最恶劣的那一种，您也从未放弃过对胜利的追求。",
+          "medalId": [
+            "medal_activity_3autochess_01",
+            "medal_activity_3autochess_02",
+            "medal_activity_3autochess_03",
+            "medal_activity_3autochess_04",
+            "medal_activity_3autochess_05",
+            "medal_activity_3autochess_06",
+            "medal_activity_3autochess_07",
+            "medal_activity_3autochess_08",
+            "medal_activity_3autochess_09",
+            "medal_activity_3autochess_10"
+          ],
+          "sortId": 76,
+          "groupBackColor": "2d1313",
+          "groupGetTime": 1794124800,
+          "sharedExpireTimes": [
+            {
+              "start": 4092580799,
+              "end": -1,
+              "type": "PERM"
             }
           ]
         }

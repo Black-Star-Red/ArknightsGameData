@@ -4532,6 +4532,30 @@
       "name": "sys.ON_ACTIVITY_LOADED.act55side.theme2"
     },
     {
+      "intro": null,
+      "loop": "Audio/Sound_Beta_2/Music/act3autochess/m_sys_act3autochess_loop",
+      "volume": 1.0,
+      "crossfade": 1.0,
+      "delay": 0.0,
+      "name": "sys.ON_ACTIVITY_LOADED.act3autochess"
+    },
+    {
+      "intro": null,
+      "loop": "Audio/Sound_Beta_2/Music/act3autochess/m_boss1_act3autochess_loop",
+      "volume": 1.0,
+      "crossfade": 1.0,
+      "delay": 0.0,
+      "name": "battle.ON_GAME_READY.act3autochess_boss"
+    },
+    {
+      "intro": null,
+      "loop": "Audio/Sound_Beta_2/Music/act3autochess/m_boss2_act3autochess_loop",
+      "volume": 1.0,
+      "crossfade": 1.0,
+      "delay": 0.0,
+      "name": "battle.ON_GAME_READY.act3autochess_hideBoss"
+    },
+    {
       "intro": "Audio/Sound_Beta_2/Music/obt/empty",
       "loop": null,
       "volume": 1.0,
@@ -14727,6 +14751,46 @@
     {
       "sounds": [
         {
+          "asset": "Audio/Sound_Beta_2/Construction/c_furni/c_furni_moneyToy_01_Begin",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "ui.ON_FURNITURE_INTERACT.furni_act3autochess_moneyToy_01_Begin_OnEnter"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Construction/c_furni/c_furni_moneyToy_01_End",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.3,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "ui.ON_FURNITURE_INTERACT.furni_act3autochess_moneyToy_01_End_OnEnter"
+    },
+    {
+      "sounds": [
+        {
           "asset": "Audio/Sound_Beta_2/Construction/c_furni/c_furni_blackTree_01_Begin",
           "weight": 1.0,
           "important": false,
@@ -15081,6 +15145,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT29SIDE_IMPRTNVSTG"
     },
@@ -15121,7 +15186,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT29SIDE_EMTNLMCH"
     },
@@ -15322,6 +15386,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT29SIDE_DSRINSGHT"
     },
@@ -15362,7 +15427,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT29SIDE_OPNRCHSTRT"
     },
@@ -15384,7 +15448,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT29SIDE_CLSORCHSTRT"
+      "name": "ui.ON_ACT29SIDE_CLSORCHSTRT",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -15424,8 +15489,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1SIGNVS_DRAGONBOATLOAD",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1SIGNVS_DRAGONBOATLOAD"
     },
     {
       "sounds": [
@@ -15584,6 +15648,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT1BLESSING_SFSGNENTR"
     },
@@ -15605,7 +15670,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1BLESSING_SFSGNOPN"
+      "name": "ui.ON_ACT1BLESSING_SFSGNOPN",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -15624,9 +15690,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_ACT1BLESSING_SFSGNSHR"
+      "name": "ui.ON_ACT1BLESSING_SFSGNSHR",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -15646,8 +15712,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT2BLESSING_SFSGNENTR",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT2BLESSING_SFSGNENTR"
     },
     {
       "sounds": [
@@ -15667,8 +15732,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT2BLESSING_SFSGNOPN",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT2BLESSING_SFSGNOPN"
     },
     {
       "sounds": [
@@ -15828,7 +15892,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VAUTOCHESS_LOCK"
+      "name": "ui.ON_ACT1VAUTOCHESS_LOCK",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -15848,7 +15913,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VAUTOCHESS_UNLOCK"
+      "name": "ui.ON_ACT1VAUTOCHESS_UNLOCK",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -15868,8 +15934,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "battle.ON_ABILITY_CHECK_POINT.ACDoor.Start",
-      "customMixerGroup": null
+      "name": "battle.ON_ABILITY_CHECK_POINT.ACDoor.Start"
     },
     {
       "sounds": [
@@ -15930,8 +15995,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VAUTOCHESS_DEADHEAT",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1VAUTOCHESS_DEADHEAT"
     },
     {
       "sounds": [
@@ -15990,6 +16054,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "battle.ON_ABILITY_CHECK_POINT.ACPlane.Start"
     },
@@ -16030,7 +16095,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT1VAUTOCHESS_GETMONEY"
     },
@@ -16071,6 +16135,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "battle.ON_CUSTOM_TRIGGER.ON_ACT1VAUTOCHESS_USEBUFF"
     },
@@ -16091,6 +16156,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "battle.ON_CUSTOM_TRIGGER.ON_ACT1VAUTOCHESS_CHARACTERUPGRADE"
     },
@@ -16111,9 +16177,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
-      "name": "battle.ON_CUSTOM_TRIGGER.ON_ACT1VAUTOCHESS_EQUIPUPGRADE"
+      "name": "battle.ON_CUSTOM_TRIGGER.ON_ACT1VAUTOCHESS_EQUIPUPGRADE",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -16132,9 +16198,9 @@
       ],
       "maxSoundAllowed": 1,
       "popOldest": true,
-      "customMixerGroup": "Battle_UI_Important",
       "loop": false,
-      "name": "battle.ON_CUSTOM_TRIGGER.ON_ACT1VAUTOCHESS_SHOP_DROP"
+      "name": "battle.ON_CUSTOM_TRIGGER.ON_ACT1VAUTOCHESS_SHOP_DROP",
+      "customMixerGroup": "Battle_UI_Important"
     },
     {
       "sounds": [
@@ -16154,8 +16220,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VAUTOCHESS_DEFENDER",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1VAUTOCHESS_DEFENDER"
     },
     {
       "sounds": [
@@ -16295,7 +16360,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VAUTOCHESS_COUNTDOWN"
+      "name": "ui.ON_ACT1VAUTOCHESS_COUNTDOWN",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -16397,7 +16463,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_GETMONEY"
+      "name": "ui.ON_ACT1AUTOCHESS_GETMONEY",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -16417,8 +16484,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "battle.ON_ACT1AUTOCHESS_EQUIP_DONE",
-      "customMixerGroup": null
+      "name": "battle.ON_ACT1AUTOCHESS_EQUIP_DONE"
     },
     {
       "sounds": [
@@ -16438,8 +16504,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_BROADCASTHINT",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1AUTOCHESS_BROADCASTHINT"
     },
     {
       "sounds": [
@@ -16499,7 +16564,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "battle.ON_ACT1AUTOCHESS_EQUIP_BONUS"
+      "name": "battle.ON_ACT1AUTOCHESS_EQUIP_BONUS",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -16519,7 +16585,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_BATTLESTART"
+      "name": "ui.ON_ACT1AUTOCHESS_BATTLESTART",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -16539,8 +16606,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_BATTLESTART_BOSS",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1AUTOCHESS_BATTLESTART_BOSS"
     },
     {
       "sounds": [
@@ -16560,8 +16626,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_YOURTURN_CIRCLE",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1AUTOCHESS_YOURTURN_CIRCLE"
     },
     {
       "sounds": [
@@ -16581,7 +16646,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_TARGET"
+      "name": "ui.ON_ACT1AUTOCHESS_TARGET",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -16601,7 +16667,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_ROUNDSTART"
+      "name": "ui.ON_ACT1AUTOCHESS_ROUNDSTART",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -16663,8 +16730,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_BOSSROUND_TEAM",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1AUTOCHESS_BOSSROUND_TEAM"
     },
     {
       "sounds": [
@@ -17004,7 +17070,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_START"
+      "name": "ui.ON_ACT1AUTOCHESS_START",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -17085,7 +17152,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_MATCH_FAIL"
+      "name": "ui.ON_ACT1AUTOCHESS_MATCH_FAIL",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -17105,7 +17173,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_MATCH_CANCEL"
+      "name": "ui.ON_ACT1AUTOCHESS_MATCH_CANCEL",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -17167,7 +17236,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_YOURTURN"
+      "name": "ui.ON_ACT1AUTOCHESS_YOURTURN",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -17207,8 +17277,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_COUNTDOWN",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1AUTOCHESS_COUNTDOWN"
     },
     {
       "sounds": [
@@ -17228,7 +17297,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1AUTOCHESS_EMOJIDIALOGUE"
+      "name": "ui.ON_ACT1AUTOCHESS_EMOJIDIALOGUE",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -17469,7 +17539,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_ROUNDSTART"
+      "name": "ui.ON_AUTOCHESS_ROUNDSTART",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -17488,6 +17559,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_AUTOCHESS_REST"
     },
@@ -17529,7 +17601,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_AUTOCHESS_BOSSROUND_TEAM"
     },
@@ -17550,6 +17621,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_AUTOCHESS_BOSSROUND_SINGLE"
     },
@@ -17590,7 +17662,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_AUTOCHESS_KILLBOSS_ALL"
     },
@@ -17792,7 +17863,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_DISCONNECT"
+      "name": "ui.ON_AUTOCHESS_DISCONNECT",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -17832,8 +17904,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_BATTLESTART_BOSS",
-      "customMixerGroup": null
+      "name": "ui.ON_AUTOCHESS_BATTLESTART_BOSS"
     },
     {
       "sounds": [
@@ -17853,7 +17924,8 @@
       "maxSoundAllowed": 3,
       "popOldest": true,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_POPUPGRADE"
+      "name": "ui.ON_AUTOCHESS_POPUPGRADE",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -17893,8 +17965,7 @@
       "maxSoundAllowed": 3,
       "popOldest": true,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_POPGOFIRST",
-      "customMixerGroup": null
+      "name": "ui.ON_AUTOCHESS_POPGOFIRST"
     },
     {
       "sounds": [
@@ -17994,7 +18065,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_SKILLSWAP"
+      "name": "ui.ON_AUTOCHESS_SKILLSWAP",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -18014,7 +18086,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_CURSORDRAG"
+      "name": "ui.ON_AUTOCHESS_CURSORDRAG",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -18034,8 +18107,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_LOAD3",
-      "customMixerGroup": null
+      "name": "ui.ON_AUTOCHESS_LOAD3"
     },
     {
       "sounds": [
@@ -18076,7 +18148,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_BATTLEOVER_NORMAL_AC_S_CLOSUR"
+      "name": "ui.ON_AUTOCHESS_BATTLEOVER_NORMAL_AC_S_CLOSUR",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -18096,8 +18169,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_BATTLEOVER_REDUCE_AC_S_CLOSUR",
-      "customMixerGroup": null
+      "name": "ui.ON_AUTOCHESS_BATTLEOVER_REDUCE_AC_S_CLOSUR"
     },
     {
       "sounds": [
@@ -18117,8 +18189,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_ROUNDSTART_AC_S_CLOSUR",
-      "customMixerGroup": null
+      "name": "ui.ON_AUTOCHESS_ROUNDSTART_AC_S_CLOSUR"
     },
     {
       "sounds": [
@@ -18318,7 +18389,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_MATCH_FAIL"
+      "name": "ui.ON_AUTOCHESS_MATCH_FAIL",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -18379,7 +18451,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_PLAYER_READY"
+      "name": "ui.ON_AUTOCHESS_PLAYER_READY",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -18420,8 +18493,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_STRATEGY",
-      "customMixerGroup": null
+      "name": "ui.ON_AUTOCHESS_STRATEGY"
     },
     {
       "sounds": [
@@ -18481,7 +18553,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_AUTOCHESS_SETTLEMENT_SUCCEED"
+      "name": "ui.ON_AUTOCHESS_SETTLEMENT_SUCCEED",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -19062,7 +19135,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1MUSEUM_PROGRESSBAR"
+      "name": "ui.ON_ACT1MUSEUM_PROGRESSBAR",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -19622,6 +19696,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT1MULTI_CONTINUETEAM"
     },
@@ -19642,6 +19717,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT1MULTI_NEWPHOTO"
     },
@@ -19704,7 +19780,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_MULTIV3_MATCHCANCEL"
     },
@@ -19725,7 +19800,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_MULTIV3_TEMPORARYHELP"
     },
@@ -19766,6 +19840,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_MULTIV3_PICK"
     },
@@ -19786,6 +19861,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_MULTIV3_PREPARECOUNTDOWN"
     },
@@ -19848,7 +19924,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_MULTIV3_GETREADY"
     },
@@ -19869,7 +19944,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_MULTIV3_GAMEOVER"
     },
@@ -19931,7 +20005,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_MULTIV3_UNLOCKOPTION"
+      "name": "ui.ON_MULTIV3_UNLOCKOPTION",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -19951,7 +20026,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_MULTIV3_PROJECTIONCLIP"
+      "name": "ui.ON_MULTIV3_PROJECTIONCLIP",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20013,8 +20089,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_MULTIV3_RCVGOODEVALUATION",
-      "customMixerGroup": null
+      "name": "ui.ON_MULTIV3_RCVGOODEVALUATION"
     },
     {
       "sounds": [
@@ -20034,8 +20109,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_MULTIV3_GOODEVALUATION",
-      "customMixerGroup": null
+      "name": "ui.ON_MULTIV3_GOODEVALUATION"
     },
     {
       "sounds": [
@@ -20075,7 +20149,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_MULTIV3_NEWPHOTO"
+      "name": "ui.ON_MULTIV3_NEWPHOTO",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20095,7 +20170,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_MULTIV3_PLAYERJOINROOM"
+      "name": "ui.ON_MULTIV3_PLAYERJOINROOM",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20241,8 +20317,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VHALFIDLE_LOAD",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1VHALFIDLE_LOAD"
     },
     {
       "sounds": [
@@ -20283,7 +20358,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VHALFIDLE_GETRESOURCE"
+      "name": "ui.ON_ACT1VHALFIDLE_GETRESOURCE",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20303,7 +20379,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VHALFIDLE_GETCHAR_POPUP"
+      "name": "ui.ON_ACT1VHALFIDLE_GETCHAR_POPUP",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20386,8 +20463,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VHALFIDLE_DEVELOPMENT_UPGRADE",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1VHALFIDLE_DEVELOPMENT_UPGRADE"
     },
     {
       "sounds": [
@@ -20407,8 +20483,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VHALFIDLE_DEVELOPMENT_PHASE",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT1VHALFIDLE_DEVELOPMENT_PHASE"
     },
     {
       "sounds": [
@@ -20468,7 +20543,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VHALFIDLE_TECHTREE_ON"
+      "name": "ui.ON_ACT1VHALFIDLE_TECHTREE_ON",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20488,7 +20564,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT1VHALFIDLE_INTERFACE_SWITCH"
+      "name": "ui.ON_ACT1VHALFIDLE_INTERFACE_SWITCH",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20550,8 +20627,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ENEMYDUEL_DQSTARTSIGN",
-      "customMixerGroup": null
+      "name": "ui.ON_ENEMYDUEL_DQSTARTSIGN"
     },
     {
       "sounds": [
@@ -20571,8 +20647,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ENEMYDUEL_DQCOUNTDOWN",
-      "customMixerGroup": null
+      "name": "ui.ON_ENEMYDUEL_DQCOUNTDOWN"
     },
     {
       "sounds": [
@@ -20612,7 +20687,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ENEMYDUEL_DQCOIN"
+      "name": "ui.ON_ENEMYDUEL_DQCOIN",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20632,7 +20708,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ENEMYDUEL_DQSTARTBANNER"
+      "name": "ui.ON_ENEMYDUEL_DQSTARTBANNER",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -20694,8 +20771,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ENEMYDUEL_DQEARNCOINH",
-      "customMixerGroup": null
+      "name": "ui.ON_ENEMYDUEL_DQEARNCOINH"
     },
     {
       "sounds": [
@@ -20715,8 +20791,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ENEMYDUEL_DQLOSECOIN",
-      "customMixerGroup": null
+      "name": "ui.ON_ENEMYDUEL_DQLOSECOIN"
     },
     {
       "sounds": [
@@ -20755,6 +20830,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ENEMYDUEL_DQDEFEATSHIELD"
     },
@@ -20775,6 +20851,7 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ENEMYDUEL_DQDEFEAT"
     },
@@ -20984,7 +21061,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT35SIDE_PURCHASE"
     },
@@ -21005,7 +21081,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT35SIDE_SPMISSION"
     },
@@ -21067,7 +21142,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT35SIDE_REFRESH"
+      "name": "ui.ON_ACT35SIDE_REFRESH",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -21087,7 +21163,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT35SIDE_LEVELCLEAR"
+      "name": "ui.ON_ACT35SIDE_LEVELCLEAR",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -21527,8 +21604,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT36SIDE_SKETCHBOOK",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT36SIDE_SKETCHBOOK"
     },
     {
       "sounds": [
@@ -21548,8 +21624,7 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT36SIDE_SKETCHBOOKDONE",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT36SIDE_SKETCHBOOKDONE"
     },
     {
       "sounds": [
@@ -21609,7 +21684,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_FIREWORK_SWITCHMAP"
+      "name": "ui.ON_FIREWORK_SWITCHMAP",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -21629,7 +21705,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_FIREWORK_SWITCHOPTION"
+      "name": "ui.ON_FIREWORK_SWITCHOPTION",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -21732,9 +21809,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_ACT38SIDE_CORRECT",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT38SIDE_CORRECT"
     },
     {
       "sounds": [
@@ -21753,9 +21830,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_ACT40SIDE_SPRINGFESTIVALLOAD",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT40SIDE_SPRINGFESTIVALLOAD"
     },
     {
       "sounds": [
@@ -21942,7 +22019,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT44SIDE_ATTRIBUTE_CHANGE"
     },
@@ -21963,7 +22039,6 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
       "name": "ui.ON_ACT44SIDE_WARNING"
     },
@@ -22045,7 +22120,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT44SIDE_ATTRIBUTERED_VIEW"
+      "name": "ui.ON_ACT44SIDE_ATTRIBUTERED_VIEW",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -22065,7 +22141,8 @@
       "maxSoundAllowed": 0,
       "popOldest": false,
       "loop": false,
-      "name": "ui.ON_ACT44SIDE_ATTRIBUTEBOTH_VIEW"
+      "name": "ui.ON_ACT44SIDE_ATTRIBUTEBOTH_VIEW",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -22105,9 +22182,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_ACT44SIDE_MAKEMONEY_SMALL",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT44SIDE_MAKEMONEY_SMALL"
     },
     {
       "sounds": [
@@ -22126,9 +22203,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_ACT44SIDE_MAKEMONEY_BIG",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT44SIDE_MAKEMONEY_BIG"
     },
     {
       "sounds": [
@@ -23113,9 +23190,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
-      "name": "battle.ON_ACT1FOOTBALL_LOSESCORE"
+      "name": "battle.ON_ACT1FOOTBALL_LOSESCORE",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -23155,9 +23232,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "battle.ON_ACT1FOOTBALL_PENALTYKICK_OTHER",
-      "customMixerGroup": null
+      "name": "battle.ON_ACT1FOOTBALL_PENALTYKICK_OTHER"
     },
     {
       "sounds": [
@@ -23344,9 +23421,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_ACT53SIDE_ROPENTREASURE"
+      "name": "ui.ON_ACT53SIDE_ROPENTREASURE",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -23386,9 +23463,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_ACT53SIDE_RTARGETREFRESH",
-      "customMixerGroup": null
+      "name": "ui.ON_ACT53SIDE_RTARGETREFRESH"
     },
     {
       "sounds": [
@@ -26458,9 +26535,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.skchr_moeshd_2"
+      "name": "battle.ON_ABILITY_START.skchr_moeshd_2",
+      "customMixerGroup": "Battle_UI_Boost"
     },
     {
       "sounds": [
@@ -26500,9 +26577,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_moeshd_1",
-      "customMixerGroup": "Battle_UI_Boost"
+      "name": "battle.ON_SKILL_START.skchr_moeshd_1"
     },
     {
       "sounds": [
@@ -26521,9 +26598,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_158_milu.attack"
+      "name": "battle.ON_ABILITY_START.char_158_milu.attack",
+      "customMixerGroup": "Battle_P_NAtk"
     },
     {
       "sounds": [
@@ -26563,9 +26640,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_milu_2",
-      "customMixerGroup": "Battle_UI_Boost"
+      "name": "battle.ON_SKILL_START.skchr_milu_2"
     },
     {
       "sounds": [
@@ -27541,9 +27618,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.char_172_svrash.attack.1"
+      "name": "battle.ON_ABILITY_HIT.char_172_svrash.attack.1",
+      "customMixerGroup": "Battle_P_NImp"
     },
     {
       "sounds": [
@@ -27583,9 +27660,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.char_202_demkni.attack",
-      "customMixerGroup": "Battle_P_NImp"
+      "name": "battle.ON_ABILITY_HIT.char_202_demkni.attack"
     },
     {
       "sounds": [
@@ -27646,9 +27723,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.skchr_cgbird_3"
+      "name": "battle.ON_ABILITY_START.skchr_cgbird_3",
+      "customMixerGroup": "Battle_UI_Boost"
     },
     {
       "sounds": [
@@ -27688,9 +27765,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.skchr_cgbird_2",
-      "customMixerGroup": "Battle_P_NImp"
+      "name": "battle.ON_ABILITY_HIT.skchr_cgbird_2"
     },
     {
       "sounds": [
@@ -27793,9 +27870,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.skchr_panda_1"
+      "name": "battle.ON_ABILITY_START.skchr_panda_1",
+      "customMixerGroup": "Battle_P_NAtk"
     },
     {
       "sounds": [
@@ -27814,9 +27891,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.skchr_mantic_2"
+      "name": "battle.ON_ABILITY_START.skchr_mantic_2",
+      "customMixerGroup": "Battle_UI_Boost"
     },
     {
       "sounds": [
@@ -28129,9 +28206,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_171_bldsk.attack",
-      "customMixerGroup": "Battle_P_NAtk"
+      "name": "battle.ON_ABILITY_START.char_171_bldsk.attack"
     },
     {
       "sounds": [
@@ -28150,9 +28227,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.skchr_bldsk_2",
-      "customMixerGroup": "Battle_UI_Boost"
+      "name": "battle.ON_ABILITY_START.skchr_bldsk_2"
     },
     {
       "sounds": [
@@ -28171,9 +28248,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_ON.char_219_meteo.attack"
+      "name": "battle.ON_ABILITY_ON.char_219_meteo.attack",
+      "customMixerGroup": "Battle_P_NAtk"
     },
     {
       "sounds": [
@@ -28192,9 +28269,9 @@
       ],
       "maxSoundAllowed": 1,
       "popOldest": false,
-      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_REACH.projectile_meteo"
+      "name": "battle.ON_PROJECTILE_REACH.projectile_meteo",
+      "customMixerGroup": "Battle_P_NImp"
     },
     {
       "sounds": [
@@ -28507,9 +28584,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_REACH.projectile_whitew_s2",
-      "customMixerGroup": "Battle_P_NImp"
+      "name": "battle.ON_PROJECTILE_REACH.projectile_whitew_s2"
     },
     {
       "sounds": [
@@ -28528,9 +28605,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_whitew_1",
-      "customMixerGroup": "Battle_UI_Boost"
+      "name": "battle.ON_SKILL_START.skchr_whitew_1"
     },
     {
       "sounds": [
@@ -28780,9 +28857,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_yak_2"
+      "name": "battle.ON_SKILL_START.skchr_yak_2",
+      "customMixerGroup": "Battle_UI_Boost"
     },
     {
       "sounds": [
@@ -28822,9 +28899,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.char_193_frostl.combat",
-      "customMixerGroup": "Battle_P_NImp"
+      "name": "battle.ON_ABILITY_HIT.char_193_frostl.combat"
     },
     {
       "sounds": [
@@ -30508,9 +30585,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_HIT.projectile_dmage"
+      "name": "battle.ON_PROJECTILE_HIT.projectile_dmage",
+      "customMixerGroup": "Battle_P_NImp"
     },
     {
       "sounds": [
@@ -30529,9 +30606,9 @@
       ],
       "maxSoundAllowed": 3,
       "popOldest": true,
-      "customMixerGroup": "Battle_E_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.enemy_1025_reveng.combat"
+      "name": "battle.ON_ABILITY_HIT.enemy_1025_reveng.combat",
+      "customMixerGroup": "Battle_E_NImp"
     },
     {
       "sounds": [
@@ -30928,9 +31005,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_NUMBER_DECREASE",
-      "customMixerGroup": null
+      "name": "ui.ON_NUMBER_DECREASE"
     },
     {
       "sounds": [
@@ -30991,9 +31068,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_BATTLE_START_BTN_CLICK",
-      "customMixerGroup": null
+      "name": "ui.ON_BATTLE_START_BTN_CLICK"
     },
     {
       "sounds": [
@@ -31033,9 +31110,9 @@
       ],
       "maxSoundAllowed": 3,
       "popOldest": true,
-      "customMixerGroup": null,
       "loop": false,
-      "name": "ui.ON_CONFIRM_BTN_CLICK"
+      "name": "ui.ON_CONFIRM_BTN_CLICK",
+      "customMixerGroup": null
     },
     {
       "sounds": [
@@ -31054,9 +31131,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_SImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_REACH.projectile_shotst_s2"
+      "name": "battle.ON_PROJECTILE_REACH.projectile_shotst_s2",
+      "customMixerGroup": "Battle_P_SImp"
     },
     {
       "sounds": [
@@ -31117,9 +31194,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "battle.ON_UNIT_DEAD.trap_002_emp",
-      "customMixerGroup": null
+      "name": "battle.ON_UNIT_DEAD.trap_002_emp"
     },
     {
       "sounds": [
@@ -31138,9 +31215,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": null,
       "loop": false,
-      "name": "battle.ON_UNIT_BORN.trap_001_crate",
-      "customMixerGroup": null
+      "name": "battle.ON_UNIT_BORN.trap_001_crate"
     },
     {
       "sounds": [
@@ -42520,9 +42597,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.enemy_1068_snmage_2.attack"
+      "name": "battle.ON_ABILITY_HIT.enemy_1068_snmage_2.attack",
+      "customMixerGroup": "Battle_P_NImp"
     },
     {
       "sounds": [
@@ -42604,9 +42681,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.skchr_huang_1",
-      "customMixerGroup": "Battle_P_NImp"
+      "name": "battle.ON_ABILITY_HIT.skchr_huang_1"
     },
     {
       "sounds": [
@@ -43066,9 +43143,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_cerber_3"
+      "name": "battle.ON_SKILL_START.skchr_cerber_3",
+      "customMixerGroup": "Battle_UI_Boost"
     },
     {
       "sounds": [
@@ -43108,9 +43185,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_SAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_2013_cerber.attack.2",
-      "customMixerGroup": "Battle_P_SAtk"
+      "name": "battle.ON_ABILITY_START.char_2013_cerber.attack.2"
     },
     {
       "sounds": [
@@ -43486,9 +43563,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
-      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_finlpp_2"
+      "name": "battle.ON_SKILL_START.skchr_finlpp_2",
+      "customMixerGroup": "Battle_UI_Boost"
     },
     {
       "sounds": [
@@ -43528,9 +43605,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_ON.char_379_sesa.attack",
-      "customMixerGroup": "Battle_P_NAtk"
+      "name": "battle.ON_ABILITY_ON.char_379_sesa.attack"
     },
     {
       "sounds": [
@@ -44254,9 +44331,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_SAtk",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_REACH.projectile_chr_cqbw_s3"
+      "name": "battle.ON_PROJECTILE_REACH.projectile_chr_cqbw_s3",
+      "customMixerGroup": "Battle_P_SAtk"
     },
     {
       "sounds": [
@@ -44296,9 +44373,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_ON.char_401_elysm.attack",
-      "customMixerGroup": "Battle_P_NAtk"
+      "name": "battle.ON_ABILITY_ON.char_401_elysm.attack"
     },
     {
       "sounds": [
@@ -51949,9 +52026,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_SImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_HIT.projectile_chr_spikes_s2"
+      "name": "battle.ON_PROJECTILE_HIT.projectile_chr_spikes_s2",
+      "customMixerGroup": "Battle_P_SImp"
     },
     {
       "sounds": [
@@ -51991,9 +52068,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_SImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.char_271_spikes.combat.2",
-      "customMixerGroup": "Battle_P_SImp"
+      "name": "battle.ON_ABILITY_HIT.char_271_spikes.combat.2"
     },
     {
       "sounds": [
@@ -52180,9 +52257,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_381_bubble.attack"
+      "name": "battle.ON_ABILITY_START.char_381_bubble.attack",
+      "customMixerGroup": "Battle_P_NAtk"
     },
     {
       "sounds": [
@@ -52222,9 +52299,9 @@
       ],
       "maxSoundAllowed": 0,
       "popOldest": false,
+      "customMixerGroup": "Battle_UI_Boost",
       "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_bubble_2",
-      "customMixerGroup": "Battle_UI_Boost"
+      "name": "battle.ON_SKILL_START.skchr_bubble_2"
     },
     {
       "sounds": [
@@ -53251,9 +53328,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_Skill_Important",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_dekght"
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_dekght",
+      "customMixerGroup": "Battle_Skill_Important"
     },
     {
       "sounds": [
@@ -53293,9 +53370,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_Skill_Important",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.enemy_1513_dekght.ChargeAttack",
-      "customMixerGroup": "Battle_Skill_Important"
+      "name": "battle.ON_ABILITY_START.enemy_1513_dekght.ChargeAttack"
     },
     {
       "sounds": [
@@ -55300,9 +55377,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_BE_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_ON.enemy_3002_ftrtal.attack"
+      "name": "battle.ON_ABILITY_ON.enemy_3002_ftrtal.attack",
+      "customMixerGroup": "Battle_BE_NAtk"
     },
     {
       "sounds": [
@@ -55321,9 +55398,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_BE_NImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_ftrtal"
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_ftrtal",
+      "customMixerGroup": "Battle_BE_NImp"
     },
     {
       "sounds": [
@@ -55426,9 +55503,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_Skill_Important",
       "loop": false,
-      "name": "battle.ON_ABILITY_ON.DanceFire",
-      "customMixerGroup": "Battle_Skill_Important"
+      "name": "battle.ON_ABILITY_ON.DanceFire"
     },
     {
       "sounds": [
@@ -55447,9 +55524,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_Skill_Important",
       "loop": false,
-      "name": "battle.ON_ABILITY_ON.DanceFire[Half]",
-      "customMixerGroup": "Battle_Skill_Important"
+      "name": "battle.ON_ABILITY_ON.DanceFire[Half]"
     },
     {
       "sounds": [
@@ -62755,9 +62832,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_SImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.char_475_akafyu.attack.2"
+      "name": "battle.ON_ABILITY_HIT.char_475_akafyu.attack.2",
+      "customMixerGroup": "Battle_P_SImp"
     },
     {
       "sounds": [
@@ -62776,9 +62853,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_363_toddi.attack"
+      "name": "battle.ON_ABILITY_START.char_363_toddi.attack",
+      "customMixerGroup": "Battle_P_NAtk"
     },
     {
       "sounds": [
@@ -62839,9 +62916,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_SAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_363_toddi.attack.1",
-      "customMixerGroup": "Battle_P_SAtk"
+      "name": "battle.ON_ABILITY_START.char_363_toddi.attack.1"
     },
     {
       "sounds": [
@@ -62860,9 +62937,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_SImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.char_363_toddi.attack.1",
-      "customMixerGroup": "Battle_P_SImp"
+      "name": "battle.ON_ABILITY_HIT.char_363_toddi.attack.1"
     },
     {
       "sounds": [
@@ -65956,9 +66033,9 @@
       ],
       "maxSoundAllowed": 1,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_SAtk",
       "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_zebra_2"
+      "name": "battle.ON_SKILL_START.skchr_zebra_2",
+      "customMixerGroup": "Battle_P_SAtk"
     },
     {
       "sounds": [
@@ -66010,9 +66087,9 @@
       ],
       "maxSoundAllowed": 1,
       "popOldest": true,
+      "customMixerGroup": "Independent",
       "loop": false,
-      "name": "battle.ON_UNIT_BORN.char_1012_skadi2",
-      "customMixerGroup": "Independent"
+      "name": "battle.ON_UNIT_BORN.char_1012_skadi2"
     },
     {
       "sounds": [
@@ -66981,6 +67058,11 @@
       "name": "battle.ON_PROJECTILE_HIT.projectile_chr_indigo"
     },
     {
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "customMixerGroup": "Battle_UI_Boost",
+      "loop": false,
+      "name": "battle.ON_SKILL_START.skchr_indigo_1",
       "sounds": [
         {
           "asset": "Audio/Sound_Beta_2/Battle/b_char/b_char_atkboost",
@@ -66994,12 +67076,7 @@
           "maxVolume": 1.0,
           "ignoreTimeScale": false
         }
-      ],
-      "maxSoundAllowed": 0,
-      "popOldest": false,
-      "customMixerGroup": "Battle_UI_Boost",
-      "loop": false,
-      "name": "battle.ON_SKILL_START.skchr_indigo_1"
+      ]
     },
     {
       "sounds": [
@@ -67023,11 +67100,6 @@
       "name": "battle.ON_ABILITY_ON.char_469_indigo.attack.3"
     },
     {
-      "maxSoundAllowed": 2,
-      "popOldest": true,
-      "customMixerGroup": "Battle_P_SAtk",
-      "loop": false,
-      "name": "battle.ON_ABILITY_ON.char_469_indigo.attack.4",
       "sounds": [
         {
           "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_purplemag_n",
@@ -67041,7 +67113,12 @@
           "maxVolume": 1.0,
           "ignoreTimeScale": false
         }
-      ]
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "customMixerGroup": "Battle_P_SAtk",
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.char_469_indigo.attack.4"
     },
     {
       "sounds": [
@@ -80766,9 +80843,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_HIT.projectile_chr_ling_soul2"
+      "name": "battle.ON_PROJECTILE_HIT.projectile_chr_ling_soul2",
+      "customMixerGroup": "Battle_P_NImp"
     },
     {
       "sounds": [
@@ -80820,9 +80897,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_ON.token_10020_ling_soul3.attack",
-      "customMixerGroup": "Battle_P_NImp"
+      "name": "battle.ON_ABILITY_ON.token_10020_ling_soul3.attack"
     },
     {
       "sounds": [
@@ -98208,9 +98285,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_BE_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.HeroBomb[first_state].2"
+      "name": "battle.ON_ABILITY_HIT.HeroBomb[first_state].2",
+      "customMixerGroup": "Battle_BE_NAtk"
     },
     {
       "sounds": [
@@ -98229,9 +98306,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_BE_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.HeroBomb[first_state].3"
+      "name": "battle.ON_ABILITY_START.HeroBomb[first_state].3",
+      "customMixerGroup": "Battle_BE_NAtk"
     },
     {
       "sounds": [
@@ -98250,9 +98327,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_BE_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.HeroBomb[first_state].4",
-      "customMixerGroup": "Battle_BE_NAtk"
+      "name": "battle.ON_ABILITY_HIT.HeroBomb[first_state].4"
     },
     {
       "sounds": [
@@ -98283,9 +98360,9 @@
       ],
       "maxSoundAllowed": 4,
       "popOldest": true,
+      "customMixerGroup": "Battle_BE_NImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_stmkgt_s",
-      "customMixerGroup": "Battle_BE_NImp"
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_stmkgt_s"
     },
     {
       "sounds": [
@@ -111894,9 +111971,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_BE_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.enemy_1542_wdslm_2.T.reborn"
+      "name": "battle.ON_ABILITY_START.enemy_1542_wdslm_2.T.reborn",
+      "customMixerGroup": "Battle_BE_NAtk"
     },
     {
       "sounds": [
@@ -111936,9 +112013,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_E_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_ATTACK_FINISH.enemy_1542_wdslm.T.reborn",
-      "customMixerGroup": "Battle_E_NAtk"
+      "name": "battle.ON_ABILITY_ATTACK_FINISH.enemy_1542_wdslm.T.reborn"
     },
     {
       "sounds": [
@@ -142377,9 +142454,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.char_4121_zuole.attack.0"
+      "name": "battle.ON_ABILITY_HIT.char_4121_zuole.attack.0",
+      "customMixerGroup": "Battle_P_NImp"
     },
     {
       "sounds": [
@@ -142419,9 +142496,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_SImp",
       "loop": false,
-      "name": "battle.ON_ABILITY_HIT.skchr_zuole_1.3",
-      "customMixerGroup": "Battle_P_SImp"
+      "name": "battle.ON_ABILITY_HIT.skchr_zuole_1.3"
     },
     {
       "sounds": [
@@ -150891,9 +150968,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_E_NImp",
       "loop": false,
-      "name": "battle.ON_SPINE_EVENT_TRIGGER.enemy_1415_mmkabi.kabi_down"
+      "name": "battle.ON_SPINE_EVENT_TRIGGER.enemy_1415_mmkabi.kabi_down",
+      "customMixerGroup": "Battle_E_NImp"
     },
     {
       "sounds": [
@@ -150912,9 +150989,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_E_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.enemy_1415_mmkabi_2.combat.0"
+      "name": "battle.ON_ABILITY_START.enemy_1415_mmkabi_2.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
     },
     {
       "sounds": [
@@ -151164,9 +151241,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_E_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.enemy_1417_mmdudu.RockYou",
-      "customMixerGroup": "Battle_E_NAtk"
+      "name": "battle.ON_ABILITY_START.enemy_1417_mmdudu.RockYou"
     },
     {
       "sounds": [
@@ -151185,9 +151262,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_E_NImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_mmdudu_fire_line",
-      "customMixerGroup": "Battle_E_NImp"
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_mmdudu_fire_line"
     },
     {
       "sounds": [
@@ -184650,9 +184727,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_613_acmedc.attack.1"
+      "name": "battle.ON_ABILITY_START.char_613_acmedc.attack.1",
+      "customMixerGroup": "Battle_P_NAtk"
     },
     {
       "sounds": [
@@ -184692,9 +184769,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_613_acmedc.attack.2",
-      "customMixerGroup": "Battle_P_NAtk"
+      "name": "battle.ON_ABILITY_START.char_613_acmedc.attack.2"
     },
     {
       "sounds": [
@@ -184734,9 +184811,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_P_NAtk",
       "loop": false,
-      "name": "battle.ON_ABILITY_START.char_613_acmedc.attack.3"
+      "name": "battle.ON_ABILITY_START.char_613_acmedc.attack.3",
+      "customMixerGroup": "Battle_P_NAtk"
     },
     {
       "sounds": [
@@ -184776,9 +184853,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
+      "customMixerGroup": "Battle_P_NImp",
       "loop": false,
-      "name": "battle.ON_PROJECTILE_HIT.projectile_chr_csuppo",
-      "customMixerGroup": "Battle_P_NImp"
+      "name": "battle.ON_PROJECTILE_HIT.projectile_chr_csuppo"
     },
     {
       "sounds": [
@@ -276285,9 +276362,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_E_NImp",
       "loop": false,
-      "name": "battle.ON_UNIT_DEAD.enemy_19002_akspsp"
+      "name": "battle.ON_UNIT_DEAD.enemy_19002_akspsp",
+      "customMixerGroup": "Battle_E_NImp"
     },
     {
       "sounds": [
@@ -276306,9 +276383,9 @@
       ],
       "maxSoundAllowed": 2,
       "popOldest": true,
-      "customMixerGroup": "Battle_UI_Important",
       "loop": false,
-      "name": "battle.ON_UNIT_BORN.trap_1603_akbudyt"
+      "name": "battle.ON_UNIT_BORN.trap_1603_akbudyt",
+      "customMixerGroup": "Battle_UI_Important"
     },
     {
       "sounds": [
@@ -284317,6 +284394,405 @@
     {
       "sounds": [
         {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_001",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_001",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_002",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_002",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_003",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_003",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_004",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_004",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_005",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_005",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_006",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_006",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_007",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_007",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_008",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_008",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_009",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_009",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_010",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_010",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_011",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_011",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_012",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_012",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_013",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_013",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_014",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_014",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_017",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_017",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_018",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_018",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_019",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_019",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_020",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_020",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/AutoChessSkinSE/ac_n_iron/CN_021",
+          "weight": 1.0,
+          "important": false,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 0,
+      "popOldest": false,
+      "loop": false,
+      "name": "battle.ON_AC_SKIN_SE.ac_n_iron.cn_021",
+      "customMixerGroup": "Voice"
+    },
+    {
+      "sounds": [
+        {
           "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_shncysl",
           "weight": 1.0,
           "important": false,
@@ -289336,6 +289812,888 @@
     {
       "sounds": [
         {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_eqpfrt",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9024_acsgnt.attack.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bales_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9024_acsgnt.attack.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_stonerush",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acsgnt",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_stchnwtn",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9024_acsgnt.Switch2Snowy",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_snwtnpch",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9024_acsgnt.attack.1",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_berxplvbrl",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9024_acsgnt.attack.1",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_snwtntrct",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9024_acsgnt.Attract",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_snwtnpch",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9024_acsgnt.PowerAttack",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_berxplvbrl",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9024_acsgnt.PowerAttack",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_snwtnpch",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9024_acsgnt.combat.1",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_berxplvbrl",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9024_acsgnt.combat.1",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_stchnwgt",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9024_acsgnt.Switch2Giant",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_nsdscrg",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9025_aclts.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_mirror",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9025_aclts.combat.0",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_nsdscrg",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9025_aclts.attack.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_mirror",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9025_aclts.attack.0",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_oremagic",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9026_acltm.attack.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bgntsldrfr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9026_acltm.attack.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_bgntsldr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acltm",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_oremagic",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9026_acltm.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bgntsldrfr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9026_acltm.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bgntsldrh",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9026_acltm.Sk1",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bgntsldrhfr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9026_acltm.Sk1",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_bgntsldrh",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acltm_sk",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_beatrot",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9030_acpara.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_blade_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9030_acpara.combat.0",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_whip",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9031_acrefd.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_general_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9031_acrefd.combat.0",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_flsdrbshfr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_BORN.projectile_enemy_acrefd",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_dthrtlbf",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acrefd",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_robotic",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9039_acrefm.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_rod_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9039_acrefm.combat.0",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_slwdnbf",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_BUFF_SHOW_EFFECT.enemy_9039_acrefm.refracting",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_general_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9040_accrit.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_gntflw",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9040_accrit.combat.0",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_coral",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9040_accrit.Critical",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_gntflwdvr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9040_accrit.Critical",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_vase",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9034_acblk.attack.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_mschfdl",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9034_acblk.attack.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_airshipvibe",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acblk",
+      "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_vase",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9034_acblk.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_mschfdl",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9034_acblk.combat.0",
+      "customMixerGroup": "Battle_E_NAtk"
+    },
+    {
+      "sounds": [
+        {
           "asset": "Audio/Sound_Beta_2/Battle/b_char/b_char_xtlfgbrn",
           "weight": 1.0,
           "important": true,
@@ -289672,6 +291030,909 @@
     {
       "sounds": [
         {
+          "asset": "Audio/Sound_Beta_2/Battle/b_enemy/b_enemy_dead_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_DEAD.enemy_9029_acfnc",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Battle/b_enemy/b_enemy_dead_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_DEAD.enemy_9029_acfnc_2",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrn_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc.attack.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnfr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9029_acfnc.attack.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_bmchfrn_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acfnc",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrn_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc.attack.1",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnfr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9029_acfnc.attack.1",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrn_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc.SommonSquad",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnftl_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_SPINE_EVENT_TRIGGER.enemy_9029_acfnc.Left",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnftr_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_SPINE_EVENT_TRIGGER.enemy_9029_acfnc.Right",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnfr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9029_acfnc.SommonSquad",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnsmn_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc.T.Armor.2",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrn_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc_2.attack.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnfr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9029_acfnc_2.attack.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_bmchfrn_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acfnc_2",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrn_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc_2.attack.1",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnfr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9029_acfnc_2.attack.1",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrn_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc_2.SommonSquad",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnftl_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_SPINE_EVENT_TRIGGER.enemy_9029_acfnc_2.Left",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnftr_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_SPINE_EVENT_TRIGGER.enemy_9029_acfnc_2.Right",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnfr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9029_acfnc_2.SommonSquad",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrn_h_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc_2.LaunchArmor",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnsmn_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9029_acfnc_2.SkSummonArmor",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnmld_u",
+          "weight": 1.0,
+          "important": true,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9027_acfnca.Bound",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnmbr_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_BORN.enemy_9027_acfnca",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Battle/b_enemy/b_enemy_dead_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_DEAD.enemy_9027_acfnca",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bmchfrnm_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9027_acfnca.FalldownImpl",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_bmchfrnm_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9027_acfnca.FalldownImpl",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_rmsldrbr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_BORN.enemy_9028_acfncb",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_basblht",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9028_acfncb.combat.0",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9035_acspider.attack.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdrfr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9035_acspider.attack.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_bvspdr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acspider",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdr_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9035_acspider.Net",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdrfr_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9035_acspider.Net",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_bvspdr_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_acspider_web",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_bvspdrwb_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_BORN.enemy_9036_acweb",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Battle/b_enemy/b_enemy_dead_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_DEAD.enemy_9036_acweb",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9035_acspider_2.attack.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdrfr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9035_acspider_2.attack.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdr_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9035_acspider_2.Net",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdrfr_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9035_acspider_2.Net",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdr_h_u",
+          "weight": 1.0,
+          "important": true,
+          "is2D": true,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9035_acspider_2.AcidRain",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
           "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_bvspdrspt_h_u",
           "weight": 1.0,
           "important": true,
@@ -289688,6 +291949,69 @@
       "popOldest": false,
       "loop": false,
       "name": "battle.ON_CUSTOM_TRIGGER.acid_rain",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrl_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9037_aceel.combat.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_elctrl_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9037_aceel.combat.0",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrlshd_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9037_aceel.ShieldGen",
       "customMixerGroup": "Battle_BE_NAtk"
     },
     {
@@ -289714,6 +292038,90 @@
     {
       "sounds": [
         {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrlpwr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9037_aceel.PowerAtk",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_elctrlpwr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.enemy_9037_aceel.PowerAtk",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrl_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9037_aceel.Discharge",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_elctrl_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9037_aceel.Discharge",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
           "asset": "Audio/Sound_Beta_2/Ambience/a_bat/a_bat_lthndrstm",
           "weight": 1.0,
           "important": false,
@@ -289735,6 +292143,69 @@
     {
       "sounds": [
         {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrl_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9037_aceel_2.combat.0",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_elctrl_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_aceel",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrlshd_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9037_aceel_2.ShieldGen",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
           "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrl_u",
           "weight": 1.0,
           "important": false,
@@ -289752,6 +292223,111 @@
       "loop": false,
       "name": "battle.ON_BUFF_START.Aceel_2_Shield",
       "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrlpwr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9037_aceel_2.PowerAtk",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_elctrlpwr_n_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_aceel_pwratk",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_atk/e_atk_elctrl_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_START.enemy_9037_aceel_2.Discharge",
+      "customMixerGroup": "Battle_BE_NAtk"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Enemy/e_imp/e_imp_elctrl_d_u",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.enemy_9037_aceel_2.Discharge",
+      "customMixerGroup": "Battle_BE_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Ambience/a_bat/a_bat_lghtsrk",
+          "weight": 1.0,
+          "important": true,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_PROJECTILE_REACH.projectile_enemy_aceel_thurder",
+      "customMixerGroup": "Battle_UI_Important"
     },
     {
       "sounds": [
@@ -293595,6 +296171,195 @@
       "loop": false,
       "name": "battle.ON_PROJECTILE_HIT.projectile_enemy_dsjred_attack",
       "customMixerGroup": "Battle_E_NImp"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Battle/b_char/b_char_set",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_BORN.char_618_acrbot",
+      "customMixerGroup": "Battle_UI_Important"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Ambience/a_bat/a_bat_lrgmchb",
+          "weight": 1.0,
+          "important": true,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_UNIT_DEAD.char_618_acrbot",
+      "customMixerGroup": "Battle_UI_Important"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_robotsaw_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.char_618_acrbot.attack.0",
+      "customMixerGroup": "Battle_UI_Important"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Player/p_atk/p_atk_robotsaw_n",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.char_618_acrbot.combat.0",
+      "customMixerGroup": "Battle_UI_Important"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Ambience/a_bat/a_bat_lrgmchsbl",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 1.0,
+          "maxPitch": 1.0,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_SKILL_START.skchr_acrbot_1",
+      "customMixerGroup": "Battle_UI_Important"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Ambience/a_bat/a_bat_lrgmhcnfr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.char_618_acrbot.attack.1",
+      "customMixerGroup": "Battle_UI_Important"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Ambience/a_bat/a_bat_lrgmhcn",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.char_618_acrbot.attack.1",
+      "customMixerGroup": "Battle_UI_Important"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Ambience/a_bat/a_bat_lrgmhcnfr",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_ON.char_618_acrbot.combat.1",
+      "customMixerGroup": "Battle_UI_Important"
+    },
+    {
+      "sounds": [
+        {
+          "asset": "Audio/Sound_Beta_2/Ambience/a_bat/a_bat_lrgmhcn",
+          "weight": 1.0,
+          "important": false,
+          "is2D": false,
+          "delay": 0.0,
+          "minPitch": 0.8,
+          "maxPitch": 1.2,
+          "minVolume": 1.0,
+          "maxVolume": 1.0,
+          "ignoreTimeScale": false
+        }
+      ],
+      "maxSoundAllowed": 2,
+      "popOldest": true,
+      "loop": false,
+      "name": "battle.ON_ABILITY_HIT.char_618_acrbot.combat.1",
+      "customMixerGroup": "Battle_UI_Important"
     },
     {
       "sounds": [
