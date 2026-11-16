@@ -13,7 +13,8 @@
     "displayRestTime": false,
     "maxPlayTime": -1.0,
     "functionDisableMask": "NONE",
-    "configBlackBoard": null
+    "configBlackBoard": null,
+    "reachableCheckIgnoreStartTile": false
   },
   "levelId": null,
   "mapId": null,

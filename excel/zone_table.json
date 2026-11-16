@@ -4526,6 +4526,60 @@
       "canPreview": false,
       "hasAdditionalPanel": false,
       "diamondRewardCount": 0
+    },
+    "act46sre_zone1": {
+      "zoneID": "act46sre_zone1",
+      "zoneIndex": 0,
+      "type": "ACTIVITY",
+      "zoneNameSecond": "圣巡之旅",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
+    },
+    "act46sre_zone2": {
+      "zoneID": "act46sre_zone2",
+      "zoneIndex": 1,
+      "type": "ACTIVITY",
+      "zoneNameSecond": "变革之路",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
+    },
+    "act46sre_zone3": {
+      "zoneID": "act46sre_zone3",
+      "zoneIndex": 2,
+      "type": "ACTIVITY",
+      "zoneNameSecond": "喀兰之心",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
+    },
+    "permanent_sidestory_35_zone1": {
+      "zoneID": "permanent_sidestory_35_zone1",
+      "zoneIndex": 0,
+      "type": "SIDESTORY",
+      "zoneNameSecond": "圣巡之旅",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
+    },
+    "permanent_sidestory_35_zone2": {
+      "zoneID": "permanent_sidestory_35_zone2",
+      "zoneIndex": 1,
+      "type": "SIDESTORY",
+      "zoneNameSecond": "变革之路",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
+    },
+    "permanent_sidestory_35_zone3": {
+      "zoneID": "permanent_sidestory_35_zone3",
+      "zoneIndex": 2,
+      "type": "SIDESTORY",
+      "zoneNameSecond": "喀兰之心",
+      "canPreview": false,
+      "hasAdditionalPanel": false,
+      "diamondRewardCount": 0
     }
   },
   "weeklyAdditionInfo": {
@@ -4615,6 +4669,18 @@
     }
   },
   "zoneValidInfo": {
+    "act46sre_zone1": {
+      "startTs": 1795291200,
+      "endTs": 1796155199
+    },
+    "act46sre_zone2": {
+      "startTs": 1795291200,
+      "endTs": 1796155199
+    },
+    "act46sre_zone3": {
+      "startTs": 1795291200,
+      "endTs": 1796155199
+    },
     "act55side_zone1": {
       "startTs": 1793487600,
       "endTs": 1795291199

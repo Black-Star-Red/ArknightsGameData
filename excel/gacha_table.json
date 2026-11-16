@@ -3907,6 +3907,23 @@
       "gachaPoolDetail": "-"
     },
     {
+      "gachaPoolId": "DOUBLE_79_0_5",
+      "gachaIndex": 280,
+      "openTime": 1795032000,
+      "endTime": 1796241599,
+      "gachaPoolName": "适合多种场合的强力干员",
+      "gachaPoolSummary": "结束于12月3日 03:59",
+      "guarantee5Avail": 1,
+      "guarantee5Count": 10,
+      "LMTGSID": null,
+      "CDPrimColor": null,
+      "CDSecColor": null,
+      "gachaRuleType": "DOUBLE",
+      "limitParam": null,
+      "gachaPoolDetail": "-",
+      "guaranteeName": "标准选调"
+    },
+    {
       "gachaPoolId": "LIMITED_9_0_3",
       "gachaIndex": 10,
       "openTime": 1588316400,
@@ -4058,6 +4075,7 @@
       "LMTGSID": "LMTGS_COIN_2501",
       "CDPrimColor": "E79300",
       "CDSecColor": "B8935D",
+      "freeBackColor": null,
       "gachaRuleType": "LIMITED",
       "limitParam": {
         "hasFreeChar": false,
@@ -4264,11 +4282,13 @@
       "gachaPoolSummary": "结束于8月15日 03:59",
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
+      "gachaRuleType": "LIMITED",
+      "linkageRuleId": null,
+      "linkageParam": null,
       "LMTGSID": "LMTGS_COIN_5301",
       "CDPrimColor": "ce2625",
       "CDSecColor": "ce2625",
       "freeBackColor": "ce2625",
-      "gachaRuleType": "LIMITED",
       "limitParam": {
         "hasFreeChar": true,
         "freeCount": 300,
@@ -4447,6 +4467,7 @@
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "LIMITED",
+      "dynMeta": null,
       "linkageRuleId": null,
       "linkageParam": null,
       "LMTGSID": "LMTGS_COIN_7601",
@@ -4892,16 +4913,16 @@
       "guarantee5Count": 10,
       "gachaRuleType": "ATTAIN",
       "dynMeta": {
-        "main6RarityCharId": null,
-        "sub6RarityCharId": null,
-        "rare5CharList": null,
-        "scrollIndex": null,
         "rarityPickCharDict": null,
         "homeDescConst": null,
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
+        "scrollIndex": null,
         "pickUpPerCharPercent": null,
+        "main6RarityCharId": null,
+        "sub6RarityCharId": null,
+        "rare5CharList": null,
         "attainRare6Num": 1,
         "attainRare6CharList": [
           "char_322_lmlee",
@@ -4951,20 +4972,20 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 8,
-        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_188_helage",
         "sub6RarityCharId": "char_017_huang",
         "rare5CharList": [
           "char_102_texas",
           "char_379_sesa",
           "char_254_vodfox"
-        ]
+        ],
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -5126,20 +5147,20 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_103_angel",
         "sub6RarityCharId": "char_112_siege",
         "rare5CharList": [
           "char_279_excu",
           "char_306_leizi",
           "char_226_hmau"
-        ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        ]
       }
     },
     {
@@ -5153,20 +5174,14 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 8,
-        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_202_demkni",
         "sub6RarityCharId": "char_134_ifrit",
         "rare5CharList": [
           "char_171_bldsk",
           "char_140_whitew",
           "char_145_prove"
-        ]
+        ],
+        "scrollIndex": 8
       }
     },
     {
@@ -5187,7 +5202,13 @@
           "char_219_meteo",
           "char_148_nearl"
         ],
-        "scrollIndex": 8
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -5255,10 +5276,12 @@
       "guarantee5Count": 10,
       "gachaRuleType": "FESCLASSIC",
       "dynMeta": {
+        "attainRare6Num": null,
+        "attainRare6CharList": null,
+        "scrollIndex": 8,
         "main6RarityCharId": null,
         "sub6RarityCharId": null,
         "rare5CharList": null,
-        "scrollIndex": 8,
         "rarityPickCharDict": {
           "TIER_5": [
             "char_128_plosis",
@@ -5322,9 +5345,6 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "attainRare6Num": null,
-        "attainRare6CharList": null,
-        "scrollIndex": 8,
         "main6RarityCharId": "char_225_haak",
         "sub6RarityCharId": "char_179_cgbird",
         "rare5CharList": [
@@ -5332,6 +5352,7 @@
           "char_107_liskam",
           "char_243_waaifu"
         ],
+        "scrollIndex": 8,
         "rarityPickCharDict": null,
         "homeDescConst": null,
         "chooseRuleConst": null,
@@ -5351,20 +5372,22 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
+        "attainRare6Num": null,
+        "attainRare6CharList": null,
         "main6RarityCharId": "char_2013_cerber",
         "sub6RarityCharId": "char_172_svrash",
         "rare5CharList": [
           "char_143_ghost",
           "char_128_plosis",
           "char_158_milu"
-        ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        ]
       }
     },
     {
@@ -5378,22 +5401,22 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 8,
-        "pickUpPerCharPercent": null,
-        "attainRare6Num": null,
-        "attainRare6CharList": null,
         "main6RarityCharId": "char_112_siege",
         "sub6RarityCharId": "char_188_helage",
         "rare5CharList": [
           "char_101_sora",
           "char_326_glacus",
           "char_174_slbell"
-        ]
+        ],
+        "scrollIndex": 8,
+        "attainRare6Num": null,
+        "attainRare6CharList": null,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -5415,14 +5438,14 @@
           "char_279_excu"
         ],
         "scrollIndex": 8,
-        "attainRare6Num": null,
-        "attainRare6CharList": null,
         "rarityPickCharDict": null,
         "homeDescConst": null,
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        "pickUpPerCharPercent": null,
+        "attainRare6Num": null,
+        "attainRare6CharList": null
       }
     },
     {
@@ -5547,9 +5570,7 @@
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null,
-        "attainRare6Num": null,
-        "attainRare6CharList": null
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -5563,6 +5584,13 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_147_shining",
         "sub6RarityCharId": "char_103_angel",
         "rare5CharList": [
@@ -5570,13 +5598,8 @@
           "char_129_bluep",
           "char_164_nightm"
         ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        "attainRare6Num": null,
+        "attainRare6CharList": null
       }
     },
     {
@@ -5590,13 +5613,6 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 8,
-        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_340_shwaz",
         "sub6RarityCharId": "char_250_phatom",
         "rare5CharList": [
@@ -5604,8 +5620,7 @@
           "char_356_broca",
           "char_261_sddrag"
         ],
-        "attainRare6Num": null,
-        "attainRare6CharList": null
+        "scrollIndex": 8
       }
     },
     {
@@ -5626,7 +5641,15 @@
           "char_108_silent",
           "char_306_leizi"
         ],
-        "scrollIndex": 8
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null,
+        "attainRare6Num": null,
+        "attainRare6CharList": null
       }
     },
     {
@@ -5714,10 +5737,6 @@
       "guarantee5Count": 10,
       "gachaRuleType": "FESCLASSIC",
       "dynMeta": {
-        "main6RarityCharId": null,
-        "sub6RarityCharId": null,
-        "rare5CharList": null,
-        "scrollIndex": 8,
         "rarityPickCharDict": {
           "TIER_5": [
             "char_128_plosis",
@@ -5764,10 +5783,14 @@
         "chooseRuleConst": "<color=#00a8ff>【中坚甄选】</color>期间，可在<color=#00a8ff>甄选范围内选择并锁定</color>本期出率提升的<color=#00a8ff>2名6★干员</color>和<color=#00a8ff>3名5★干员</color>。\n选定的过程中，可进一步配置<color=#00a8ff>1名6★干员</color>和<color=#00a8ff>1名5★干员</color>进入<color=#00a8ff>采购中心可供兑换</color>，且上述选定的干员将在<color=#ffd800>【高级凭证区】</color>和<color=#00a8ff>【通用凭证区】</color>供兑换。\n本次中坚甄选卡池期间，概率提升的干员选定后<color=#00a8ff>本周期内不可再度变更</color>。",
         "star6ChooseRuleConst": "本期中坚甄选可从以下6★干员范围内自选<color=#00a8ff>2名干员</color>，使其<color=#00a8ff>合计出现概率占6★出率的50%</color>",
         "star5ChooseRuleConst": "本期中坚甄选可从以下5★干员范围内自选<color=#00a8ff>3名干员</color>，使其<color=#00a8ff>合计出现概率占5★出率的50%</color>",
+        "scrollIndex": 8,
         "pickUpPerCharPercent": {
           "TIER_5": 0.1666625,
           "TIER_6": 0.25
-        }
+        },
+        "main6RarityCharId": null,
+        "sub6RarityCharId": null,
+        "rare5CharList": null
       }
     },
     {
@@ -5781,20 +5804,20 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 8,
-        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_213_mostma",
         "sub6RarityCharId": "char_180_amgoat",
         "rare5CharList": [
           "char_367_swllow",
           "char_140_whitew",
           "char_145_prove"
-        ]
+        ],
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -5990,13 +6013,7 @@
           "char_143_ghost",
           "char_326_glacus"
         ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        "scrollIndex": 8
       }
     },
     {
@@ -6010,14 +6027,20 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_263_skadi",
         "sub6RarityCharId": "char_222_bpipe",
         "rare5CharList": [
           "char_218_cuttle",
           "char_436_whispr",
           "char_129_bluep"
-        ],
-        "scrollIndex": 8
+        ]
       }
     },
     {
@@ -6031,20 +6054,14 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 8,
-        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_010_chen",
         "sub6RarityCharId": "char_017_huang",
         "rare5CharList": [
           "char_173_slchan",
           "char_101_sora",
           "char_115_headbr"
-        ]
+        ],
+        "scrollIndex": 8
       }
     },
     {
@@ -6065,7 +6082,13 @@
           "char_102_texas",
           "char_279_excu"
         ],
-        "scrollIndex": 8
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -6079,10 +6102,12 @@
       "guarantee5Count": 10,
       "gachaRuleType": "FESCLASSIC",
       "dynMeta": {
+        "attainRare6Num": null,
+        "attainRare6CharList": null,
+        "scrollIndex": 8,
         "main6RarityCharId": null,
         "sub6RarityCharId": null,
         "rare5CharList": null,
-        "scrollIndex": 8,
         "rarityPickCharDict": {
           "TIER_5": [
             "char_128_plosis",
@@ -6146,9 +6171,6 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "attainRare6Num": null,
-        "attainRare6CharList": null,
-        "scrollIndex": 8,
         "main6RarityCharId": "char_250_phatom",
         "sub6RarityCharId": "char_400_weedy",
         "rare5CharList": [
@@ -6156,6 +6178,7 @@
           "char_349_chiave",
           "char_166_skfire"
         ],
+        "scrollIndex": 8,
         "rarityPickCharDict": null,
         "homeDescConst": null,
         "chooseRuleConst": null,
@@ -6183,6 +6206,8 @@
           "char_242_otter"
         ],
         "scrollIndex": 8,
+        "attainRare6Num": null,
+        "attainRare6CharList": null,
         "rarityPickCharDict": null,
         "homeDescConst": null,
         "chooseRuleConst": null,
@@ -6202,6 +6227,13 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_291_aglina",
         "sub6RarityCharId": "char_423_blemsh",
         "rare5CharList": [
@@ -6209,15 +6241,8 @@
           "char_294_ayer",
           "char_195_glassb"
         ],
-        "scrollIndex": 8,
         "attainRare6Num": null,
-        "attainRare6CharList": null,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        "attainRare6CharList": null
       }
     },
     {
@@ -6231,13 +6256,6 @@
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 8,
-        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_248_mgllan",
         "sub6RarityCharId": "char_340_shwaz",
         "rare5CharList": [
@@ -6245,6 +6263,7 @@
           "char_373_lionhd",
           "char_243_waaifu"
         ],
+        "scrollIndex": 8,
         "attainRare6Num": null,
         "attainRare6CharList": null
       }
@@ -6268,6 +6287,12 @@
           "char_415_flint"
         ],
         "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null,
         "attainRare6Num": null,
         "attainRare6CharList": null
       }
@@ -6279,6 +6304,7 @@
       "endTime": 1730318399,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于10月31日 03:59",
+      "guaranteeName": null,
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
@@ -6326,9 +6352,7 @@
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null,
-        "attainRare6Num": null,
-        "attainRare6CharList": null
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -6396,7 +6420,9 @@
         "pickUpPerCharPercent": {
           "TIER_5": 0.1666625,
           "TIER_6": 0.25
-        }
+        },
+        "attainRare6Num": null,
+        "attainRare6CharList": null
       }
     },
     {
@@ -6424,9 +6450,7 @@
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null,
-        "attainRare6Num": null,
-        "attainRare6CharList": null
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -6436,11 +6460,17 @@
       "endTime": 1735156799,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于12月26日 03:59",
-      "guaranteeName": null,
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC",
       "dynMeta": {
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_225_haak",
         "sub6RarityCharId": "char_188_helage",
         "rare5CharList": [
@@ -6448,14 +6478,10 @@
           "char_346_aosta",
           "char_174_slbell"
         ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
-      }
+        "attainRare6Num": null,
+        "attainRare6CharList": null
+      },
+      "guaranteeName": null
     },
     {
       "gachaPoolId": "CLASSIC_ATTAIN_57_0_2",
@@ -6464,20 +6490,21 @@
       "endTime": 1736366399,
       "gachaPoolName": "跨年欢庆·中坚",
       "gachaPoolSummary": "结束于1月9日 03:59",
+      "guaranteeName": null,
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_ATTAIN",
       "dynMeta": {
+        "main6RarityCharId": null,
+        "sub6RarityCharId": null,
+        "rare5CharList": null,
+        "scrollIndex": 7,
         "rarityPickCharDict": null,
         "homeDescConst": null,
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
-        "scrollIndex": 7,
         "pickUpPerCharPercent": null,
-        "main6RarityCharId": null,
-        "sub6RarityCharId": null,
-        "rare5CharList": null,
         "attainRare6Num": 1,
         "attainRare6CharList": [
           "char_103_angel",
@@ -6514,8 +6541,7 @@
           "char_362_saga",
           "char_472_pasngr"
         ]
-      },
-      "guaranteeName": null
+      }
     },
     {
       "gachaPoolId": "CLASSIC_57_0_3",
@@ -6704,34 +6730,6 @@
       "endTime": 1743623999,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于4月3日 03:59",
-      "guaranteeName": "中坚选调",
-      "guarantee5Avail": 1,
-      "guarantee5Count": 10,
-      "gachaRuleType": "CLASSIC_DOUBLE",
-      "dynMeta": {
-        "main6RarityCharId": "char_400_weedy",
-        "sub6RarityCharId": "char_103_angel",
-        "rare5CharList": [
-          "char_378_asbest",
-          "char_308_swire",
-          "char_144_red"
-        ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
-      }
-    },
-    {
-      "gachaPoolId": "CLASSIC_DOUBLE_59_0_2",
-      "gachaIndex": 9947,
-      "openTime": 1743624000,
-      "endTime": 1744833599,
-      "gachaPoolName": "适合多种场合的强力干员",
-      "gachaPoolSummary": "结束于4月17日 03:59",
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_DOUBLE",
@@ -6743,15 +6741,43 @@
         "star5ChooseRuleConst": null,
         "scrollIndex": 8,
         "pickUpPerCharPercent": null,
+        "main6RarityCharId": "char_400_weedy",
+        "sub6RarityCharId": "char_103_angel",
+        "rare5CharList": [
+          "char_378_asbest",
+          "char_308_swire",
+          "char_144_red"
+        ]
+      },
+      "guaranteeName": "中坚选调"
+    },
+    {
+      "gachaPoolId": "CLASSIC_DOUBLE_59_0_2",
+      "gachaIndex": 9947,
+      "openTime": 1743624000,
+      "endTime": 1744833599,
+      "gachaPoolName": "适合多种场合的强力干员",
+      "gachaPoolSummary": "结束于4月17日 03:59",
+      "guaranteeName": "中坚选调",
+      "guarantee5Avail": 1,
+      "guarantee5Count": 10,
+      "gachaRuleType": "CLASSIC_DOUBLE",
+      "dynMeta": {
         "main6RarityCharId": "char_134_ifrit",
         "sub6RarityCharId": "char_172_svrash",
         "rare5CharList": [
           "char_102_texas",
           "char_379_sesa",
           "char_343_tknogi"
-        ]
-      },
-      "guaranteeName": "中坚选调"
+        ],
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
+      }
     },
     {
       "gachaPoolId": "CLASSIC_DOUBLE_60_0_1",
@@ -6912,34 +6938,6 @@
       "endTime": 1750881599,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于6月26日 03:59",
-      "guaranteeName": "中坚选调",
-      "guarantee5Avail": 1,
-      "guarantee5Count": 10,
-      "gachaRuleType": "CLASSIC_DOUBLE",
-      "dynMeta": {
-        "main6RarityCharId": "char_423_blemsh",
-        "sub6RarityCharId": "char_263_skadi",
-        "rare5CharList": [
-          "char_164_nightm",
-          "char_101_sora",
-          "char_115_headbr"
-        ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
-      }
-    },
-    {
-      "gachaPoolId": "CLASSIC_DOUBLE_62_0_2",
-      "gachaIndex": 9941,
-      "openTime": 1750881600,
-      "endTime": 1752091199,
-      "gachaPoolName": "适合多种场合的强力干员",
-      "gachaPoolSummary": "结束于7月10日 03:59",
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_DOUBLE",
@@ -6951,15 +6949,37 @@
         "star5ChooseRuleConst": null,
         "scrollIndex": 8,
         "pickUpPerCharPercent": null,
+        "main6RarityCharId": "char_423_blemsh",
+        "sub6RarityCharId": "char_263_skadi",
+        "rare5CharList": [
+          "char_164_nightm",
+          "char_101_sora",
+          "char_115_headbr"
+        ]
+      },
+      "guaranteeName": "中坚选调"
+    },
+    {
+      "gachaPoolId": "CLASSIC_DOUBLE_62_0_2",
+      "gachaIndex": 9941,
+      "openTime": 1750881600,
+      "endTime": 1752091199,
+      "gachaPoolName": "适合多种场合的强力干员",
+      "gachaPoolSummary": "结束于7月10日 03:59",
+      "guaranteeName": "中坚选调",
+      "guarantee5Avail": 1,
+      "guarantee5Count": 10,
+      "gachaRuleType": "CLASSIC_DOUBLE",
+      "dynMeta": {
         "main6RarityCharId": "char_017_huang",
         "sub6RarityCharId": "char_010_chen",
         "rare5CharList": [
           "char_363_toddi",
           "char_173_slchan",
           "char_215_mantic"
-        ]
-      },
-      "guaranteeName": "中坚选调"
+        ],
+        "scrollIndex": 8
+      }
     },
     {
       "gachaPoolId": "CLASSIC_DOUBLE_63_0_1",
@@ -6980,7 +7000,13 @@
           "char_128_plosis",
           "char_166_skfire"
         ],
-        "scrollIndex": 8
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -6990,34 +7016,6 @@
       "endTime": 1754510399,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于8月7日 03:59",
-      "guaranteeName": "中坚选调",
-      "guarantee5Avail": 1,
-      "guarantee5Count": 10,
-      "gachaRuleType": "CLASSIC_DOUBLE",
-      "dynMeta": {
-        "main6RarityCharId": "char_416_zumama",
-        "sub6RarityCharId": "char_202_demkni",
-        "rare5CharList": [
-          "char_261_sddrag",
-          "char_148_nearl",
-          "char_242_otter"
-        ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
-      }
-    },
-    {
-      "gachaPoolId": "CLASSIC_DOUBLE_64_0_1",
-      "gachaIndex": 9938,
-      "openTime": 1754510400,
-      "endTime": 1755719999,
-      "gachaPoolName": "适合多种场合的强力干员",
-      "gachaPoolSummary": "结束于8月21日 03:59",
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_DOUBLE",
@@ -7025,12 +7023,12 @@
         "attainRare6Num": null,
         "attainRare6CharList": null,
         "scrollIndex": 8,
-        "main6RarityCharId": "char_222_bpipe",
-        "sub6RarityCharId": "char_248_mgllan",
+        "main6RarityCharId": "char_416_zumama",
+        "sub6RarityCharId": "char_202_demkni",
         "rare5CharList": [
-          "char_171_bldsk",
-          "char_294_ayer",
-          "char_306_leizi"
+          "char_261_sddrag",
+          "char_148_nearl",
+          "char_242_otter"
         ],
         "rarityPickCharDict": null,
         "homeDescConst": null,
@@ -7040,6 +7038,34 @@
         "pickUpPerCharPercent": null
       },
       "guaranteeName": "中坚选调"
+    },
+    {
+      "gachaPoolId": "CLASSIC_DOUBLE_64_0_1",
+      "gachaIndex": 9938,
+      "openTime": 1754510400,
+      "endTime": 1755719999,
+      "gachaPoolName": "适合多种场合的强力干员",
+      "gachaPoolSummary": "结束于8月21日 03:59",
+      "guaranteeName": "中坚选调",
+      "guarantee5Avail": 1,
+      "guarantee5Count": 10,
+      "gachaRuleType": "CLASSIC_DOUBLE",
+      "dynMeta": {
+        "main6RarityCharId": "char_222_bpipe",
+        "sub6RarityCharId": "char_248_mgllan",
+        "rare5CharList": [
+          "char_171_bldsk",
+          "char_294_ayer",
+          "char_306_leizi"
+        ],
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
+      }
     },
     {
       "gachaPoolId": "FESCLASSIC_64_0_2",
@@ -7057,6 +7083,8 @@
         "sub6RarityCharId": null,
         "rare5CharList": null,
         "scrollIndex": 8,
+        "attainRare6Num": null,
+        "attainRare6CharList": null,
         "rarityPickCharDict": {
           "TIER_5": [
             "char_106_franka",
@@ -7146,36 +7174,6 @@
       "endTime": 1759348799,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于10月2日 03:59",
-      "guaranteeName": "中坚选调",
-      "guarantee5Avail": 1,
-      "guarantee5Count": 10,
-      "gachaRuleType": "CLASSIC_DOUBLE",
-      "dynMeta": {
-        "main6RarityCharId": "char_172_svrash",
-        "sub6RarityCharId": "char_291_aglina",
-        "rare5CharList": [
-          "char_308_swire",
-          "char_145_prove",
-          "char_356_broca"
-        ],
-        "scrollIndex": 8,
-        "attainRare6Num": null,
-        "attainRare6CharList": null,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
-      }
-    },
-    {
-      "gachaPoolId": "CLASSIC_DOUBLE_65_0_2",
-      "gachaIndex": 9934,
-      "openTime": 1759348800,
-      "endTime": 1760558399,
-      "gachaPoolName": "适合多种场合的强力干员",
-      "gachaPoolSummary": "结束于10月16日 03:59",
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_DOUBLE",
@@ -7187,6 +7185,30 @@
         "star5ChooseRuleConst": null,
         "scrollIndex": 8,
         "pickUpPerCharPercent": null,
+        "main6RarityCharId": "char_172_svrash",
+        "sub6RarityCharId": "char_291_aglina",
+        "rare5CharList": [
+          "char_308_swire",
+          "char_145_prove",
+          "char_356_broca"
+        ],
+        "attainRare6Num": null,
+        "attainRare6CharList": null
+      },
+      "guaranteeName": "中坚选调"
+    },
+    {
+      "gachaPoolId": "CLASSIC_DOUBLE_65_0_2",
+      "gachaIndex": 9934,
+      "openTime": 1759348800,
+      "endTime": 1760558399,
+      "gachaPoolName": "适合多种场合的强力干员",
+      "gachaPoolSummary": "结束于10月16日 03:59",
+      "guaranteeName": "中坚选调",
+      "guarantee5Avail": 1,
+      "guarantee5Count": 10,
+      "gachaRuleType": "CLASSIC_DOUBLE",
+      "dynMeta": {
         "main6RarityCharId": "char_003_kalts",
         "sub6RarityCharId": "char_112_siege",
         "rare5CharList": [
@@ -7194,10 +7216,16 @@
           "char_219_meteo",
           "char_140_whitew"
         ],
+        "scrollIndex": 8,
         "attainRare6Num": null,
-        "attainRare6CharList": null
-      },
-      "guaranteeName": "中坚选调"
+        "attainRare6CharList": null,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
+      }
     },
     {
       "gachaPoolId": "CLASSIC_DOUBLE_66_0_1",
@@ -7219,14 +7247,14 @@
           "char_241_panda"
         ],
         "scrollIndex": 8,
-        "attainRare6Num": null,
-        "attainRare6CharList": null,
         "rarityPickCharDict": null,
         "homeDescConst": null,
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        "pickUpPerCharPercent": null,
+        "attainRare6Num": null,
+        "attainRare6CharList": null
       }
     },
     {
@@ -7254,9 +7282,7 @@
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null,
-        "attainRare6Num": null,
-        "attainRare6CharList": null
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -7324,7 +7350,9 @@
         "pickUpPerCharPercent": {
           "TIER_5": 0.1666625,
           "TIER_6": 0.25
-        }
+        },
+        "attainRare6Num": null,
+        "attainRare6CharList": null
       }
     },
     {
@@ -7352,9 +7380,7 @@
         "chooseRuleConst": null,
         "star6ChooseRuleConst": null,
         "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null,
-        "attainRare6Num": null,
-        "attainRare6CharList": null
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -7364,11 +7390,17 @@
       "endTime": 1766606399,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于12月25日 03:59",
-      "guaranteeName": "中坚选调",
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_DOUBLE",
       "dynMeta": {
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_179_cgbird",
         "sub6RarityCharId": "char_293_thorns",
         "rare5CharList": [
@@ -7376,14 +7408,10 @@
           "char_478_kirara",
           "char_346_aosta"
         ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
-      }
+        "attainRare6Num": null,
+        "attainRare6CharList": null
+      },
+      "guaranteeName": "中坚选调"
     },
     {
       "gachaPoolId": "CLASSIC_ATTAIN_68_0_2",
@@ -7392,20 +7420,15 @@
       "endTime": 1767815999,
       "gachaPoolName": "跨年欢庆·中坚",
       "gachaPoolSummary": "结束于1月8日 03:59",
+      "guaranteeName": null,
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_ATTAIN",
       "dynMeta": {
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 7,
-        "pickUpPerCharPercent": null,
         "main6RarityCharId": null,
         "sub6RarityCharId": null,
         "rare5CharList": null,
+        "scrollIndex": 7,
         "attainRare6Num": 1,
         "attainRare6CharList": [
           "char_103_angel",
@@ -7450,8 +7473,7 @@
           "char_420_flamtl",
           "char_206_gnosis"
         ]
-      },
-      "guaranteeName": null
+      }
     },
     {
       "gachaPoolId": "CLASSIC_DOUBLE_68_0_3",
@@ -7472,7 +7494,13 @@
           "char_226_hmau",
           "char_326_glacus"
         ],
-        "scrollIndex": 8
+        "scrollIndex": 8,
+        "rarityPickCharDict": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       }
     },
     {
@@ -7634,34 +7662,6 @@
       "endTime": 1775073599,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于4月2日 03:59",
-      "guaranteeName": "中坚选调",
-      "guarantee5Avail": 1,
-      "guarantee5Count": 10,
-      "gachaRuleType": "CLASSIC_DOUBLE",
-      "dynMeta": {
-        "main6RarityCharId": "char_485_pallas",
-        "sub6RarityCharId": "char_311_mudrok",
-        "rare5CharList": [
-          "char_166_skfire",
-          "char_214_kafka",
-          "char_475_akafyu"
-        ],
-        "scrollIndex": 8,
-        "rarityPickCharDict": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
-      }
-    },
-    {
-      "gachaPoolId": "CLASSIC_DOUBLE_71_0_2",
-      "gachaIndex": 9921,
-      "openTime": 1775073600,
-      "endTime": 1776283199,
-      "gachaPoolName": "适合多种场合的强力干员",
-      "gachaPoolSummary": "结束于4月16日 03:59",
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_DOUBLE",
@@ -7673,34 +7673,34 @@
         "star5ChooseRuleConst": null,
         "scrollIndex": 8,
         "pickUpPerCharPercent": null,
+        "main6RarityCharId": "char_485_pallas",
+        "sub6RarityCharId": "char_311_mudrok",
+        "rare5CharList": [
+          "char_166_skfire",
+          "char_214_kafka",
+          "char_475_akafyu"
+        ]
+      },
+      "guaranteeName": "中坚选调"
+    },
+    {
+      "gachaPoolId": "CLASSIC_DOUBLE_71_0_2",
+      "gachaIndex": 9921,
+      "openTime": 1775073600,
+      "endTime": 1776283199,
+      "gachaPoolName": "适合多种场合的强力干员",
+      "gachaPoolSummary": "结束于4月16日 03:59",
+      "guaranteeName": "中坚选调",
+      "guarantee5Avail": 1,
+      "guarantee5Count": 10,
+      "gachaRuleType": "CLASSIC_DOUBLE",
+      "dynMeta": {
         "main6RarityCharId": "char_263_skadi",
         "sub6RarityCharId": "char_2013_cerber",
         "rare5CharList": [
           "char_195_glassb",
           "char_349_chiave",
           "char_158_milu"
-        ]
-      },
-      "guaranteeName": "中坚选调"
-    },
-    {
-      "gachaPoolId": "CLASSIC_DOUBLE_72_0_1",
-      "gachaIndex": 9920,
-      "openTime": 1776283200,
-      "endTime": 1777492799,
-      "gachaPoolName": "适合多种场合的强力干员",
-      "gachaPoolSummary": "结束于4月30日 03:59",
-      "guaranteeName": "中坚选调",
-      "guarantee5Avail": 1,
-      "guarantee5Count": 10,
-      "gachaRuleType": "CLASSIC_DOUBLE",
-      "dynMeta": {
-        "main6RarityCharId": "char_202_demkni",
-        "sub6RarityCharId": "char_400_weedy",
-        "rare5CharList": [
-          "char_294_ayer",
-          "char_431_ashlok",
-          "char_421_crow"
         ],
         "scrollIndex": 8,
         "rarityPickCharDict": null,
@@ -7710,6 +7710,39 @@
         "star5ChooseRuleConst": null,
         "pickUpPerCharPercent": null
       }
+    },
+    {
+      "gachaPoolId": "CLASSIC_DOUBLE_72_0_1",
+      "gachaIndex": 9920,
+      "openTime": 1776283200,
+      "endTime": 1777492799,
+      "gachaPoolName": "适合多种场合的强力干员",
+      "gachaPoolSummary": "结束于4月30日 03:59",
+      "guarantee5Avail": 1,
+      "guarantee5Count": 10,
+      "gachaRuleType": "CLASSIC_DOUBLE",
+      "dynMeta": {
+        "rarityPickCharDict": null,
+        "star6ChooseRule": null,
+        "star5ChooseRule": null,
+        "detailTitle": null,
+        "detailInfo": null,
+        "homeIntroDesc": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
+        "main6RarityCharId": "char_202_demkni",
+        "sub6RarityCharId": "char_400_weedy",
+        "rare5CharList": [
+          "char_294_ayer",
+          "char_431_ashlok",
+          "char_421_crow"
+        ]
+      },
+      "guaranteeName": "中坚选调"
     },
     {
       "gachaPoolId": "CLASSIC_DOUBLE_72_0_2",
@@ -7728,19 +7761,19 @@
         "detailTitle": null,
         "detailInfo": null,
         "homeIntroDesc": null,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "scrollIndex": 8,
-        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_010_chen",
         "sub6RarityCharId": "char_147_shining",
         "rare5CharList": [
           "char_243_waaifu",
           "char_102_texas",
           "char_378_asbest"
-        ]
+        ],
+        "scrollIndex": 8,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       },
       "guaranteeName": "中坚选调"
     },
@@ -7907,12 +7940,7 @@
           "char_164_nightm",
           "char_363_toddi"
         ],
-        "scrollIndex": 8,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        "scrollIndex": 8
       },
       "guaranteeName": "中坚选调"
     },
@@ -7940,7 +7968,12 @@
           "char_215_mantic",
           "char_279_excu"
         ],
-        "scrollIndex": 8
+        "scrollIndex": 8,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       },
       "guaranteeName": "中坚选调"
     },
@@ -7968,12 +8001,7 @@
           "char_219_meteo",
           "char_478_kirara"
         ],
-        "scrollIndex": 8,
-        "homeDescConst": null,
-        "chooseRuleConst": null,
-        "star6ChooseRuleConst": null,
-        "star5ChooseRuleConst": null,
-        "pickUpPerCharPercent": null
+        "scrollIndex": 8
       },
       "guaranteeName": "中坚选调"
     },
@@ -7984,6 +8012,7 @@
       "endTime": 1787169599,
       "gachaPoolName": "适合多种场合的强力干员",
       "gachaPoolSummary": "结束于8月20日 03:59",
+      "gachaPoolDetail": null,
       "guarantee5Avail": 1,
       "guarantee5Count": 10,
       "gachaRuleType": "CLASSIC_DOUBLE",
@@ -8001,7 +8030,12 @@
           "char_254_vodfox",
           "char_173_slchan"
         ],
-        "scrollIndex": 8
+        "scrollIndex": 8,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "pickUpPerCharPercent": null
       },
       "guaranteeName": "中坚选调"
     },
@@ -8213,14 +8247,19 @@
         "detailTitle": null,
         "detailInfo": null,
         "homeIntroDesc": null,
+        "homeDescConst": null,
+        "chooseRuleConst": null,
+        "star6ChooseRuleConst": null,
+        "star5ChooseRuleConst": null,
+        "scrollIndex": 8,
+        "pickUpPerCharPercent": null,
         "main6RarityCharId": "char_225_haak",
         "sub6RarityCharId": "char_213_mostma",
         "rare5CharList": [
           "char_145_prove",
           "char_343_tknogi",
           "char_144_red"
-        ],
-        "scrollIndex": 8
+        ]
       },
       "guaranteeName": "中坚选调"
     },
@@ -8293,6 +8332,35 @@
           "TIER_6": 0.25
         }
       }
+    },
+    {
+      "gachaPoolId": "CLASSIC_DOUBLE_79_0_2",
+      "gachaIndex": 9904,
+      "openTime": 1795636800,
+      "endTime": 1796846399,
+      "gachaPoolName": "适合多种场合的强力干员",
+      "gachaPoolSummary": "结束于12月10日03:59",
+      "gachaPoolDetail": null,
+      "guarantee5Avail": 1,
+      "guarantee5Count": 10,
+      "gachaRuleType": "CLASSIC_DOUBLE",
+      "dynMeta": {
+        "rarityPickCharDict": null,
+        "star6ChooseRule": null,
+        "star5ChooseRule": null,
+        "detailTitle": null,
+        "detailInfo": null,
+        "homeIntroDesc": null,
+        "main6RarityCharId": "char_264_f12yin",
+        "sub6RarityCharId": "char_4046_ebnhlz",
+        "rare5CharList": [
+          "char_214_kafka",
+          "char_356_broca",
+          "char_140_whitew"
+        ],
+        "scrollIndex": 8
+      },
+      "guaranteeName": "中坚选调"
     },
     {
       "gachaPoolId": "SPECIAL_54_0_5",
@@ -11860,6 +11928,13 @@
       "startTime": 1794729600,
       "endTime": 1795895999,
       "spriteId": "picNorm_79_0_4"
+    },
+    {
+      "poolId": "DOUBLE_79_0_5",
+      "index": 280,
+      "startTime": 1795032000,
+      "endTime": 1796241599,
+      "spriteId": "picDouble_79_0_5"
     },
     {
       "poolId": "CLASSIC_ATTAIN_45_0_2",

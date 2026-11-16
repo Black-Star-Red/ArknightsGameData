@@ -149,7 +149,8 @@
         "value": 0.0,
         "valueStr": null
       }
-    ]
+    ],
+    "reachableCheckIgnoreStartTile": false
   },
   "levelId": null,
   "mapId": null,
@@ -4512,6 +4513,10 @@
             "m_defined": false,
             "m_value": 0.0
           },
+          "blockVolume": {
+            "m_defined": false,
+            "m_value": -1
+          },
           "stunImmune": {
             "m_defined": false,
             "m_value": false
@@ -4545,6 +4550,14 @@
             "m_value": false
           },
           "attractImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "teleportImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
           }

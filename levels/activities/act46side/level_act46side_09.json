@@ -149,7 +149,8 @@
         "value": 0.0,
         "valueStr": null
       }
-    ]
+    ],
+    "reachableCheckIgnoreStartTile": false
   },
   "levelId": null,
   "mapId": null,
