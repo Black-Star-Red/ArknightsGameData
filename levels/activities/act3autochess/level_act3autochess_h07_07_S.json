@@ -15,7 +15,7 @@
     "maxPlayTime": 120.0,
     "functionDisableMask": "NONE"
   },
-  "bgmEvent": "rl3boss1",
+  "bgmEvent": "act3autochess_boss",
   "mapData": {
     "map": [
       [

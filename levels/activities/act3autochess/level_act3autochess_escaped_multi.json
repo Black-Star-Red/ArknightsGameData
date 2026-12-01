@@ -15,7 +15,7 @@
     "maxPlayTime": 1.0,
     "functionDisableMask": "NONE"
   },
-  "bgmEvent": "corrosion",
+  "bgmEvent": "m_bat_act12side_01",
   "mapData": {
     "map": [
       [

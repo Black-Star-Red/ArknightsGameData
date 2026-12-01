@@ -15,7 +15,7 @@
     "maxPlayTime": 120.0,
     "functionDisableMask": "NONE"
   },
-  "bgmEvent": "act2mainss_boss1",
+  "bgmEvent": "act3autochess_hideBoss",
   "mapData": {
     "map": [
       [

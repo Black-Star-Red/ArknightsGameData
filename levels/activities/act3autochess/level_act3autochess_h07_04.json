@@ -15,7 +15,7 @@
     "maxPlayTime": 120.0,
     "functionDisableMask": "NONE"
   },
-  "bgmEvent": "abyssalhunters",
+  "bgmEvent": "act3autochess_boss",
   "mapData": {
     "map": [
       [

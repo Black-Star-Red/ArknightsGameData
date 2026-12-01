@@ -15,7 +15,7 @@
     "maxPlayTime": 120.0,
     "functionDisableMask": "NONE"
   },
-  "bgmEvent": "act2mainss_boss1",
+  "bgmEvent": "act3autochess_hideBoss",
   "mapData": {
     "map": [
       [
@@ -854,7 +854,7 @@
     {
       "motionMode": "WALK",
       "startPosition": {
-        "row": 3,
+        "row": 2,
         "col": 8
       },
       "endPosition": {
@@ -874,7 +874,7 @@
           "type": "PATROL_MOVE",
           "time": 0.0,
           "position": {
-            "row": 4,
+            "row": 1,
             "col": 7
           },
           "reachOffset": {
@@ -890,20 +890,6 @@
           "position": {
             "row": 1,
             "col": 1
-          },
-          "reachOffset": {
-            "x": 0.0,
-            "y": 0.0
-          },
-          "randomizeReachOffset": false,
-          "reachDistance": 0.0
-        },
-        {
-          "type": "PATROL_MOVE",
-          "time": 0.0,
-          "position": {
-            "row": 2,
-            "col": 7
           },
           "reachOffset": {
             "x": 0.0,
@@ -4584,12 +4570,12 @@
     {
       "motionMode": "WALK",
       "startPosition": {
-        "row": 3,
+        "row": 2,
         "col": 8
       },
       "endPosition": {
         "row": 1,
-        "col": 0
+        "col": 16
       },
       "spawnRandomRange": {
         "x": 0.0,
@@ -4604,7 +4590,7 @@
           "type": "PATROL_MOVE",
           "time": 0.0,
           "position": {
-            "row": 2,
+            "row": 1,
             "col": 9
           },
           "reachOffset": {
@@ -4620,20 +4606,6 @@
           "position": {
             "row": 1,
             "col": 15
-          },
-          "reachOffset": {
-            "x": 0.0,
-            "y": 0.0
-          },
-          "randomizeReachOffset": false,
-          "reachDistance": 0.0
-        },
-        {
-          "type": "PATROL_MOVE",
-          "time": 0.0,
-          "position": {
-            "row": 4,
-            "col": 9
           },
           "reachOffset": {
             "x": 0.0,
@@ -4839,8 +4811,8 @@
           "m_value": "NORMAL"
         },
         "rangeRadius": {
-          "m_defined": false,
-          "m_value": 0.0
+          "m_defined": true,
+          "m_value": 0.8
         },
         "numOfExtraDrops": {
           "m_defined": false,

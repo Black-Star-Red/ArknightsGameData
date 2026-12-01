@@ -15,7 +15,7 @@
     "maxPlayTime": 120.0,
     "functionDisableMask": "NONE"
   },
-  "bgmEvent": "bat_boss_vtlionk",
+  "bgmEvent": "act3autochess_boss",
   "mapData": {
     "map": [
       [

@@ -768,12 +768,32 @@
       "endTime": 1794686399,
       "picType": "SKIN",
       "logoId": "epoque_kitchen_sale"
+    },
+    {
+      "picId": "pic79_a_2",
+      "groupId": 24,
+      "sortId": 1,
+      "startTime": 1794124800,
+      "endTime": 1796155199,
+      "picType": "NONE"
+    },
+    {
+      "picId": "pic80_a_1",
+      "groupId": 25,
+      "sortId": 1,
+      "startTime": 1796166000,
+      "endTime": 1797364799,
+      "picType": "NONE"
+    },
+    {
+      "picId": "pic80_s_1",
+      "groupId": 25,
+      "sortId": 2,
+      "startTime": 1796166000,
+      "endTime": 1797364799,
+      "picType": "SKIN",
+      "logoId": "epoque_xmas"
     }
   ],
-  "movieInfo": {
-    "videoId": "TL01",
-    "videoPath": "video/act55side/TL01.mp4",
-    "endTime": 1796166000,
-    "sortId": 11
-  }
+  "movieInfo": null
 }

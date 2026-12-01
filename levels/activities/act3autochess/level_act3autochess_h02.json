@@ -15,7 +15,7 @@
     "maxPlayTime": 95.0,
     "functionDisableMask": "NONE"
   },
-  "bgmEvent": "act3mainss_bat2",
+  "bgmEvent": "sandbox_2_bossbattle",
   "mapData": {
     "map": [
       [
