@@ -2138,7 +2138,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2182,7 +2183,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2226,7 +2228,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2270,7 +2273,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2314,7 +2318,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2358,7 +2363,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2402,7 +2408,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2446,7 +2453,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2490,7 +2498,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2549,7 +2558,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2608,7 +2618,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2682,7 +2693,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2756,7 +2768,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2800,7 +2813,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2844,7 +2858,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",
@@ -2894,7 +2909,8 @@
         "attractImmune": false,
         "teleportImmune": false,
         "groundBoundImmune": false,
-        "blockVolume": -1
+        "blockVolume": -1,
+        "isolateImmune": false
       },
       "applyWay": "MELEE",
       "motion": "WALK",

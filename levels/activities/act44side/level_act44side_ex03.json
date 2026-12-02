@@ -2685,6 +2685,10 @@
           "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
+          },
+          "isolateImmune": {
+            "m_defined": false,
+            "m_value": false
           }
         },
         "applyWay": {

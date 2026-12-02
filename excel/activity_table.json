@@ -490326,271 +490326,316 @@
         "bandId": "band_weakness",
         "bandName": "陈",
         "bandIconId": "icon_chen",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟1次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_lmlee": {
         "bandId": "band_lmlee",
         "bandName": "老鲤",
         "bandIconId": "icon_lmlee",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟2次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_fang": {
         "bandId": "band_fang",
         "bandName": "芬",
         "bandIconId": "icon_fang",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟3次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_amedic": {
         "bandId": "band_amedic",
         "bandName": "Touch",
         "bandIconId": "icon_amedic",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟3次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_mech": {
         "bandId": "band_mech",
         "bandName": "森蚺",
         "bandIconId": "icon_zumama",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟5次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_treasure": {
         "bandId": "band_treasure",
         "bandName": "寻宝人",
         "bandIconId": "icon_trsrhuntr",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟5次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_upgrade": {
         "bandId": "band_upgrade",
         "bandName": "缪尔赛思",
         "bandIconId": "icon_mlyss",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟8次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_breakaway": {
         "bandId": "band_breakaway",
         "bandName": "Misery",
         "bandIconId": "icon_acspec",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟8次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_damaztic": {
         "bandId": "band_damaztic",
         "bandName": "“变形者集群”",
         "bandIconId": "icon_damaztic",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意模拟10次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_fund": {
         "bandId": "band_fund",
         "bandName": "小贾斯汀",
         "bandIconId": "icon_justin",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关【标准模拟】解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_gain": {
         "bandId": "band_gain",
         "bandName": "铃兰",
         "bandIconId": "icon_lisa",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关【绝境模拟】解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_prepfin": {
         "bandId": "band_prepfin",
         "bandName": "苏苏洛",
         "bandIconId": "icon_susuro",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关【绝境模拟】解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_mess": {
         "bandId": "band_mess",
         "bandName": "昆图斯",
         "bandIconId": "icon_quintus",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关【险境模拟】解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_protect": {
         "bandId": "band_protect",
         "bandName": "信仰搅拌机",
         "bandIconId": "icon_rmixer",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意联合模拟5次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_random": {
         "bandId": "band_random",
         "bandName": "“追随者们”",
         "bandIconId": "icon_ayaji",
-        "unlockDesc": "AutoChessPassModeCnt"
+        "unlockDesc": "通关任意联合模拟10次解锁",
+        "conditionType": "AutoChessPassModeCnt"
       },
       "band_cannot": {
         "bandId": "band_cannot",
         "bandName": "坎诺特",
         "bandIconId": "icon_cannot",
-        "unlockDesc": "AutoChessCoinCost"
+        "unlockDesc": "消耗资金累计达到100时解锁",
+        "conditionType": "AutoChessCoinCost"
       },
       "band_ducklord": {
         "bandId": "band_ducklord",
         "bandName": "鸭爵",
         "bandIconId": "icon_ducklord",
-        "unlockDesc": "AutoChessCoinCost"
+        "unlockDesc": "消耗资金累计达到200时解锁",
+        "conditionType": "AutoChessCoinCost"
       },
       "band_rich": {
         "bandId": "band_rich",
         "bandName": "琳琅诗怀雅",
         "bandIconId": "icon_swire2",
-        "unlockDesc": "AutoChessCoinCost"
+        "unlockDesc": "消耗资金累计达到1000时解锁",
+        "conditionType": "AutoChessCoinCost"
       },
       "band_substitute": {
         "bandId": "band_substitute",
         "bandName": "巫恋",
         "bandIconId": "icon_vodfox",
-        "unlockDesc": "AutoChessSellCharCnt"
+        "unlockDesc": "累计出售任意干员达到50个解锁",
+        "conditionType": "AutoChessSellCharCnt"
       },
       "band_sell": {
         "bandId": "band_sell",
         "bandName": "三船光平",
         "bandIconId": "icon_ymgscm",
-        "unlockDesc": "AutoChessSellCharCnt"
+        "unlockDesc": "累计出售任意干员达到100个解锁",
+        "conditionType": "AutoChessSellCharCnt"
       },
       "band_support": {
         "bandId": "band_support",
         "bandName": "雅拉",
         "bandIconId": "icon_yara",
-        "unlockDesc": "AutoChessSelfRefreshCnt"
+        "unlockDesc": "累计刷新调度中心100次解锁",
+        "conditionType": "AutoChessSelfRefreshCnt"
       },
       "band_high": {
         "bandId": "band_high",
         "bandName": "渡桥",
         "bandIconId": "icon_mitm",
-        "unlockDesc": "AutoChessSelfRefreshCnt"
+        "unlockDesc": "累计刷新调度中心200次解锁",
+        "conditionType": "AutoChessSelfRefreshCnt"
       },
       "band_equipment": {
         "bandId": "band_equipment",
         "bandName": "Mechanist",
         "bandIconId": "icon_acfend",
-        "unlockDesc": "AutoChessEquipChess"
+        "unlockDesc": "累计获得任意装备50个解锁",
+        "conditionType": "AutoChessEquipChess"
       },
       "band_pudd": {
         "bandId": "band_pudd",
         "bandName": "布丁",
         "bandIconId": "icon_pudd",
-        "unlockDesc": "AutoChessEquipChess"
+        "unlockDesc": "累计获得任意装备100个解锁",
+        "conditionType": "AutoChessEquipChess"
       },
       "band_closeout": {
         "bandId": "band_closeout",
         "bandName": "拜松",
         "bandIconId": "icon_bison",
-        "unlockDesc": "AutoChessShopUpCnt"
+        "unlockDesc": "累计升级调度中心30次解锁",
+        "conditionType": "AutoChessShopUpCnt"
       },
       "band_pith": {
         "bandId": "band_pith",
         "bandName": "Pith",
         "bandIconId": "icon_pith",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含任意【调和】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_limit": {
         "bandId": "band_limit",
         "bandName": "坚雷",
         "bandIconId": "icon_durnar",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含任意3名【助力】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_bonus": {
         "bandId": "band_bonus",
         "bandName": "复奏",
         "bandIconId": "icon_liesel",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含任意2名【奇迹】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_yan2": {
         "bandId": "band_yan2",
         "bandName": "望",
         "bandIconId": "icon_wang",
-        "unlockDesc": "AutoChessGainChessInBondTotal"
+        "unlockDesc": "累计获得50名【炎】干员解锁",
+        "conditionType": "AutoChessGainChessInBondTotal"
       },
       "band_yan": {
         "bandId": "band_yan",
         "bandName": "杜遥夜",
         "bandIconId": "icon_duyaoy",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【炎】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_sargon": {
         "bandId": "band_sargon",
         "bandName": "娜仁图亚",
         "bandIconId": "icon_narant",
-        "unlockDesc": "AutoChessGainChessInBondTotal"
+        "unlockDesc": "累计获得50名【萨尔贡】干员解锁",
+        "conditionType": "AutoChessGainChessInBondTotal"
       },
       "band_pepe": {
         "bandId": "band_pepe",
         "bandName": "佩佩",
         "bandIconId": "icon_pepe",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【萨尔贡】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_victoria": {
         "bandId": "band_victoria",
         "bandName": "洛洛",
         "bandIconId": "icon_rockr",
-        "unlockDesc": "AutoChessBondEffectCount"
+        "unlockDesc": "多场模拟中【维多利亚】盟约累计200层解锁",
+        "conditionType": "AutoChessBondEffectCount"
       },
       "band_harold": {
         "bandId": "band_harold",
         "bandName": "哈洛德",
         "bandIconId": "icon_harold",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【维多利亚】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_egir": {
         "bandId": "band_egir",
         "bandName": "歌蕾蒂娅",
         "bandIconId": "icon_glady",
-        "unlockDesc": "AutoChessBondEffectCount"
+        "unlockDesc": "多场模拟中【阿戈尔】盟约累计200层解锁",
+        "conditionType": "AutoChessBondEffectCount"
       },
       "band_clementia": {
         "bandId": "band_clementia",
         "bandName": "克莱门莎",
         "bandIconId": "icon_clementia",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含5名【阿戈尔】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_kazimier": {
         "bandId": "band_kazimier",
         "bandName": "焰尾",
         "bandIconId": "icon_flamtl",
-        "unlockDesc": "AutoChessGainChessInBondTotal"
+        "unlockDesc": "累计获得50名【卡西米尔】干员解锁",
+        "conditionType": "AutoChessGainChessInBondTotal"
       },
       "band_mlynar": {
         "bandId": "band_mlynar",
         "bandName": "玛恩纳",
         "bandIconId": "icon_mlynar",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【卡西米尔】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_kjerag2": {
         "bandId": "band_kjerag2",
         "bandName": "耶拉",
         "bandIconId": "icon_kjera",
-        "unlockDesc": "AutoChessGainChessInBondTotal"
+        "unlockDesc": "累计获得50名【谢拉格】干员解锁",
+        "conditionType": "AutoChessGainChessInBondTotal"
       },
       "band_kjerag": {
         "bandId": "band_kjerag",
         "bandName": "休露丝",
         "bandIconId": "icon_sciurus",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【谢拉格】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_siracusa": {
         "bandId": "band_siracusa",
         "bandName": "裁度",
         "bandIconId": "icon_talr",
-        "unlockDesc": "AutoChessGainChessInBondTotal"
+        "unlockDesc": "累计获得50名【叙拉古】干员解锁",
+        "conditionType": "AutoChessGainChessInBondTotal"
       },
       "band_bond": {
         "bandId": "band_bond",
         "bandName": "贾维",
         "bandIconId": "icon_chiave",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【叙拉古】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_lethania": {
         "bandId": "band_lethania",
         "bandName": "车尔尼",
         "bandIconId": "icon_pianst",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【莱塔尼亚】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_ursus": {
         "bandId": "band_ursus",
         "bandName": "怒潮凛冬",
         "bandIconId": "icon_headb2",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【乌萨斯】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       },
       "band_iberia": {
         "bandId": "band_iberia",
         "bandName": "引星棘刺",
         "bandIconId": "icon_thorn2",
-        "unlockDesc": "AutoChessSettleCharChess"
+        "unlockDesc": "通关时的结算阵容中，包含6名【伊比利亚】干员解锁",
+        "conditionType": "AutoChessSettleCharChess"
       }
     },
     "cultivateEffectList": [

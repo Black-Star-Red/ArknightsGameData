@@ -3312,6 +3312,10 @@
           "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
+          },
+          "isolateImmune": {
+            "m_defined": false,
+            "m_value": false
           }
         },
         "applyWay": {
@@ -3496,6 +3500,10 @@
             "m_value": false
           },
           "groundBoundImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "isolateImmune": {
             "m_defined": false,
             "m_value": false
           }
@@ -3683,6 +3691,10 @@
           "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
+          },
+          "isolateImmune": {
+            "m_defined": false,
+            "m_value": false
           }
         },
         "applyWay": {
@@ -3866,6 +3878,10 @@
             "m_value": false
           },
           "groundBoundImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "isolateImmune": {
             "m_defined": false,
             "m_value": false
           }
@@ -4053,6 +4069,10 @@
           "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
+          },
+          "isolateImmune": {
+            "m_defined": false,
+            "m_value": false
           }
         },
         "applyWay": {
@@ -4238,6 +4258,10 @@
           "groundBoundImmune": {
             "m_defined": false,
             "m_value": false
+          },
+          "isolateImmune": {
+            "m_defined": false,
+            "m_value": false
           }
         },
         "applyWay": {
@@ -4421,6 +4445,10 @@
             "m_value": false
           },
           "groundBoundImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "isolateImmune": {
             "m_defined": false,
             "m_value": false
           }

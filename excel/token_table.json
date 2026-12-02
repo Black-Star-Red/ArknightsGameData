@@ -50,7 +50,8 @@
               "attractImmune": false,
               "teleportImmune": false,
               "groundBoundImmune": false,
-              "blockVolume": -1
+              "blockVolume": -1,
+              "isolateImmune": false
             }
           },
           {
@@ -84,7 +85,8 @@
               "attractImmune": false,
               "teleportImmune": false,
               "groundBoundImmune": false,
-              "blockVolume": -1
+              "blockVolume": -1,
+              "isolateImmune": false
             }
           }
         ]
@@ -142,7 +144,8 @@
               "attractImmune": false,
               "teleportImmune": false,
               "groundBoundImmune": false,
-              "blockVolume": -1
+              "blockVolume": -1,
+              "isolateImmune": false
             }
           },
           {
@@ -176,7 +179,8 @@
               "attractImmune": false,
               "teleportImmune": false,
               "groundBoundImmune": false,
-              "blockVolume": -1
+              "blockVolume": -1,
+              "isolateImmune": false
             }
           }
         ]
@@ -234,7 +238,8 @@
               "attractImmune": false,
               "teleportImmune": false,
               "groundBoundImmune": false,
-              "blockVolume": -1
+              "blockVolume": -1,
+              "isolateImmune": false
             }
           },
           {
@@ -268,7 +273,8 @@
               "attractImmune": false,
               "teleportImmune": false,
               "groundBoundImmune": false,
-              "blockVolume": -1
+              "blockVolume": -1,
+              "isolateImmune": false
             }
           }
         ]
@@ -336,7 +342,8 @@
               "attractImmune": false,
               "teleportImmune": false,
               "groundBoundImmune": false,
-              "blockVolume": -1
+              "blockVolume": -1,
+              "isolateImmune": false
             }
           },
           {
@@ -370,7 +377,8 @@
               "attractImmune": false,
               "teleportImmune": false,
               "groundBoundImmune": false,
-              "blockVolume": -1
+              "blockVolume": -1,
+              "isolateImmune": false
             }
           }
         ]

@@ -304,7 +304,7 @@
     "attributes": {
       "abnormalFlags": null,
       "abnormalCombos": [
-        "E_NUM"
+        "NIGHTMARE"
       ],
       "abnormalComboImmunes": [
         "SLEEPING"
