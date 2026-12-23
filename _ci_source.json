@@ -1,5 +1,5 @@
 {
-  "probed_at": "2026-12-17T14:41:16Z",
+  "probed_at": "2026-12-23T15:23:59Z",
   "apk": {
     "entry": "https://ak.hypergryph.com/downloads/android_lastest",
     "final_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/package/1/1/Android/80.0.0_sb09HDzirMNDNcQN/arknights-hg-2801.apk",
@@ -11,13 +11,13 @@
   },
   "hot": {
     "platform": "Android",
-    "resVersion": "26-12-16-16-43-14-34448931",
+    "resVersion": "26-12-17-13-52-54-91223755",
     "clientVersion": "2.8.01",
-    "versionId": "26-12-16-16-43-14-34448931",
-    "hot_update_list_url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/hot_update_list.json",
-    "ab_count": 16085,
-    "hash": "9647cec9c5139e9e35191a3b7337fc8b89354283dd5a2e10de8d62c45cde7085",
-    "list_sha256": "99eb65fece519218dd28781c1f870c4bab813fccf0d41d3892022bbe17e62309"
+    "versionId": "26-12-17-13-52-54-91223755",
+    "hot_update_list_url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-17-13-52-54-91223755/hot_update_list.json",
+    "ab_count": 16104,
+    "hash": "85f56dac222bdbaf1dd39d739d3328d843cc88629078e6bc7f77a45084228f24",
+    "list_sha256": "ae8885aa366a9bf639c61e36b8217257a7487d33d89271ef074a186c040adde0"
   },
   "fbs": {
     "repo": "MooncellWiki/OpenArknightsFBS",
